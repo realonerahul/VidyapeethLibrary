@@ -3,23 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Vidyapeeth Library | AC Self-Study Zone & Form Center, Jhunsi Prayagraj</title>
-  <meta name="description" content="Fully AC self-study library in Trimurtipuram, Jhunsi, Prayagraj. 3 flexible shifts starting ₹300/month, high-speed Wi-Fi, lockers, RO water & ₹100 govt exam form desk." />
+  <title>Vidyapeeth Digital Library | AC Self-Study Zone & Form Center, Jhunsi Prayagraj</title>
+  <meta name="description" content="Fully AC self-study library in Trimurtipuram, Jhunsi, Prayagraj. 3 flexible shifts starting ₹300/month, numbered cabins, high-speed Wi-Fi, backlit wall maps, RO water & ₹100 govt exam form desk." />
 
   <!-- WhatsApp / Instagram Link Preview (Open Graph Tags) -->
-  <meta property="og:title" content="Vidyapeeth Library – AC Self-Study Zone, Jhunsi Prayagraj" />
-  <meta property="og:description" content="Morning, Evening & Night shifts starting ₹300/month. AC Cabins, Fiber Wi-Fi, 24x7 Inverter Backup & Online Form Desk. Call/WhatsApp: 7355407462" />
+  <meta property="og:title" content="Vidyapeeth Digital Library – AC Self-Study Zone, Jhunsi Prayagraj" />
+  <meta property="og:description" content="Take a virtual campus tour! Morning, Evening & Night shifts starting ₹300/month. AC Cabins, Fiber Wi-Fi, Backlit Maps & Online Form Desk. Call/WhatsApp: 7355407462" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://realonerahul.github.io/VidyapeethLibrary/" />
-  <!-- Apni library ki main photo upload karne ke baad uska link niche daal dena -->
-  <meta property="og:image" content="https://realonerahul.github.io/VidyapeethLibrary/photos/cabins.jpg" />
+  <meta property="og:image" content="https://realonerahul.github.io/VidyapeethLibrary/photos/1.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#070b14" />
 
   <!-- Browser Tab Icon (Favicon) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b14'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='800' font-size='34' fill='%23f59e0b'%3EV%3C/text%3E%3C/svg%3E" />
 
-  <!-- Google Fonts (English + Crisp Hindi Devanagari) -->
+  <!-- Google Fonts (English + Hindi) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
@@ -29,12 +28,11 @@
   <style>
     :root {
       --bg-dark: #070b14;
-      --bg-card: rgba(17, 25, 45, 0.72);
+      --bg-card: rgba(17, 25, 45, 0.74);
       --gold: #f59e0b;
       --gold-light: #fcd34d;
       --blue-glow: #38bdf8;
       --green: #22c55e;
-      --red-soft: #fb7185;
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
       --border-glass: rgba(255, 255, 255, 0.11);
@@ -81,33 +79,31 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: rgba(7, 11, 20, 0.85);
+      background: rgba(7, 11, 20, 0.86);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-glass);
       z-index: 1000;
     }
 
     .logo {
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       font-weight: 800;
       color: var(--text-main);
       text-decoration: none;
       white-space: nowrap;
     }
 
-    .logo span {
-      color: var(--gold);
-    }
+    .logo span { color: var(--gold); }
 
     .nav-right {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
     }
 
     .nav-links {
       display: flex;
-      gap: 22px;
+      gap: 20px;
       list-style: none;
       align-items: center;
     }
@@ -116,16 +112,14 @@
       color: var(--text-muted);
       text-decoration: none;
       font-weight: 500;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       transition: color 0.25s;
     }
 
-    .nav-links a:hover {
-      color: var(--gold-light);
-    }
+    .nav-links a:hover { color: var(--gold-light); }
 
     .nav-cta {
-      padding: 8px 16px;
+      padding: 8px 15px;
       background: linear-gradient(135deg, var(--gold), #d97706);
       color: #070b14 !important;
       font-weight: 700 !important;
@@ -141,12 +135,7 @@
       font-size: 0.82rem;
       font-weight: 700;
       cursor: pointer;
-      transition: background 0.2s;
       white-space: nowrap;
-    }
-
-    .lang-btn:hover {
-      background: rgba(245, 158, 11, 0.28);
     }
 
     .menu-btn {
@@ -160,7 +149,7 @@
       cursor: pointer;
     }
 
-    /* Moving Exam & Admission Ticker */
+    /* Moving Exam & Notice Ticker */
     .ticker-wrap {
       margin-top: 66px;
       width: 100%;
@@ -180,18 +169,16 @@
       color: var(--gold-light);
     }
 
-    .ticker-wrap:hover .ticker-track {
-      animation-play-state: paused;
-    }
+    .ticker-wrap:hover .ticker-track { animation-play-state: paused; }
 
     @keyframes tickerMove {
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
     }
 
-    /* Sections */
+    /* Common Sections */
     section {
-      padding: 84px 5%;
+      padding: 80px 5%;
       max-width: 1240px;
       margin: 0 auto;
     }
@@ -211,7 +198,7 @@
     }
 
     .section-title {
-      font-size: clamp(1.75rem, 4vw, 2.65rem);
+      font-size: clamp(1.75rem, 4vw, 2.6rem);
       font-weight: 800;
       margin-bottom: 10px;
       line-height: 1.2;
@@ -219,8 +206,8 @@
 
     .section-sub {
       color: var(--text-muted);
-      max-width: 640px;
-      margin-bottom: 34px;
+      max-width: 650px;
+      margin-bottom: 32px;
       font-size: 0.96rem;
     }
 
@@ -229,13 +216,11 @@
       min-height: calc(100vh - 104px);
       display: flex;
       align-items: center;
-      padding-top: 48px;
-      padding-bottom: 56px;
+      padding-top: 44px;
+      padding-bottom: 52px;
     }
 
-    .hero-content {
-      max-width: 720px;
-    }
+    .hero-content { max-width: 720px; }
 
     .hero h1 {
       font-size: clamp(2.15rem, 6vw, 4.1rem);
@@ -267,12 +252,12 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 13px 24px;
+      padding: 13px 22px;
       border-radius: 12px;
       font-weight: 700;
       text-decoration: none;
       cursor: pointer;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       font-family: inherit;
       transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
     }
@@ -302,15 +287,15 @@
     }
 
     .hero-stats {
-      margin-top: 38px;
+      margin-top: 36px;
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
+      gap: 12px;
       max-width: 540px;
     }
 
     .stat {
-      background: rgba(17, 25, 45, 0.55);
+      background: rgba(17, 25, 45, 0.58);
       border: 1px solid var(--border-glass);
       border-radius: 14px;
       padding: 14px 12px;
@@ -318,7 +303,7 @@
     }
 
     .stat h3 {
-      font-size: 1.35rem;
+      font-size: 1.32rem;
       color: var(--gold-light);
       line-height: 1.2;
     }
@@ -372,15 +357,15 @@
       font-size: 0.9rem;
     }
 
-    /* Live Seat Status Strip */
-    .seat-status-bar {
+    /* Shift Timings Quick Bar (No Seat Count Leaks) */
+    .shift-timing-bar {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
 
-    .seat-pill {
+    .timing-pill {
       background: rgba(17, 25, 45, 0.78);
       border: 1px solid var(--border-glass);
       border-radius: 14px;
@@ -392,24 +377,20 @@
       font-size: 0.86rem;
     }
 
-    .seat-pill strong {
-      color: var(--text-main);
-    }
+    .timing-pill strong { color: var(--text-main); }
 
-    .status-dot {
+    .open-badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       font-weight: 700;
-      font-size: 0.78rem;
-      padding: 4px 9px;
+      font-size: 0.76rem;
+      padding: 4px 10px;
       border-radius: 999px;
+      background: rgba(34, 197, 94, 0.15);
+      color: #4ade80;
       white-space: nowrap;
     }
-
-    .status-green { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
-    .status-amber { background: rgba(245, 158, 11, 0.18); color: var(--gold-light); }
-    .status-red { background: rgba(251, 113, 133, 0.18); color: #fda4af; }
 
     /* Shift Plan Cards */
     .plan-card {
@@ -429,9 +410,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 6px;
       margin-bottom: 8px;
-      flex-wrap: wrap;
     }
 
     .plan-badge {
@@ -441,7 +420,6 @@
       font-size: 0.7rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.4px;
       background: rgba(56, 189, 248, 0.16);
       color: var(--blue-glow);
       border: 1px solid rgba(56, 189, 248, 0.32);
@@ -487,9 +465,7 @@
       font-size: 0.84rem;
     }
 
-    .plan-list li {
-      margin-bottom: 5px;
-    }
+    .plan-list li { margin-bottom: 5px; }
 
     .select-plan-btn {
       width: 100%;
@@ -497,102 +473,272 @@
       font-size: 0.88rem;
     }
 
-    /* Photo Gallery (2-Col on Mobile, 4-Col on Desktop) */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .gallery-item {
-      position: relative;
-      border-radius: 16px;
-      overflow: hidden;
+    /* ==================== 8-PHOTO AUTO + SWIPEABLE SLIDER GALLERY ==================== */
+    .slider-shell {
+      max-width: 880px;
+      margin: 0 auto;
+      background: var(--bg-card);
       border: 1px solid var(--border-glass);
-      background: linear-gradient(145deg, rgba(24, 35, 62, 0.9), rgba(10, 16, 30, 0.95));
-      aspect-ratio: 4 / 3;
-      cursor: pointer;
+      border-radius: 22px;
+      overflow: hidden;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
     }
 
-    .gallery-item img {
+    .slider-stage {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #111c36 0%, #050811 100%);
+      touch-action: pan-y;
+    }
+
+    .slider-track {
+      display: flex;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .slide-card {
+      min-width: 100%;
+      height: 480px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      cursor: zoom-in;
+    }
+
+    .slide-card img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
-      transition: transform 0.35s ease;
+      user-select: none;
+      -webkit-user-drag: none;
     }
 
-    .gallery-item:hover img {
-      transform: scale(1.06);
-    }
-
-    .gallery-fallback {
-      width: 100%;
-      height: 100%;
+    .slide-fallback {
       display: none;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 14px;
+      padding: 24px;
+      color: var(--text-muted);
+      gap: 8px;
+    }
+
+    .slide-fallback span { font-size: 2.6rem; }
+    .slide-fallback small { color: var(--gold-light); font-size: 0.85rem; }
+
+    .slide-counter {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(7, 11, 20, 0.78);
+      border: 1px solid var(--border-glass);
+      color: var(--gold-light);
+      font-size: 0.8rem;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+      z-index: 5;
+    }
+
+    .slider-top-right {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 6;
+    }
+
+    .zoom-hint {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(7, 11, 20, 0.72);
+      border: 1px solid var(--border-glass);
+      color: var(--text-muted);
+      font-size: 0.74rem;
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+      pointer-events: none;
+    }
+
+    .autoplay-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(7, 11, 20, 0.78);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: var(--gold-light);
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+    }
+
+    .slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(7, 11, 20, 0.75);
+      color: var(--text-main);
+      font-size: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 6;
+      backdrop-filter: blur(8px);
+      transition: background 0.2s, border-color 0.2s, transform 0.2s;
+    }
+
+    .slider-arrow:hover {
+      background: var(--gold);
+      color: #070b14;
+      border-color: var(--gold);
+      transform: translateY(-50%) scale(1.06);
+    }
+
+    .slider-arrow.prev { left: 14px; }
+    .slider-arrow.next { right: 14px; }
+
+    /* Auto-Slide Progress Bar */
+    .slider-progress {
+      width: 100%;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    .slider-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    }
+
+    .slide-info {
+      padding: 20px 26px 24px;
+      background: rgba(11, 18, 34, 0.92);
+    }
+
+    .slide-info-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .slide-cat {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--blue-glow);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .swipe-tip {
+      font-size: 0.76rem;
       color: var(--text-muted);
     }
 
-    .gallery-fallback span {
-      font-size: 2rem;
+    .slide-title {
+      font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--text-main);
       margin-bottom: 6px;
     }
 
-    .gallery-fallback small {
-      font-size: 0.74rem;
-      opacity: 0.8;
+    .slide-desc {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      line-height: 1.55;
+      min-height: 46px;
     }
 
-    .gallery-caption {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      padding: 10px 12px;
-      background: linear-gradient(to top, rgba(7, 11, 20, 0.92), transparent);
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--text-main);
+    .slider-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 18px;
+      flex-wrap: wrap;
     }
 
-    /* Lightbox Modal */
+    .slider-dot {
+      height: 10px;
+      width: 10px;
+      border-radius: 999px;
+      border: none;
+      background: rgba(255, 255, 255, 0.22);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .slider-dot.active {
+      width: 28px;
+      background: var(--gold);
+      box-shadow: 0 0 12px rgba(245, 158, 11, 0.55);
+    }
+
+    /* Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
-      background: rgba(4, 7, 15, 0.92);
+      background: rgba(4, 7, 15, 0.94);
       backdrop-filter: blur(8px);
       display: none;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
       padding: 20px;
       z-index: 2000;
+      gap: 12px;
     }
 
-    .lightbox.open {
-      display: flex;
-    }
+    .lightbox.open { display: flex; }
 
     .lightbox img {
       max-width: 94vw;
-      max-height: 82vh;
-      border-radius: 14px;
+      max-height: 78vh;
+      border-radius: 12px;
       border: 1px solid var(--border-glass);
+      object-fit: contain;
+    }
+
+    .lightbox-caption {
+      color: var(--gold-light);
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-align: center;
+      max-width: 640px;
     }
 
     .lightbox-close {
       position: absolute;
       top: 18px;
       right: 22px;
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.14);
       color: #fff;
       border: none;
-      width: 40px;
-      height: 40px;
+      width: 42px;
+      height: 42px;
       border-radius: 50%;
       font-size: 1.3rem;
       cursor: pointer;
@@ -638,7 +784,7 @@
       font-size: 0.82rem;
     }
 
-    /* Student Reviews */
+    /* Reviews */
     .reviews-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -653,37 +799,13 @@
       backdrop-filter: blur(12px);
     }
 
-    .stars {
-      color: var(--gold);
-      font-size: 0.92rem;
-      margin-bottom: 10px;
-      letter-spacing: 2px;
-    }
+    .stars { color: var(--gold); font-size: 0.92rem; margin-bottom: 10px; letter-spacing: 2px; }
+    .review-text { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 14px; }
+    .reviewer { font-weight: 700; font-size: 0.92rem; }
+    .reviewer span { display: block; font-weight: 500; font-size: 0.78rem; color: var(--blue-glow); }
 
-    .review-text {
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      margin-bottom: 14px;
-    }
-
-    .reviewer {
-      font-weight: 700;
-      font-size: 0.92rem;
-    }
-
-    .reviewer span {
-      display: block;
-      font-weight: 500;
-      font-size: 0.78rem;
-      color: var(--blue-glow);
-    }
-
-    /* FAQ Accordion */
-    .faq-list {
-      display: grid;
-      gap: 12px;
-      max-width: 860px;
-    }
+    /* FAQ */
+    .faq-list { display: grid; gap: 12px; max-width: 860px; }
 
     .faq-item {
       background: var(--bg-card);
@@ -710,16 +832,8 @@
       cursor: pointer;
     }
 
-    .faq-q .faq-plus {
-      color: var(--gold-light);
-      font-size: 1.25rem;
-      transition: transform 0.25s;
-      flex-shrink: 0;
-    }
-
-    .faq-item.open .faq-plus {
-      transform: rotate(45deg);
-    }
+    .faq-q .faq-plus { color: var(--gold-light); font-size: 1.25rem; transition: transform 0.25s; flex-shrink: 0; }
+    .faq-item.open .faq-plus { transform: rotate(45deg); }
 
     .faq-a {
       max-height: 0;
@@ -730,10 +844,7 @@
       font-size: 0.9rem;
     }
 
-    .faq-item.open .faq-a {
-      max-height: 220px;
-      padding-bottom: 16px;
-    }
+    .faq-item.open .faq-a { max-height: 220px; padding-bottom: 16px; }
 
     /* Booking + Map */
     .booking-wrapper {
@@ -751,21 +862,9 @@
       backdrop-filter: blur(14px);
     }
 
-    .contact-item {
-      margin-bottom: 16px;
-    }
-
-    .contact-item h4 {
-      color: var(--gold-light);
-      font-size: 0.88rem;
-      margin-bottom: 3px;
-    }
-
-    .contact-item p, .contact-item a {
-      color: var(--text-muted);
-      font-size: 0.92rem;
-      text-decoration: none;
-    }
+    .contact-item { margin-bottom: 16px; }
+    .contact-item h4 { color: var(--gold-light); font-size: 0.88rem; margin-bottom: 3px; }
+    .contact-item p, .contact-item a { color: var(--text-muted); font-size: 0.92rem; text-decoration: none; }
 
     .map-box {
       margin-top: 16px;
@@ -789,16 +888,8 @@
       margin-top: 14px;
     }
 
-    .form-group {
-      margin-bottom: 15px;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 5px;
-    }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 5px; }
 
     .form-group input,
     .form-group select {
@@ -814,9 +905,7 @@
     }
 
     .form-group input:focus,
-    .form-group select:focus {
-      border-color: var(--gold);
-    }
+    .form-group select:focus { border-color: var(--gold); }
 
     /* Floating WhatsApp Button */
     .wa-float {
@@ -838,9 +927,7 @@
       transition: transform 0.2s;
     }
 
-    .wa-float:hover {
-      transform: translateY(-3px);
-    }
+    .wa-float:hover { transform: translateY(-3px); }
 
     footer {
       border-top: 1px solid var(--border-glass);
@@ -852,7 +939,7 @@
     }
 
     /* ==================== MOBILE OPTIMIZATION ==================== */
-    @media (max-width: 900px) {
+    @media (max-width: 960px) {
       .menu-btn { display: block; }
       .nav-links {
         position: absolute;
@@ -868,119 +955,58 @@
       }
       .nav-links.active { display: flex; }
       .cyber-box, .booking-wrapper { grid-template-columns: 1fr; }
-      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .reviews-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 768px) {
-      section {
-        padding: 58px 4%;
-      }
-
-      .hero {
-        min-height: auto;
-        padding-top: 34px;
-        padding-bottom: 44px;
-      }
-
-      .section-sub {
-        font-size: 0.88rem;
-        margin-bottom: 24px;
-      }
+      section { padding: 54px 4%; }
+      .hero { min-height: auto; padding-top: 30px; padding-bottom: 42px; }
+      .section-sub { font-size: 0.88rem; margin-bottom: 22px; }
 
       .hero-btns .btn-primary,
       .hero-btns .btn-secondary {
         flex: 1;
-        padding: 12px 14px;
-        font-size: 0.88rem;
+        padding: 12px 12px;
+        font-size: 0.86rem;
       }
 
-      .hero-stats {
-        gap: 8px;
-        margin-top: 28px;
-      }
+      .hero-stats { gap: 8px; margin-top: 26px; }
+      .stat { padding: 10px 8px; }
+      .stat h3 { font-size: 1.05rem; }
+      .stat p { font-size: 0.69rem; }
 
-      .stat {
-        padding: 11px 9px;
-      }
-
-      .stat h3 {
-        font-size: 1.08rem;
-      }
-
-      .stat p {
-        font-size: 0.7rem;
-      }
-
-      /* 2-COLUMN CARDS SIDE-BY-SIDE (LEFT & RIGHT) FOR FACILITIES & SHIFTS */
+      /* 2-COLUMN CARDS (LEFT & RIGHT) ON MOBILE */
       .grid-cards {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
       }
 
-      .tilt-card {
-        padding: 14px 11px;
-        border-radius: 14px;
-      }
+      .tilt-card { padding: 14px 11px; border-radius: 14px; }
+      .card-icon { font-size: 1.45rem; margin-bottom: 7px; }
+      .tilt-card h3 { font-size: 0.93rem; margin-bottom: 4px; }
+      .tilt-card p { font-size: 0.75rem; line-height: 1.4; }
 
-      .card-icon {
-        font-size: 1.45rem;
-        margin-bottom: 8px;
-      }
+      .shift-timing-bar { grid-template-columns: 1fr; gap: 8px; }
+      .timing-pill { padding: 10px 12px; font-size: 0.8rem; }
 
-      .tilt-card h3 {
-        font-size: 0.94rem;
-        margin-bottom: 4px;
-      }
+      .plan-badge { font-size: 0.62rem; padding: 2px 7px; }
+      .plan-time { font-size: 0.72rem; line-height: 1.3; }
+      .plan-price { font-size: 1.4rem; margin: 4px 0 6px; }
+      .plan-price span { font-size: 0.7rem; }
+      .plan-list { font-size: 0.72rem; }
+      .plan-list li { margin-bottom: 3px; }
+      .select-plan-btn { padding: 9px 8px; font-size: 0.78rem; border-radius: 9px; }
 
-      .tilt-card p {
-        font-size: 0.76rem;
-        line-height: 1.4;
-      }
-
-      /* Compact Shift Plan Cards in 2 Columns */
-      .seat-status-bar {
-        grid-template-columns: 1fr;
-        gap: 8px;
-      }
-
-      .seat-pill {
-        padding: 10px 12px;
-        font-size: 0.8rem;
-      }
-
-      .plan-badge {
-        font-size: 0.62rem;
-        padding: 2px 7px;
-      }
-
-      .plan-time {
-        font-size: 0.72rem;
-        line-height: 1.3;
-      }
-
-      .plan-price {
-        font-size: 1.42rem;
-        margin: 4px 0 6px;
-      }
-
-      .plan-price span {
-        font-size: 0.7rem;
-      }
-
-      .plan-list {
-        font-size: 0.72rem;
-      }
-
-      .plan-list li {
-        margin-bottom: 3px;
-      }
-
-      .select-plan-btn {
-        padding: 9px 8px;
-        font-size: 0.78rem;
-        border-radius: 9px;
-      }
+      /* Mobile 8-Photo Slider */
+      .slider-shell { border-radius: 16px; }
+      .slide-card { height: 330px; }
+      .slider-arrow { width: 36px; height: 36px; font-size: 1.05rem; }
+      .slider-arrow.prev { left: 8px; }
+      .slider-arrow.next { right: 8px; }
+      .slide-info { padding: 16px 15px 18px; }
+      .slide-title { font-size: 1.08rem; }
+      .slide-desc { font-size: 0.84rem; min-height: 54px; }
+      .zoom-hint { display: none; }
 
       /* Swipeable Reviews on Mobile */
       .reviews-grid {
@@ -991,37 +1017,18 @@
         padding-bottom: 6px;
       }
 
-      .review-card {
-        min-width: 82%;
-        scroll-snap-align: start;
-        padding: 18px;
-      }
+      .review-card { min-width: 82%; scroll-snap-align: start; padding: 18px; }
+      .cyber-box { padding: 22px 16px; }
+      .contact-card, .form-card { padding: 20px 16px; }
 
-      .cyber-box {
-        padding: 22px 16px;
-      }
-
-      .contact-card, .form-card {
-        padding: 20px 16px;
-      }
-
-      /* Neat Compact WhatsApp Pill on Mobile */
-      .wa-float {
-        bottom: 14px;
-        right: 14px;
-        padding: 10px 14px;
-        font-size: 0.82rem;
-      }
-
-      .wa-float .wa-num {
-        display: none;
-      }
+      .wa-float { bottom: 14px; right: 14px; padding: 10px 14px; font-size: 0.82rem; }
+      .wa-float .wa-num { display: none; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Optimized 3D Canvas -->
+  <!-- Mobile-Optimized 3D Background Canvas -->
   <canvas id="bg-3d"></canvas>
 
   <!-- Navigation -->
@@ -1031,7 +1038,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#facilities" data-en="Facilities" data-hi="सुविधाएं">Facilities</a></li>
         <li><a href="#shifts" data-en="Shifts & Fees" data-hi="शिफ्ट और फीस">Shifts & Fees</a></li>
-        <li><a href="#gallery" data-en="Gallery" data-hi="फोटो गैलरी">Gallery</a></li>
+        <li><a href="#gallery" data-en="Campus Tour" data-hi="फोटो टूर">Campus Tour</a></li>
         <li><a href="#cyber" data-en="Form Desk" data-hi="फॉर्म डेस्क">Form Desk</a></li>
         <li><a href="#faq" data-en="FAQ" data-hi="सवाल-जवाब">FAQ</a></li>
         <li><a href="#book" class="nav-cta" data-en="Book Seat" data-hi="सीट बुक करें">Book Seat</a></li>
@@ -1044,14 +1051,13 @@
   <!-- Moving Exam & Notice Ticker -->
   <div class="ticker-wrap">
     <div class="ticker-track">
-      <span>🔥 Admission Open – Free Visit & Trial Available</span>
+      <span>🔥 Admission Open – Free Campus Visit & Trial Available</span>
       <span>📝 REAL CYBER CAFE Form Desk: SSC, UP Police, OTR & Scholarship @ ₹100/Form</span>
-      <span>❄️ Fully AC Cabins • Fiber Wi-Fi • 24x7 Inverter Backup</span>
+      <span>❄️ Fully AC Cabins • Backlit Maps • CCTV & Fire Safety • Separate Washrooms</span>
       <span>📞 Call / WhatsApp: 7355407462</span>
-      <!-- Duplicate for seamless loop -->
-      <span>🔥 Admission Open – Free Visit & Trial Available</span>
+      <span>🔥 Admission Open – Free Campus Visit & Trial Available</span>
       <span>📝 REAL CYBER CAFE Form Desk: SSC, UP Police, OTR & Scholarship @ ₹100/Form</span>
-      <span>❄️ Fully AC Cabins • Fiber Wi-Fi • 24x7 Inverter Backup</span>
+      <span>❄️ Fully AC Cabins • Backlit Maps • CCTV & Fire Safety • Separate Washrooms</span>
       <span>📞 Call / WhatsApp: 7355407462</span>
     </div>
   </div>
@@ -1062,14 +1068,14 @@
       <span class="section-tag" data-en="📍 Trimurtipuram, Jhunsi, Prayagraj" data-hi="📍 त्रिमूर्तिपुरम, झूंसी, प्रयागराज">📍 Trimurtipuram, Jhunsi, Prayagraj</span>
       <h1>
         <span data-en="Focus Better at" data-hi="बेहतर पढ़ाई का शांत माहौल –">Focus Better at</span>
-        <span class="highlight">Vidyapeeth Library</span>
+        <span class="highlight">Vidyapeeth Digital Library</span>
       </h1>
-      <p data-en="A peaceful, fully air-conditioned self-study zone for SSC, UPSC, NDA, UP Police & graduation students—with personal cabins, warm anti-glare lighting, fiber Wi-Fi, and plans starting at ₹300/month." data-hi="SSC, UPSC, NDA, UP Police और ग्रेजुएशन छात्रों के लिए शांत, फुल AC सेल्फ-स्टडी ज़ोन—पर्सनल केबिन, हाई-स्पीड Wi-Fi, रोशनी और मात्र ₹300/महीने से शुरू होने वाले शिफ्ट प्लान के साथ।">
-        A peaceful, fully air-conditioned self-study zone for SSC, UPSC, NDA, UP Police & graduation students—with personal cabins, warm anti-glare lighting, fiber Wi-Fi, and plans starting at ₹300/month.
+      <p data-en="A peaceful, spacious AC self-study zone for SSC, UPSC, NDA, UP Police & graduation students—with personal cabins, backlit reference maps, fiber Wi-Fi, and plans starting at ₹300/month." data-hi="SSC, UPSC, NDA, UP Police और ग्रेजुएशन छात्रों के लिए शांत और विशाल AC सेल्फ-स्टडी ज़ोन—पर्सनल केबिन, बैकलिट नक्शे, हाई-स्पीड Wi-Fi और मात्र ₹300/महीने से शुरू होने वाले शिफ्ट प्लान के साथ।">
+        A peaceful, spacious AC self-study zone for SSC, UPSC, NDA, UP Police & graduation students—with personal cabins, backlit reference maps, fiber Wi-Fi, and plans starting at ₹300/month.
       </p>
       <div class="hero-btns">
-        <a href="#shifts" class="btn-primary" data-en="View Shifts & Fees" data-hi="शिफ्ट और फीस देखें">View Shifts & Fees</a>
-        <a href="tel:+917355407462" class="btn-secondary">📞 7355407462</a>
+        <a href="#gallery" class="btn-primary" data-en="📸 View Campus Tour" data-hi="📸 लाइब्रेरी फोटो देखें">📸 View Campus Tour</a>
+        <a href="#shifts" class="btn-secondary" data-en="Shifts & Fees" data-hi="शिफ्ट और फीस">Shifts & Fees</a>
       </div>
 
       <div class="hero-stats">
@@ -1083,13 +1089,13 @@
         </div>
         <div class="stat">
           <h3>AC + Wi-Fi</h3>
-          <p data-en="Full Backup" data-hi="फुल बैकअप">Full Backup</p>
+          <p data-en="24x7 Backup" data-hi="फुल बैकअप">24x7 Backup</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Facilities Section (2-Column on Mobile) -->
+  <!-- Facilities Section (2-Col on Mobile) -->
   <section id="facilities">
     <span class="section-tag" data-en="Why Choose Us" data-hi="हमारी सुविधाएं">Why Choose Us</span>
     <h2 class="section-title" data-en="Designed for Deep Focus" data-hi="बिना रुकावट लंबी पढ़ाई के लिए">Designed for Deep Focus</h2>
@@ -1101,7 +1107,7 @@
       <div class="tilt-card">
         <div class="card-icon">❄️</div>
         <h3 data-en="Fully AC Hall" data-hi="फुल AC हॉल">Fully AC Hall</h3>
-        <p data-en="Cool & comfortable temperature all day for summer and afternoon study." data-hi="गर्मी और दोपहर में भी आरामदायक ठंडा माहौल।">Cool & comfortable temperature all day for summer and afternoon study.</p>
+        <p data-en="Multiple ACs keep the hall cool & comfortable all day." data-hi="गर्मी और दोपहर में भी आरामदायक ठंडा माहौल।">Multiple ACs keep the hall cool & comfortable all day.</p>
       </div>
       <div class="tilt-card">
         <div class="card-icon">📶</div>
@@ -1109,53 +1115,53 @@
         <p data-en="Smooth high-speed internet for online classes, mock tests & PDFs." data-hi="ऑनलाइन क्लास, मॉक टेस्ट और PDF के लिए तेज़ इंटरनेट।">Smooth high-speed internet for online classes, mock tests & PDFs.</p>
       </div>
       <div class="tilt-card">
-        <div class="card-icon">🔐</div>
-        <h3 data-en="Lockers & Socket" data-hi="लॉकर और चार्जिंग">Lockers & Socket</h3>
-        <p data-en="Personal power socket at every seat with optional book locker." data-hi="हर डेस्क पर चार्जिंग पॉइंट और किताबों के लिए लॉकर सुविधा।">Personal power socket at every seat with optional book locker.</p>
+        <div class="card-icon">🔌</div>
+        <h3 data-en="Sockets & Bookshelf" data-hi="चार्जिंग व बुकशेल्फ">Sockets & Bookshelf</h3>
+        <p data-en="Personal power socket at every desk with wall-mounted bookshelves." data-hi="हर डेस्क पर चार्जिंग पॉइंट और दीवार पर लगे बुकशेल्फ।">Personal power socket at every desk with wall-mounted bookshelves.</p>
       </div>
       <div class="tilt-card">
         <div class="card-icon">🗺️</div>
-        <h3 data-en="Wall Maps" data-hi="दीवार पर नक्शे">Wall Maps</h3>
-        <p data-en="World, India, UP & Prayagraj wall maps with warm backlit visibility." data-hi="विश्व, भारत, यूपी और प्रयागराज के नक्शे त्वरित रिवीजन के लिए।">World, India, UP & Prayagraj wall maps with warm backlit visibility.</p>
+        <h3 data-en="Backlit Wall Maps" data-hi="बैकलिट वॉल मैप्स">Backlit Wall Maps</h3>
+        <p data-en="Glowing India, UP & World maps on walls for fast revision." data-hi="त्वरित रिवीजन के लिए भारत, यूपी और विश्व के रोशन नक्शे।">Glowing India, UP & World maps on walls for fast revision.</p>
       </div>
       <div class="tilt-card">
         <div class="card-icon">💧</div>
-        <h3 data-en="RO Chilled Water" data-hi="ठंडा RO पानी">RO Chilled Water</h3>
-        <p data-en="Clean, cold RO drinking water and neat washroom facilities." data-hi="साफ ठंडा पीने का पानी और स्वच्छ वॉशरूम की व्यवस्था।">Clean, cold RO drinking water and neat washroom facilities.</p>
+        <h3 data-en="RO Water & Hygiene" data-hi="RO पानी व स्वच्छता">RO Water & Hygiene</h3>
+        <p data-en="Chilled RO drinking water & separate clean Girls/Boys washrooms." data-hi="ठंडा RO पानी और गर्ल्स/बॉयज़ के लिए अलग साफ वॉशरूम।">Chilled RO drinking water & separate clean Girls/Boys washrooms.</p>
       </div>
       <div class="tilt-card">
-        <div class="card-icon">🔇</div>
-        <h3 data-en="Pin-Drop Silence" data-hi="बिल्कुल शांत माहौल">Pin-Drop Silence</h3>
-        <p data-en="Numbered cabins, strict discipline, CCTV & full inverter backup." data-hi="नंबर वाली सीटें, अनुशासन, CCTV और फुल इनवर्टर बैकअप।">Numbered cabins, strict discipline, CCTV & full inverter backup.</p>
+        <div class="card-icon">🛡️</div>
+        <h3 data-en="CCTV & Fire Safety" data-hi="CCTV व सुरक्षा">CCTV & Fire Safety</h3>
+        <p data-en="24x7 CCTV cameras, First-Aid kit, Fire Alarm & Fire Extinguisher." data-hi="CCTV कैमरे, फर्स्ट-एड किट, फायर अलार्म और फायर एक्सटिंग्विशर।">24x7 CCTV cameras, First-Aid kit, Fire Alarm & Fire Extinguisher.</p>
       </div>
     </div>
   </section>
 
-  <!-- Shifts & Fees Section (2-Column on Mobile + Live Seat Badges) -->
+  <!-- Shifts & Fees Section (2-Col on Mobile) -->
   <section id="shifts">
     <span class="section-tag" data-en="Affordable Plans" data-hi="किफायती फीस प्लान">Affordable Plans</span>
     <h2 class="section-title" data-en="Shifts & Fee Structure" data-hi="शिफ्ट टाइमिंग और मासिक फीस">Shifts & Fee Structure</h2>
-    <p class="section-sub" data-en="Pick a single shift or save more with combo plans. Tap any card to book on WhatsApp." data-hi="अपनी सुविधा के अनुसार सिंगल या कॉम्बो शिफ्ट चुनें। किसी भी कार्ड पर टैप करके सीट बुक करें।">
-      Pick a single shift or save more with combo plans. Tap any card to book on WhatsApp.
+    <p class="section-sub" data-en="Pick a single shift or save more with combo plans. Tap any plan below to send a quick booking inquiry on WhatsApp." data-hi="अपनी सुविधा के अनुसार सिंगल या कॉम्बो शिफ्ट चुनें। नीचे किसी भी प्लान पर टैप करके सीधे व्हाट्सएप पर बुकिंग करें।">
+      Pick a single shift or save more with combo plans. Tap any plan below to send a quick booking inquiry on WhatsApp.
     </p>
 
-    <!-- Live Seat Status Bar (Edit counts in JS at bottom) -->
-    <div class="seat-status-bar">
-      <div class="seat-pill">
-        <strong data-en="Morning (07:30–01:30)" data-hi="सुबह (07:30–01:30)">Morning (07:30–01:30)</strong>
-        <span class="status-dot status-amber" id="statusMorning">● 4 Seats Left</span>
+    <!-- Clean Shift Timings Bar -->
+    <div class="shift-timing-bar">
+      <div class="timing-pill">
+        <strong data-en="Morning: 07:30 AM – 01:30 PM" data-hi="सुबह: 07:30 AM – 01:30 PM">Morning: 07:30 AM – 01:30 PM</strong>
+        <span class="open-badge" data-en="● Open" data-hi="● खुला है">● Open</span>
       </div>
-      <div class="seat-pill">
-        <strong data-en="Evening (01:30–07:30)" data-hi="शाम (01:30–07:30)">Evening (01:30–07:30)</strong>
-        <span class="status-dot status-red" id="statusEvening">● Filling Fast</span>
+      <div class="timing-pill">
+        <strong data-en="Evening: 01:30 PM – 07:30 PM" data-hi="शाम: 01:30 PM – 07:30 PM">Evening: 01:30 PM – 07:30 PM</strong>
+        <span class="open-badge" data-en="● Open" data-hi="● खुला है">● Open</span>
       </div>
-      <div class="seat-pill">
-        <strong data-en="Night (07:30–12:00)" data-hi="रात (07:30–12:00)">Night (07:30–12:00)</strong>
-        <span class="status-dot status-green" id="statusNight">● Available</span>
+      <div class="timing-pill">
+        <strong data-en="Night: 07:30 PM – 12:00 AM" data-hi="रात: 07:30 PM – 12:00 AM">Night: 07:30 PM – 12:00 AM</strong>
+        <span class="open-badge" data-en="● Open" data-hi="● खुला है">● Open</span>
       </div>
     </div>
 
-    <!-- 6 Plans: 3x2 on Desktop, 2x3 (Left & Right) on Mobile -->
+    <!-- 6 Plans: 3x2 Desktop, 2x3 Left-Right on Mobile -->
     <div class="grid-cards">
       <div class="tilt-card plan-card">
         <div>
@@ -1249,54 +1255,44 @@
     </div>
   </section>
 
-  <!-- Photo Gallery Section -->
+  <!-- ==================== 8-PHOTO AUTO + SWIPEABLE CAMPUS TOUR SLIDER ==================== -->
   <section id="gallery">
-    <span class="section-tag" data-en="Inside Our Campus" data-hi="लाइब्रेरी की झलक">Inside Our Campus</span>
-    <h2 class="section-title" data-en="Library Photo Gallery" data-hi="हमारी लाइब्रेरी देखें">Library Photo Gallery</h2>
-    <p class="section-sub" data-en="Clean study cabins, bright desks, and hygienic facilities—tap any photo to view full screen." data-hi="साफ-सुथरे स्टडी केबिन, डेस्क और स्वच्छ परिसर—फुल स्क्रीन देखने के लिए फोटो पर टैप करें।">
-      Clean study cabins, bright desks, and hygienic facilities—tap any photo to view full screen.
+    <span class="section-tag" data-en="Virtual Campus Tour (8 Photos)" data-hi="लाइब्रेरी वर्चुअल टूर (8 फोटो)">Virtual Campus Tour (8 Photos)</span>
+    <h2 class="section-title" data-en="Inside Vidyapeeth Digital Library" data-hi="विद्यापीठ डिजिटल लाइब्रेरी की झलक">Inside Vidyapeeth Digital Library</h2>
+    <p class="section-sub" data-en="Auto-sliding campus tour—swipe left or right anytime to explore from the main entrance to our AC study hall and modern washrooms." data-hi="ऑटो-स्लाइड होने वाला लाइब्रेरी टूर—आप कभी भी बाएं या दाएं स्लाइड करके मुख्य प्रवेश द्वार से लेकर AC स्टडी हॉल और वॉशरूम देख सकते हैं।">
+      Auto-sliding campus tour—swipe left or right anytime to explore from the main entrance to our AC study hall and modern washrooms.
     </p>
 
-    <!-- Apne GitHub repo mein 'photos' folder banakar cabins.jpg, desk.jpg, entrance.jpg, washroom.jpg daal dena -->
-    <div class="gallery-grid">
-      <div class="gallery-item" data-caption="AC Study Cabin Hall">
-        <img src="photos/cabins.jpg" alt="Vidyapeeth Library AC Study Cabins" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-        <div class="gallery-fallback">
-          <span>🪑</span>
-          <strong data-en="AC Study Cabins" data-hi="AC स्टडी केबिन">AC Study Cabins</strong>
-          <small>Add photos/cabins.jpg</small>
+    <div class="slider-shell" id="sliderShell">
+      <div class="slider-stage" id="sliderStage">
+        <div class="slide-counter" id="slideCounter">1 / 8</div>
+
+        <div class="slider-top-right">
+          <div class="zoom-hint" data-en="🔍 Tap to zoom" data-hi="🔍 ज़ूम करें">🔍 Tap to zoom</div>
+          <button type="button" class="autoplay-btn" id="autoplayToggle" aria-label="Toggle auto-slide">⏸ Auto</button>
         </div>
-        <div class="gallery-caption" data-en="AC Study Cabins" data-hi="AC स्टडी केबिन">AC Study Cabins</div>
+
+        <button type="button" class="slider-arrow prev" id="prevSlide" aria-label="Previous photo">‹</button>
+        <button type="button" class="slider-arrow next" id="nextSlide" aria-label="Next photo">›</button>
+
+        <!-- 8 Slides Built Automatically from CAMPUS_SLIDES in JS -->
+        <div class="slider-track" id="sliderTrack"></div>
       </div>
 
-      <div class="gallery-item" data-caption="Clean Desk & Lighting">
-        <img src="photos/desk.jpg" alt="Study Desk and Lighting" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-        <div class="gallery-fallback">
-          <span>💡</span>
-          <strong data-en="Study Desk Setup" data-hi="स्टडी डेस्क सेटअप">Study Desk Setup</strong>
-          <small>Add photos/desk.jpg</small>
-        </div>
-        <div class="gallery-caption" data-en="Study Desk Setup" data-hi="स्टडी डेस्क सेटअप">Study Desk Setup</div>
+      <!-- Smooth 4-Second Auto-Play Progress Bar -->
+      <div class="slider-progress">
+        <div class="slider-progress-fill" id="sliderProgressFill"></div>
       </div>
 
-      <div class="gallery-item" data-caption="Vidyapeeth Entrance">
-        <img src="photos/entrance.jpg" alt="Vidyapeeth Library Entrance" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-        <div class="gallery-fallback">
-          <span>🏛️</span>
-          <strong data-en="Main Entrance" data-hi="मुख्य प्रवेश द्वार">Main Entrance</strong>
-          <small>Add photos/entrance.jpg</small>
+      <!-- Dynamic Details Below Each Photo -->
+      <div class="slide-info">
+        <div class="slide-info-top">
+          <span class="slide-cat" id="slideCat">01 • Main Entrance</span>
+          <span class="swipe-tip" data-en="← Swipe or tap dots →" data-hi="← स्लाइड करें या डॉट्स दबाएं →">← Swipe or tap dots →</span>
         </div>
-        <div class="gallery-caption" data-en="Main Entrance" data-hi="मुख्य प्रवेश द्वार">Main Entrance</div>
-      </div>
-
-      <div class="gallery-item" data-caption="Clean Washroom & RO Water">
-        <img src="photos/washroom.jpg" alt="Clean Washroom and RO Water" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-        <div class="gallery-fallback">
-          <span>💧</span>
-          <strong data-en="RO Water & Hygiene" data-hi="RO पानी व स्वच्छता">RO Water & Hygiene</strong>
-          <small>Add photos/washroom.jpg</small>
-        </div>
-        <div class="gallery-caption" data-en="RO Water & Hygiene" data-hi="RO पानी व स्वच्छता">RO Water & Hygiene</div>
+        <h3 class="slide-title" id="slideTitle">Vidyapeeth Digital Library – Main Entrance</h3>
+        <p class="slide-desc" id="slideDesc">Loading campus tour...</p>
+        <div class="slider-dots" id="sliderDots"></div>
       </div>
     </div>
   </section>
@@ -1335,8 +1331,8 @@
   <section id="reviews">
     <span class="section-tag" data-en="Student Feedback" data-hi="छात्रों का अनुभव">Student Feedback</span>
     <h2 class="section-title" data-en="Trusted by Local Aspirants" data-hi="हमारे छात्र क्या कहते हैं">Trusted by Local Aspirants</h2>
-    <p class="section-sub" data-en="Hear from regular students preparing for competitive exams at Vidyapeeth Library." data-hi="विद्यापीठ लाइब्रेरी में नियमित पढ़ाई करने वाले छात्रों के अनुभव।">
-      Hear from regular students preparing for competitive exams at Vidyapeeth Library.
+    <p class="section-sub" data-en="Hear from regular students preparing for competitive exams at Vidyapeeth Digital Library." data-hi="विद्यापीठ डिजिटल लाइब्रेरी में नियमित पढ़ाई करने वाले छात्रों के अनुभव।">
+      Hear from regular students preparing for competitive exams at Vidyapeeth Digital Library.
     </p>
 
     <div class="reviews-grid">
@@ -1380,8 +1376,8 @@
           <span data-en="Can I visit and take a trial before joining?" data-hi="क्या जॉइन करने से पहले लाइब्रेरी देख सकते हैं या ट्रायल मिल सकता है?">Can I visit and take a trial before joining?</span>
           <span class="faq-plus">+</span>
         </button>
-        <div class="faq-a" data-en="Yes! You can visit Vidyapeeth Library in Trimurtipuram anytime between 7:30 AM and 9:00 PM to check the AC hall, seats, and atmosphere before paying." data-hi="हाँ बिल्कुल! आप सुबह 7:30 से रात 9:00 बजे के बीच आकर AC हॉल, सीटिंग और माहौल खुद देख सकते हैं।">
-          Yes! You can visit Vidyapeeth Library in Trimurtipuram anytime between 7:30 AM and 9:00 PM to check the AC hall, seats, and atmosphere before paying.
+        <div class="faq-a" data-en="Yes! You can visit Vidyapeeth Digital Library in Trimurtipuram anytime between 7:30 AM and 9:00 PM to check the AC hall, seats, and atmosphere before paying." data-hi="हाँ बिल्कुल! आप सुबह 7:30 से रात 9:00 बजे के बीच आकर AC हॉल, सीटिंग और माहौल खुद देख सकते हैं।">
+          Yes! You can visit Vidyapeeth Digital Library in Trimurtipuram anytime between 7:30 AM and 9:00 PM to check the AC hall, seats, and atmosphere before paying.
         </div>
       </div>
 
@@ -1429,8 +1425,8 @@
       <div class="contact-card">
         <div class="contact-item">
           <h4 data-en="📍 Address" data-hi="📍 पता">📍 Address</h4>
-          <p data-en="Vidyapeeth Library, Trimurtipuram, Jhunsi, Prayagraj, UP – 211019" data-hi="विद्यापीठ लाइब्रेरी, त्रिमूर्तिपुरम, झूंसी, प्रयागराज, उत्तर प्रदेश – 211019">
-            Vidyapeeth Library, Trimurtipuram, Jhunsi, Prayagraj, UP – 211019
+          <p data-en="Vidyapeeth Digital Library, Trimurtipuram, Jhunsi, Prayagraj, UP – 211019" data-hi="विद्यापीठ डिजिटल लाइब्रेरी, त्रिमूर्तिपुरम, झूंसी, प्रयागराज, उत्तर प्रदेश – 211019">
+            Vidyapeeth Digital Library, Trimurtipuram, Jhunsi, Prayagraj, UP – 211019
           </p>
         </div>
         <div class="contact-item">
@@ -1446,7 +1442,6 @@
           </p>
         </div>
 
-        <!-- Embedded Google Map -->
         <div class="map-box">
           <iframe
             title="Vidyapeeth Library Location Map"
@@ -1493,15 +1488,16 @@
     </div>
   </section>
 
-  <!-- Image Lightbox -->
+  <!-- Full-Screen Photo Zoom Lightbox -->
   <div class="lightbox" id="lightbox">
     <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
-    <img id="lightboxImg" src="" alt="Library Preview" />
+    <img id="lightboxImg" src="" alt="Campus Photo Zoom" />
+    <div class="lightbox-caption" id="lightboxCaption"></div>
   </div>
 
   <!-- Compact Floating WhatsApp Button -->
   <a
-    href="https://wa.me/917355407462?text=Hello%20Vidyapeeth%20Library!%20Mujhe%20seat%20book%20karni%20hai."
+    href="https://wa.me/917355407462?text=Hello%20Vidyapeeth%20Digital%20Library!%20Mujhe%20seat%20book%20karni%20hai."
     target="_blank"
     class="wa-float"
     aria-label="WhatsApp Chat"
@@ -1510,42 +1506,300 @@
   </a>
 
   <footer>
-    <p>© 2026 Vidyapeeth Library, Trimurtipuram, Jhunsi, Prayagraj • +91 73554 07462</p>
+    <p>© 2026 Vidyapeeth Digital Library, Trimurtipuram, Jhunsi, Prayagraj • +91 73554 07462</p>
   </footer>
 
   <script>
-    // =========================================================
-    // EASY EDIT CONFIG: Yahan se apni seat availability badal lo
-    // =========================================================
-    const SEAT_STATUS = {
-      morning: { text: "● 4 Seats Left", type: "status-amber" },
-      evening: { text: "● Filling Fast", type: "status-red" },
-      night:   { text: "● Available",    type: "status-green" }
-    };
-
+    // =========================================================================
+    // 1. CONFIG & 8-PHOTO CAMPUS TOUR DATA (photos/1.jpg se photos/8.jpg)
+    // =========================================================================
     const WHATSAPP_NUMBER = "917355407462";
+    const AUTO_SLIDE_MS = 4000; // 4 seconds per photo
 
-    // Apply Seat Status
-    function applySeatStatus(id, cfg) {
-      const el = document.getElementById(id);
-      if (!el) return;
-      el.textContent = cfg.text;
-      el.className = "status-dot " + cfg.type;
+    const CAMPUS_SLIDES = [
+      {
+        src: "photos/1.jpg",
+        icon: "🏛️",
+        catEn: "01 • Main Entrance",
+        catHi: "01 • मुख्य प्रवेश द्वार",
+        titleEn: "Vidyapeeth Digital Library – Main Entrance",
+        titleHi: "विद्यापीठ डिजिटल लाइब्रेरी – मुख्य प्रवेश द्वार",
+        descEn: "Well-lit, clean staircase entry with potted greenery, dustbin, and glass door leading directly into our peaceful study campus.",
+        descHi: "साफ-सुथरी सीढ़ियां, अच्छी रोशनी, हरे पौधे और कांच के दरवाज़े के साथ शांत लाइब्रेरी परिसर में प्रवेश।"
+      },
+      {
+        src: "photos/2.jpg",
+        icon: "🧾",
+        catEn: "02 • Reception & RO Water",
+        catHi: "02 • रिसेप्शन व RO पानी",
+        titleEn: "Reception Desk & Chilled RO Drinking Water",
+        titleHi: "रिसेप्शन डेस्क और ठंडे RO पीने के पानी की सुविधा",
+        descEn: "Neat marble-top reception counter for admission & seat inquiry, with clean chilled RO water conveniently placed right beside the entry.",
+        descHi: "एडमिशन और सीट जानकारी के लिए सुव्यवस्थित रिसेप्शन डेस्क, और पास में ही साफ ठंडे RO पीने के पानी की व्यवस्था।"
+      },
+      {
+        src: "photos/3.jpg",
+        icon: "💻",
+        catEn: "03 • Office & Form Desk",
+        catHi: "03 • ऑफिस व फॉर्म डेस्क",
+        titleEn: "CCTV-Monitored Reception & Online Form Desk",
+        titleHi: "CCTV निगरानी में ऑफिस और ऑनलाइन फॉर्म डेस्क",
+        descEn: "Dedicated desk for student support and REAL CYBER CAFE exam form filling (SSC, UP Police, OTR & Scholarships) under 24x7 CCTV surveillance.",
+        descHi: "24x7 CCTV निगरानी में छात्र सहायता और REAL CYBER CAFE फॉर्म डेस्क—SSC, UP Police, OTR और स्कॉलरशिप फॉर्म के लिए।"
+      },
+      {
+        src: "photos/4.jpg",
+        icon: "🪑",
+        catEn: "04 • Main Study Hall",
+        catHi: "04 • मुख्य स्टडी हॉल",
+        titleEn: "Air-Conditioned Study Hall & Numbered Cabins",
+        titleHi: "फुल AC स्टडी हॉल और नंबर वाले केबिन",
+        descEn: "Spacious, bright AC hall with numbered study cabins, comfortable mesh chairs, backlit India wall map, and motivating wall frames.",
+        descHi: "विशाल और रोशन AC हॉल में नंबर वाले स्टडी केबिन, आरामदायक कुर्सियां, बैकलिट इंडिया मैप और मोटिवेशनल फ्रेम।"
+      },
+      {
+        src: "photos/5.jpg",
+        icon: "📚",
+        catEn: "05 • Cabins & Bookshelves",
+        catHi: "05 • केबिन व बुकशेल्फ",
+        titleEn: "Dedicated Cabins, Wall Bookshelves & Multiple ACs",
+        titleHi: "पर्सनल केबिन, वॉल बुकशेल्फ और मल्टीपल AC",
+        descEn: "Partitioned study desks with individual power sockets, wall-mounted reference bookshelves, and multiple ACs for complete summer comfort.",
+        descHi: "हर सीट पर पर्सनल चार्जिंग सॉकेट, दीवार पर लगे रेफरेंस बुकशेल्फ और गर्मी से बचाव के लिए मल्टीपल AC।"
+      },
+      {
+        src: "photos/6.jpg",
+        icon: "🗺️",
+        catEn: "06 • Maps & Safety",
+        catHi: "06 • नक्शे व सुरक्षा",
+        titleEn: "Backlit Reference Maps, Fire Safety & First-Aid",
+        titleHi: "बैकलिट नक्शे, फायर सेफ्टी और फर्स्ट-एड व्यवस्था",
+        descEn: "Warm backlit India, UP, and World maps for quick revision, along with CCTV camera, wall bookshelf, First-Aid box, Fire Alarm, and Fire Extinguisher.",
+        descHi: "रिवीजन के लिए रोशन भारत, यूपी व विश्व के नक्शे, साथ ही CCTV कैमरा, बुकशेल्फ, फर्स्ट-एड बॉक्स, फायर अलार्म और फायर एक्सटिंग्विशर।"
+      },
+      {
+        src: "photos/7.jpg",
+        icon: "🚪",
+        catEn: "07 • Washroom Corridor",
+        catHi: "07 • वॉशरूम कॉरिडोर",
+        titleEn: "Separate Girls & Boys Washroom Corridor",
+        titleHi: "लड़कियों और लड़कों के लिए अलग वॉशरूम कॉरिडोर",
+        descEn: "Clean, well-ventilated hallway with clearly marked separate washrooms for girls and boys, neat floor runner mat, and fresh indoor plant.",
+        descHi: "साफ-सुथरा और हवादार कॉरिडोर जहां लड़कियों और लड़कों के लिए अलग-अलग वॉशरूम की सुरक्षित व्यवस्था है।"
+      },
+      {
+        src: "photos/8.jpg",
+        icon: "✨",
+        catEn: "08 • Modern Washroom",
+        catHi: "08 • मॉडर्न वॉशरूम",
+        titleEn: "Clean & Hygienic Modern Washroom",
+        titleHi: "साफ और हाइजीनिक मॉडर्न वॉशरूम",
+        descEn: "Regularly sanitized grey-tiled washroom equipped with LED backlit mirror, liquid handwash, clean towel, dustbin, and automatic air freshener.",
+        descHi: "नियमित सफाई वाला आधुनिक वॉशरूम—LED बैकलिट मिरर, हैंडवॉश, साफ तौलिया, डस्टबिन और ऑटोमैटिक एयर फ्रेशनर के साथ।"
+      }
+    ];
+
+    let currentLang = "en";
+    let currentSlide = 0;
+    let autoPlayEnabled = true;
+    let isHovered = false;
+    let isTouching = false;
+    let autoTimer = null;
+
+    // =========================================================================
+    // 2. AUTO-PLAY + SWIPEABLE 8-PHOTO SLIDER
+    // =========================================================================
+    const sliderShell = document.getElementById('sliderShell');
+    const sliderStage = document.getElementById('sliderStage');
+    const sliderTrack = document.getElementById('sliderTrack');
+    const sliderDots = document.getElementById('sliderDots');
+    const slideCounter = document.getElementById('slideCounter');
+    const slideCat = document.getElementById('slideCat');
+    const slideTitle = document.getElementById('slideTitle');
+    const slideDesc = document.getElementById('slideDesc');
+    const progressFill = document.getElementById('sliderProgressFill');
+    const autoplayToggle = document.getElementById('autoplayToggle');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+
+    function resetProgressBar(animate) {
+      progressFill.style.transition = 'none';
+      progressFill.style.width = '0%';
+      if (!animate) return;
+      void progressFill.offsetWidth;
+      progressFill.style.transition = `width ${AUTO_SLIDE_MS}ms linear`;
+      progressFill.style.width = '100%';
     }
-    applySeatStatus("statusMorning", SEAT_STATUS.morning);
-    applySeatStatus("statusEvening", SEAT_STATUS.evening);
-    applySeatStatus("statusNight", SEAT_STATUS.night);
 
-    // 1. Mobile Navigation Toggle
+    function stopAutoSlide() {
+      if (autoTimer) {
+        clearInterval(autoTimer);
+        autoTimer = null;
+      }
+      resetProgressBar(false);
+    }
+
+    function startAutoSlide() {
+      stopAutoSlide();
+      if (!autoPlayEnabled || isHovered || isTouching || lightbox.classList.contains('open') || document.hidden) {
+        return;
+      }
+      resetProgressBar(true);
+      autoTimer = setInterval(() => {
+        goToSlide(currentSlide + 1, false);
+        resetProgressBar(true);
+      }, AUTO_SLIDE_MS);
+    }
+
+    function updateAutoplayLabel() {
+      if (autoPlayEnabled) {
+        autoplayToggle.textContent = currentLang === 'hi' ? '⏸ ऑटो' : '⏸ Auto';
+      } else {
+        autoplayToggle.textContent = currentLang === 'hi' ? '▶ चलाएं' : '▶ Play';
+      }
+    }
+
+    function buildSlider() {
+      sliderTrack.innerHTML = '';
+      sliderDots.innerHTML = '';
+
+      CAMPUS_SLIDES.forEach((s, idx) => {
+        const slideEl = document.createElement('div');
+        slideEl.className = 'slide-card';
+        slideEl.innerHTML = `
+          <img src="${s.src}" alt="${s.titleEn}" loading="${idx === 0 ? 'eager' : 'lazy'}"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="slide-fallback">
+            <span>${s.icon}</span>
+            <strong>${s.titleEn}</strong>
+            <small>Upload ${s.src} in your photos folder</small>
+          </div>
+        `;
+        slideEl.addEventListener('click', () => {
+          const img = slideEl.querySelector('img');
+          if (img && img.style.display !== 'none' && img.complete && img.naturalWidth > 0) {
+            lightboxImg.src = img.src;
+            lightboxCaption.textContent = currentLang === 'hi' ? s.titleHi : s.titleEn;
+            lightbox.classList.add('open');
+            stopAutoSlide();
+          }
+        });
+        sliderTrack.appendChild(slideEl);
+
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'slider-dot' + (idx === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', `Go to photo ${idx + 1}`);
+        dot.addEventListener('click', () => goToSlide(idx, true));
+        sliderDots.appendChild(dot);
+      });
+
+      updateSlideUI();
+      updateAutoplayLabel();
+      startAutoSlide();
+    }
+
+    function updateSlideUI() {
+      sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+      slideCounter.textContent = `${currentSlide + 1} / ${CAMPUS_SLIDES.length}`;
+
+      const active = CAMPUS_SLIDES[currentSlide];
+      slideCat.textContent = currentLang === 'hi' ? active.catHi : active.catEn;
+      slideTitle.textContent = currentLang === 'hi' ? active.titleHi : active.titleEn;
+      slideDesc.textContent = currentLang === 'hi' ? active.descHi : active.descEn;
+
+      document.querySelectorAll('.slider-dot').forEach((d, i) => {
+        d.classList.toggle('active', i === currentSlide);
+      });
+    }
+
+    function goToSlide(index, resetTimer = true) {
+      const total = CAMPUS_SLIDES.length;
+      currentSlide = (index + total) % total;
+      updateSlideUI();
+      if (resetTimer) startAutoSlide();
+    }
+
+    document.getElementById('prevSlide').addEventListener('click', (e) => {
+      e.stopPropagation();
+      goToSlide(currentSlide - 1, true);
+    });
+
+    document.getElementById('nextSlide').addEventListener('click', (e) => {
+      e.stopPropagation();
+      goToSlide(currentSlide + 1, true);
+    });
+
+    autoplayToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      autoPlayEnabled = !autoPlayEnabled;
+      updateAutoplayLabel();
+      if (autoPlayEnabled) startAutoSlide();
+      else stopAutoSlide();
+    });
+
+    // Pause on desktop hover
+    sliderShell.addEventListener('mouseenter', () => {
+      isHovered = true;
+      stopAutoSlide();
+    });
+    sliderShell.addEventListener('mouseleave', () => {
+      isHovered = false;
+      startAutoSlide();
+    });
+
+    // Pause on touch + mobile swipe support
+    let touchStartX = 0;
+    let touchStartY = 0;
+    sliderStage.addEventListener('touchstart', (e) => {
+      isTouching = true;
+      stopAutoSlide();
+      touchStartX = e.changedTouches[0].clientX;
+      touchStartY = e.changedTouches[0].clientY;
+    }, { passive: true });
+
+    sliderStage.addEventListener('touchend', (e) => {
+      isTouching = false;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      const dy = e.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+        if (dx < 0) goToSlide(currentSlide + 1, true);
+        else goToSlide(currentSlide - 1, true);
+      } else {
+        startAutoSlide();
+      }
+    }, { passive: true });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stopAutoSlide();
+      else startAutoSlide();
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      startAutoSlide();
+    }
+
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    buildSlider();
+
+    // =========================================================================
+    // 3. NAVIGATION, LANGUAGE TOGGLE, FAQ & WHATSAPP BOOKING
+    // =========================================================================
     const menuBtn = document.getElementById('menuBtn');
     const navLinks = document.getElementById('navLinks');
+    const shiftSelect = document.getElementById('shiftSelect');
+
     menuBtn.addEventListener('click', () => navLinks.classList.toggle('active'));
     document.querySelectorAll('.nav-links a').forEach(link => {
       link.addEventListener('click', () => navLinks.classList.remove('active'));
     });
 
-    // 2. 1-Click English / Hindi Language Toggle
-    let currentLang = "en";
     const langToggle = document.getElementById('langToggle');
     langToggle.addEventListener('click', () => {
       currentLang = currentLang === "en" ? "hi" : "en";
@@ -1553,10 +1807,10 @@
       document.querySelectorAll('[data-en][data-hi]').forEach(el => {
         el.textContent = el.getAttribute('data-' + currentLang);
       });
+      updateSlideUI();
+      updateAutoplayLabel();
     });
 
-    // 3. Auto-Select Plan in Booking Form
-    const shiftSelect = document.getElementById('shiftSelect');
     document.querySelectorAll('.select-plan-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         shiftSelect.value = btn.getAttribute('data-plan');
@@ -1565,7 +1819,6 @@
       });
     });
 
-    // 4. FAQ Accordion
     document.querySelectorAll('.faq-q').forEach(btn => {
       btn.addEventListener('click', () => {
         const item = btn.parentElement;
@@ -1575,24 +1828,7 @@
       });
     });
 
-    // 5. Photo Gallery Lightbox
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightboxImg');
-    document.querySelectorAll('.gallery-item').forEach(item => {
-      item.addEventListener('click', () => {
-        const img = item.querySelector('img');
-        if (img && img.style.display !== 'none' && img.complete && img.naturalWidth > 0) {
-          lightboxImg.src = img.src;
-          lightbox.classList.add('open');
-        }
-      });
-    });
-    document.getElementById('lightboxClose').addEventListener('click', () => lightbox.classList.remove('open'));
-    lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox) lightbox.classList.remove('open');
-    });
-
-    // 6. 3D Hover Tilt ONLY on Desktop Mouse (Smooth Scroll on Mobile)
+    // 3D Tilt only on desktop mouse
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
       document.querySelectorAll('.tilt-card').forEach(card => {
         card.addEventListener('mousemove', (e) => {
@@ -1609,7 +1845,6 @@
       });
     }
 
-    // 7. WhatsApp Booking Form
     document.getElementById('bookingForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const name = document.getElementById('studentName').value.trim();
@@ -1618,17 +1853,19 @@
       const plan = shiftSelect.value;
 
       const msg =
-        `Hello Vidyapeeth Library!%0A` +
+        `Hello Vidyapeeth Digital Library!%0A` +
         `Name: ${encodeURIComponent(name)}%0A` +
         `Phone: ${encodeURIComponent(phone)}%0A` +
         `Preparing For: ${encodeURIComponent(exam)}%0A` +
         `Selected Plan: ${encodeURIComponent(plan)}%0A` +
-        `Please confirm seat availability.`;
+        `Please share admission details and seat availability.`;
 
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank');
     });
 
-    // 8. Mobile-Optimized Three.js 3D Background
+    // =========================================================================
+    // 4. MOBILE-OPTIMIZED THREE.JS 3D BACKGROUND
+    // =========================================================================
     try {
       const isMobile = window.innerWidth < 768;
       const canvas = document.getElementById('bg-3d');
@@ -1666,7 +1903,6 @@
         return g;
       }
 
-      // Fewer objects on mobile for lag-free FPS
       const bookCount = isMobile ? 5 : 12;
       const colors = [0xf59e0b, 0x2563eb, 0x10b981, 0xe11d48, 0x8b5cf6, 0x0284c7];
       const books = [];
