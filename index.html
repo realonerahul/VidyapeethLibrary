@@ -2,24 +2,42 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vidyapeeth Digital Library | Self-Study Zone & Form Center</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <!-- Three.js CDN for 3D Background -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Vidyapeeth Library | AC Self-Study Zone & Form Center, Jhunsi Prayagraj</title>
+  <meta name="description" content="Fully AC self-study library in Trimurtipuram, Jhunsi, Prayagraj. 3 flexible shifts starting ₹300/month, high-speed Wi-Fi, lockers, RO water & ₹100 govt exam form desk." />
+
+  <!-- WhatsApp / Instagram Link Preview (Open Graph Tags) -->
+  <meta property="og:title" content="Vidyapeeth Library – AC Self-Study Zone, Jhunsi Prayagraj" />
+  <meta property="og:description" content="Morning, Evening & Night shifts starting ₹300/month. AC Cabins, Fiber Wi-Fi, 24x7 Inverter Backup & Online Form Desk. Call/WhatsApp: 7355407462" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://realonerahul.github.io/VidyapeethLibrary/" />
+  <!-- Apni library ki main photo upload karne ke baad uska link niche daal dena -->
+  <meta property="og:image" content="https://realonerahul.github.io/VidyapeethLibrary/photos/cabins.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#070b14" />
+
+  <!-- Browser Tab Icon (Favicon) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b14'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='800' font-size='34' fill='%23f59e0b'%3EV%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts (English + Crisp Hindi Devanagari) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Three.js CDN -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
   <style>
     :root {
       --bg-dark: #070b14;
-      --bg-card: rgba(17, 25, 45, 0.68);
+      --bg-card: rgba(17, 25, 45, 0.72);
       --gold: #f59e0b;
       --gold-light: #fcd34d;
       --blue-glow: #38bdf8;
-      --green-wa: #22c55e;
+      --green: #22c55e;
+      --red-soft: #fb7185;
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
-      --border-glass: rgba(255, 255, 255, 0.1);
+      --border-glass: rgba(255, 255, 255, 0.11);
     }
 
     * {
@@ -30,26 +48,27 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
       background-color: var(--bg-dark);
       color: var(--text-main);
       overflow-x: hidden;
-      line-height: 1.6;
+      line-height: 1.55;
+      -webkit-tap-highlight-color: transparent;
     }
 
     h1, h2, h3, .logo {
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif;
     }
 
-    /* 3D Canvas Fixed Background */
+    /* Fixed 3D Canvas */
     #bg-3d {
       position: fixed;
-      top: 0;
-      left: 0;
+      inset: 0;
       width: 100vw;
       height: 100vh;
       z-index: -1;
-      background: radial-gradient(circle at 20% 20%, #131f3a 0%, #070b14 70%);
+      background: radial-gradient(circle at 20% 20%, #131f3a 0%, #070b14 72%);
+      pointer-events: none;
     }
 
     /* Navbar */
@@ -57,31 +76,38 @@
       position: fixed;
       top: 0;
       width: 100%;
-      padding: 16px 6%;
+      height: 66px;
+      padding: 0 5%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: rgba(7, 11, 20, 0.78);
+      background: rgba(7, 11, 20, 0.85);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-glass);
       z-index: 1000;
     }
 
     .logo {
-      font-size: 1.5rem;
+      font-size: 1.35rem;
       font-weight: 800;
-      letter-spacing: 0.5px;
       color: var(--text-main);
       text-decoration: none;
+      white-space: nowrap;
     }
 
     .logo span {
       color: var(--gold);
     }
 
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
     .nav-links {
       display: flex;
-      gap: 28px;
+      gap: 22px;
       list-style: none;
       align-items: center;
     }
@@ -90,7 +116,7 @@
       color: var(--text-muted);
       text-decoration: none;
       font-weight: 500;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       transition: color 0.25s;
     }
 
@@ -99,85 +125,123 @@
     }
 
     .nav-cta {
-      padding: 10px 20px;
+      padding: 8px 16px;
       background: linear-gradient(135deg, var(--gold), #d97706);
       color: #070b14 !important;
       font-weight: 700 !important;
       border-radius: 10px;
-      box-shadow: 0 0 20px rgba(245, 158, 11, 0.35);
+    }
+
+    .lang-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      background: rgba(245, 158, 11, 0.14);
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+
+    .lang-btn:hover {
+      background: rgba(245, 158, 11, 0.28);
     }
 
     .menu-btn {
       display: none;
-      background: none;
+      background: rgba(255, 255, 255, 0.05);
       border: 1px solid var(--border-glass);
       color: var(--text-main);
-      font-size: 1.4rem;
-      padding: 4px 12px;
+      font-size: 1.25rem;
+      padding: 5px 11px;
       border-radius: 8px;
       cursor: pointer;
     }
 
-    /* Common Section Layout */
+    /* Moving Exam & Admission Ticker */
+    .ticker-wrap {
+      margin-top: 66px;
+      width: 100%;
+      overflow: hidden;
+      background: linear-gradient(90deg, rgba(245, 158, 11, 0.15), rgba(56, 189, 248, 0.14));
+      border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+      padding: 8px 0;
+    }
+
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      gap: 48px;
+      animation: tickerMove 28s linear infinite;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--gold-light);
+    }
+
+    .ticker-wrap:hover .ticker-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Sections */
     section {
-      padding: 100px 6%;
-      max-width: 1280px;
+      padding: 84px 5%;
+      max-width: 1240px;
       margin: 0 auto;
     }
 
     .section-tag {
       display: inline-block;
-      padding: 6px 14px;
+      padding: 5px 13px;
       border-radius: 999px;
       background: rgba(245, 158, 11, 0.14);
       border: 1px solid rgba(245, 158, 11, 0.35);
       color: var(--gold-light);
-      font-size: 0.82rem;
-      font-weight: 600;
-      letter-spacing: 1px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
       text-transform: uppercase;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .section-title {
-      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-size: clamp(1.75rem, 4vw, 2.65rem);
       font-weight: 800;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
+      line-height: 1.2;
     }
 
     .section-sub {
       color: var(--text-muted);
       max-width: 640px;
-      margin-bottom: 42px;
+      margin-bottom: 34px;
+      font-size: 0.96rem;
     }
 
-    .sub-heading {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.25rem;
-      color: var(--gold-light);
-      margin: 34px 0 18px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    /* Hero Section */
+    /* Hero */
     .hero {
-      min-height: 100vh;
+      min-height: calc(100vh - 104px);
       display: flex;
       align-items: center;
-      padding-top: 120px;
+      padding-top: 48px;
+      padding-bottom: 56px;
     }
 
     .hero-content {
-      max-width: 700px;
+      max-width: 720px;
     }
 
     .hero h1 {
-      font-size: clamp(2.6rem, 6vw, 4.4rem);
+      font-size: clamp(2.15rem, 6vw, 4.1rem);
       font-weight: 800;
-      line-height: 1.1;
-      margin-bottom: 20px;
+      line-height: 1.12;
+      margin-bottom: 16px;
     }
 
     .hero h1 .highlight {
@@ -187,146 +251,206 @@
     }
 
     .hero p {
-      font-size: 1.08rem;
+      font-size: 1.02rem;
       color: var(--text-muted);
-      margin-bottom: 32px;
+      margin-bottom: 26px;
     }
 
     .hero-btns {
       display: flex;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
-    .btn-primary {
-      display: inline-block;
-      padding: 14px 28px;
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 13px 24px;
       border-radius: 12px;
-      background: linear-gradient(135deg, var(--gold), #d97706);
-      color: #070b14;
       font-weight: 700;
       text-decoration: none;
-      border: none;
       cursor: pointer;
-      font-size: 1rem;
-      box-shadow: 0 8px 30px rgba(245, 158, 11, 0.35);
-      transition: transform 0.25s, box-shadow 0.25s;
+      font-size: 0.95rem;
+      font-family: inherit;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), #d97706);
+      color: #070b14;
+      border: none;
+      box-shadow: 0 8px 26px rgba(245, 158, 11, 0.32);
     }
 
     .btn-primary:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 35px rgba(245, 158, 11, 0.5);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(245, 158, 11, 0.45);
     }
 
     .btn-secondary {
-      display: inline-block;
-      padding: 14px 28px;
-      border-radius: 12px;
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--border-glass);
       color: var(--text-main);
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      font-size: 0.96rem;
       backdrop-filter: blur(10px);
-      transition: background 0.25s, border-color 0.25s, transform 0.25s;
     }
 
     .btn-secondary:hover {
       background: rgba(255, 255, 255, 0.12);
       border-color: var(--gold);
-      transform: translateY(-2px);
     }
 
     .hero-stats {
-      margin-top: 46px;
-      display: flex;
-      gap: 34px;
-      flex-wrap: wrap;
+      margin-top: 38px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 540px;
+    }
+
+    .stat {
+      background: rgba(17, 25, 45, 0.55);
+      border: 1px solid var(--border-glass);
+      border-radius: 14px;
+      padding: 14px 12px;
+      backdrop-filter: blur(10px);
     }
 
     .stat h3 {
-      font-size: 1.65rem;
+      font-size: 1.35rem;
       color: var(--gold-light);
+      line-height: 1.2;
     }
 
     .stat p {
-      font-size: 0.88rem;
-      margin: 0;
+      font-size: 0.78rem;
+      margin: 4px 0 0;
       color: var(--text-muted);
     }
 
-    /* 3D Tilt Cards Grid */
-    .grid-3 {
+    /* 3-Col Desktop -> 2-Col Mobile Grid (Facilities & Shifts) */
+    .grid-cards {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
       perspective: 1200px;
     }
 
     .tilt-card {
+      min-width: 0;
       background: var(--bg-card);
       border: 1px solid var(--border-glass);
-      border-radius: 20px;
-      padding: 28px;
+      border-radius: 18px;
+      padding: 24px;
       backdrop-filter: blur(14px);
       transform-style: preserve-3d;
-      transition: transform 0.15s ease-out, border-color 0.3s, box-shadow 0.3s;
+      transition: transform 0.15s ease-out, border-color 0.25s, box-shadow 0.25s;
       position: relative;
       overflow: hidden;
     }
 
     .tilt-card:hover {
       border-color: rgba(245, 158, 11, 0.55);
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45), 0 0 25px rgba(245, 158, 11, 0.14);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42), 0 0 22px rgba(245, 158, 11, 0.14);
     }
 
     .card-icon {
-      font-size: 2rem;
-      margin-bottom: 14px;
+      font-size: 1.85rem;
+      margin-bottom: 12px;
       display: inline-block;
-      transform: translateZ(30px);
     }
 
     .tilt-card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 8px;
-      transform: translateZ(24px);
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+      line-height: 1.25;
     }
 
     .tilt-card p {
       color: var(--text-muted);
-      font-size: 0.94rem;
-      transform: translateZ(16px);
+      font-size: 0.9rem;
     }
 
-    /* Shifts & Pricing */
+    /* Live Seat Status Strip */
+    .seat-status-bar {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .seat-pill {
+      background: rgba(17, 25, 45, 0.78);
+      border: 1px solid var(--border-glass);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.86rem;
+    }
+
+    .seat-pill strong {
+      color: var(--text-main);
+    }
+
+    .status-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 4px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .status-green { background: rgba(34, 197, 94, 0.16); color: #4ade80; }
+    .status-amber { background: rgba(245, 158, 11, 0.18); color: var(--gold-light); }
+    .status-red { background: rgba(251, 113, 133, 0.18); color: #fda4af; }
+
+    /* Shift Plan Cards */
     .plan-card {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      gap: 12px;
     }
 
     .plan-card.featured {
       border: 1.5px solid var(--gold);
-      background: linear-gradient(160deg, rgba(245, 158, 11, 0.18), rgba(17, 25, 45, 0.85));
-      box-shadow: 0 0 30px rgba(245, 158, 11, 0.14);
+      background: linear-gradient(160deg, rgba(245, 158, 11, 0.18), rgba(17, 25, 45, 0.88));
+      box-shadow: 0 0 26px rgba(245, 158, 11, 0.14);
+    }
+
+    .plan-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
     }
 
     .plan-badge {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      padding: 4px 11px;
+      display: inline-block;
+      padding: 3px 9px;
       border-radius: 999px;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      background: rgba(56, 189, 248, 0.18);
+      letter-spacing: 0.4px;
+      background: rgba(56, 189, 248, 0.16);
       color: var(--blue-glow);
-      border: 1px solid rgba(56, 189, 248, 0.35);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+    }
+
+    .plan-badge.save {
+      background: rgba(34, 197, 94, 0.16);
+      color: #4ade80;
+      border-color: rgba(34, 197, 94, 0.35);
     }
 
     .plan-card.featured .plan-badge {
@@ -338,136 +462,354 @@
     .plan-time {
       color: var(--blue-glow);
       font-weight: 600;
-      font-size: 0.94rem;
-      margin-bottom: 10px;
-      transform: translateZ(20px);
+      font-size: 0.85rem;
+      margin-bottom: 6px;
     }
 
     .plan-price {
       font-family: 'Outfit', sans-serif;
-      font-size: 2.2rem;
+      font-size: 1.95rem;
       font-weight: 800;
       color: var(--gold-light);
-      margin: 12px 0;
-      transform: translateZ(28px);
+      margin: 6px 0 8px;
+      line-height: 1.1;
     }
 
     .plan-price span {
-      font-size: 0.9rem;
+      font-size: 0.82rem;
       color: var(--text-muted);
       font-weight: 500;
     }
 
     .plan-list {
       list-style: none;
-      margin: 12px 0 24px;
       color: var(--text-muted);
-      font-size: 0.91rem;
-      transform: translateZ(18px);
+      font-size: 0.84rem;
     }
 
     .plan-list li {
-      margin-bottom: 7px;
+      margin-bottom: 5px;
     }
 
     .select-plan-btn {
       width: 100%;
-      text-align: center;
+      padding: 11px 12px;
+      font-size: 0.88rem;
     }
 
-    /* Cyber Cafe / Form Filling Banner */
+    /* Photo Gallery (2-Col on Mobile, 4-Col on Desktop) */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-glass);
+      background: linear-gradient(145deg, rgba(24, 35, 62, 0.9), rgba(10, 16, 30, 0.95));
+      aspect-ratio: 4 / 3;
+      cursor: pointer;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-fallback {
+      width: 100%;
+      height: 100%;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 14px;
+      color: var(--text-muted);
+    }
+
+    .gallery-fallback span {
+      font-size: 2rem;
+      margin-bottom: 6px;
+    }
+
+    .gallery-fallback small {
+      font-size: 0.74rem;
+      opacity: 0.8;
+    }
+
+    .gallery-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 10px 12px;
+      background: linear-gradient(to top, rgba(7, 11, 20, 0.92), transparent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 7, 15, 0.92);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 2000;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 82vh;
+      border-radius: 14px;
+      border: 1px solid var(--border-glass);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+
+    /* Cyber Cafe Box */
     .cyber-box {
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(245, 158, 11, 0.12));
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(245, 158, 11, 0.13));
       border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 24px;
-      padding: 40px;
+      border-radius: 22px;
+      padding: 34px;
       backdrop-filter: blur(16px);
       display: grid;
-      grid-template-columns: 1.3fr 1fr;
-      gap: 32px;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 26px;
       align-items: center;
+    }
+
+    .price-pill {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 14px;
+      border-radius: 10px;
+      background: rgba(34, 197, 94, 0.18);
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      color: #4ade80;
+      font-weight: 700;
+      font-size: 0.92rem;
     }
 
     .service-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 20px;
+      gap: 8px;
+      margin-top: 16px;
     }
 
     .service-tags span {
-      padding: 8px 14px;
-      border-radius: 10px;
-      background: rgba(7, 11, 20, 0.65);
+      padding: 6px 12px;
+      border-radius: 9px;
+      background: rgba(7, 11, 20, 0.68);
       border: 1px solid var(--border-glass);
-      font-size: 0.88rem;
-      color: var(--text-main);
+      font-size: 0.82rem;
     }
 
-    /* Booking Form */
+    /* Student Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 18px;
+      padding: 22px;
+      backdrop-filter: blur(12px);
+    }
+
+    .stars {
+      color: var(--gold);
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    .review-text {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    .reviewer {
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .reviewer span {
+      display: block;
+      font-weight: 500;
+      font-size: 0.78rem;
+      color: var(--blue-glow);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 15px;
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+    }
+
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      padding: 16px 20px;
+      text-align: left;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .faq-q .faq-plus {
+      color: var(--gold-light);
+      font-size: 1.25rem;
+      transition: transform 0.25s;
+      flex-shrink: 0;
+    }
+
+    .faq-item.open .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.28s ease;
+      padding: 0 20px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .faq-item.open .faq-a {
+      max-height: 220px;
+      padding-bottom: 16px;
+    }
+
+    /* Booking + Map */
     .booking-wrapper {
       display: grid;
-      grid-template-columns: 1fr 1.2fr;
-      gap: 36px;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 28px;
       align-items: start;
     }
 
     .contact-card, .form-card {
       background: var(--bg-card);
       border: 1px solid var(--border-glass);
-      border-radius: 22px;
-      padding: 32px;
-      backdrop-filter: blur(16px);
+      border-radius: 20px;
+      padding: 26px;
+      backdrop-filter: blur(14px);
     }
 
     .contact-item {
-      margin-bottom: 20px;
+      margin-bottom: 16px;
     }
 
     .contact-item h4 {
       color: var(--gold-light);
-      font-size: 0.92rem;
-      margin-bottom: 4px;
+      font-size: 0.88rem;
+      margin-bottom: 3px;
     }
 
     .contact-item p, .contact-item a {
       color: var(--text-muted);
-      font-size: 0.96rem;
+      font-size: 0.92rem;
       text-decoration: none;
     }
 
-    .contact-item a:hover {
-      color: var(--gold-light);
+    .map-box {
+      margin-top: 16px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-glass);
+      height: 195px;
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      filter: invert(90%) hue-rotate(180deg) contrast(92%);
     }
 
     .quick-call-row {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 10px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
     }
 
     .form-group {
-      margin-bottom: 18px;
+      margin-bottom: 15px;
     }
 
     .form-group label {
       display: block;
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       color: var(--text-muted);
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .form-group input,
     .form-group select {
       width: 100%;
-      padding: 13px 16px;
-      border-radius: 12px;
+      padding: 12px 14px;
+      border-radius: 11px;
       border: 1px solid var(--border-glass);
-      background: rgba(7, 11, 20, 0.82);
+      background: rgba(7, 11, 20, 0.85);
       color: var(--text-main);
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       outline: none;
     }
 
@@ -479,394 +821,795 @@
     /* Floating WhatsApp Button */
     .wa-float {
       position: fixed;
-      bottom: 24px;
-      right: 24px;
+      bottom: 20px;
+      right: 20px;
       background: linear-gradient(135deg, #22c55e, #16a34a);
-      color: #ffffff;
-      padding: 13px 20px;
+      color: #fff;
+      padding: 12px 18px;
       border-radius: 999px;
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       text-decoration: none;
-      box-shadow: 0 10px 30px rgba(34, 197, 94, 0.4);
+      box-shadow: 0 8px 26px rgba(34, 197, 94, 0.4);
       z-index: 999;
       display: flex;
       align-items: center;
-      gap: 8px;
-      transition: transform 0.25s;
+      gap: 7px;
+      transition: transform 0.2s;
     }
 
     .wa-float:hover {
-      transform: translateY(-3px) scale(1.03);
+      transform: translateY(-3px);
     }
 
-    /* Footer */
     footer {
       border-top: 1px solid var(--border-glass);
-      background: rgba(7, 11, 20, 0.85);
+      background: rgba(7, 11, 20, 0.88);
       text-align: center;
-      padding: 28px 6% 80px;
+      padding: 24px 5% 80px;
       color: var(--text-muted);
-      font-size: 0.9rem;
+      font-size: 0.85rem;
     }
 
-    /* Mobile Responsive */
-    @media (max-width: 850px) {
+    /* ==================== MOBILE OPTIMIZATION ==================== */
+    @media (max-width: 900px) {
       .menu-btn { display: block; }
       .nav-links {
         position: absolute;
-        top: 68px;
+        top: 66px;
         left: 0;
         width: 100%;
-        background: rgba(7, 11, 20, 0.97);
+        background: rgba(7, 11, 20, 0.98);
         flex-direction: column;
-        padding: 24px 0;
+        padding: 20px 0;
+        gap: 16px;
         display: none;
         border-bottom: 1px solid var(--border-glass);
       }
       .nav-links.active { display: flex; }
       .cyber-box, .booking-wrapper { grid-template-columns: 1fr; }
-      .cyber-box { padding: 26px; }
+      .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .reviews-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 58px 4%;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-top: 34px;
+        padding-bottom: 44px;
+      }
+
+      .section-sub {
+        font-size: 0.88rem;
+        margin-bottom: 24px;
+      }
+
+      .hero-btns .btn-primary,
+      .hero-btns .btn-secondary {
+        flex: 1;
+        padding: 12px 14px;
+        font-size: 0.88rem;
+      }
+
+      .hero-stats {
+        gap: 8px;
+        margin-top: 28px;
+      }
+
+      .stat {
+        padding: 11px 9px;
+      }
+
+      .stat h3 {
+        font-size: 1.08rem;
+      }
+
+      .stat p {
+        font-size: 0.7rem;
+      }
+
+      /* 2-COLUMN CARDS SIDE-BY-SIDE (LEFT & RIGHT) FOR FACILITIES & SHIFTS */
+      .grid-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .tilt-card {
+        padding: 14px 11px;
+        border-radius: 14px;
+      }
+
+      .card-icon {
+        font-size: 1.45rem;
+        margin-bottom: 8px;
+      }
+
+      .tilt-card h3 {
+        font-size: 0.94rem;
+        margin-bottom: 4px;
+      }
+
+      .tilt-card p {
+        font-size: 0.76rem;
+        line-height: 1.4;
+      }
+
+      /* Compact Shift Plan Cards in 2 Columns */
+      .seat-status-bar {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .seat-pill {
+        padding: 10px 12px;
+        font-size: 0.8rem;
+      }
+
+      .plan-badge {
+        font-size: 0.62rem;
+        padding: 2px 7px;
+      }
+
+      .plan-time {
+        font-size: 0.72rem;
+        line-height: 1.3;
+      }
+
+      .plan-price {
+        font-size: 1.42rem;
+        margin: 4px 0 6px;
+      }
+
+      .plan-price span {
+        font-size: 0.7rem;
+      }
+
+      .plan-list {
+        font-size: 0.72rem;
+      }
+
+      .plan-list li {
+        margin-bottom: 3px;
+      }
+
+      .select-plan-btn {
+        padding: 9px 8px;
+        font-size: 0.78rem;
+        border-radius: 9px;
+      }
+
+      /* Swipeable Reviews on Mobile */
+      .reviews-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 12px;
+        padding-bottom: 6px;
+      }
+
+      .review-card {
+        min-width: 82%;
+        scroll-snap-align: start;
+        padding: 18px;
+      }
+
+      .cyber-box {
+        padding: 22px 16px;
+      }
+
+      .contact-card, .form-card {
+        padding: 20px 16px;
+      }
+
+      /* Neat Compact WhatsApp Pill on Mobile */
+      .wa-float {
+        bottom: 14px;
+        right: 14px;
+        padding: 10px 14px;
+        font-size: 0.82rem;
+      }
+
+      .wa-float .wa-num {
+        display: none;
+      }
     }
   </style>
 </head>
 <body>
 
-  <!-- Interactive 3D Background Canvas -->
+  <!-- Optimized 3D Canvas -->
   <canvas id="bg-3d"></canvas>
 
   <!-- Navigation -->
   <nav>
-    <a href="#" class="logo">Vidyapeeth <span> Digital Library</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#facilities">Facilities</a></li>
-      <li><a href="#shifts">Shifts & Fees</a></li>
-      <li><a href="#cyber">Form Center</a></li>
-      <li><a href="#book" class="nav-cta">Book Seat</a></li>
-    </ul>
+    <a href="#" class="logo">Vidyapeeth <span>Library</span></a>
+    <div class="nav-right">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#facilities" data-en="Facilities" data-hi="सुविधाएं">Facilities</a></li>
+        <li><a href="#shifts" data-en="Shifts & Fees" data-hi="शिफ्ट और फीस">Shifts & Fees</a></li>
+        <li><a href="#gallery" data-en="Gallery" data-hi="फोटो गैलरी">Gallery</a></li>
+        <li><a href="#cyber" data-en="Form Desk" data-hi="फॉर्म डेस्क">Form Desk</a></li>
+        <li><a href="#faq" data-en="FAQ" data-hi="सवाल-जवाब">FAQ</a></li>
+        <li><a href="#book" class="nav-cta" data-en="Book Seat" data-hi="सीट बुक करें">Book Seat</a></li>
+      </ul>
+      <button class="lang-btn" id="langToggle" type="button">हिंदी</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
   </nav>
+
+  <!-- Moving Exam & Notice Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span>🔥 Admission Open – Free Visit & Trial Available</span>
+      <span>📝 REAL CYBER CAFE Form Desk: SSC, UP Police, OTR & Scholarship @ ₹100/Form</span>
+      <span>❄️ Fully AC Cabins • Fiber Wi-Fi • 24x7 Inverter Backup</span>
+      <span>📞 Call / WhatsApp: 7355407462</span>
+      <!-- Duplicate for seamless loop -->
+      <span>🔥 Admission Open – Free Visit & Trial Available</span>
+      <span>📝 REAL CYBER CAFE Form Desk: SSC, UP Police, OTR & Scholarship @ ₹100/Form</span>
+      <span>❄️ Fully AC Cabins • Fiber Wi-Fi • 24x7 Inverter Backup</span>
+      <span>📞 Call / WhatsApp: 7355407462</span>
+    </div>
+  </div>
 
   <!-- Hero Section -->
   <section class="hero">
     <div class="hero-content">
-      <span class="section-tag">📍 Trimurtipuram, Jhunsi, Prayagraj</span>
-      <h1>Focus Better at <span class="highlight">Vidyapeeth Digital Library</span></h1>
-      <p>
-        A calm, fully air-conditioned self-study zone built for SSC, UPSC, NDA, UP Police, and competitive exam aspirants—with dedicated cabins, warm anti-glare lighting, high-speed Wi-Fi, and affordable shift plans starting at just ₹300/month.
+      <span class="section-tag" data-en="📍 Trimurtipuram, Jhunsi, Prayagraj" data-hi="📍 त्रिमूर्तिपुरम, झूंसी, प्रयागराज">📍 Trimurtipuram, Jhunsi, Prayagraj</span>
+      <h1>
+        <span data-en="Focus Better at" data-hi="बेहतर पढ़ाई का शांत माहौल –">Focus Better at</span>
+        <span class="highlight">Vidyapeeth Library</span>
+      </h1>
+      <p data-en="A peaceful, fully air-conditioned self-study zone for SSC, UPSC, NDA, UP Police & graduation students—with personal cabins, warm anti-glare lighting, fiber Wi-Fi, and plans starting at ₹300/month." data-hi="SSC, UPSC, NDA, UP Police और ग्रेजुएशन छात्रों के लिए शांत, फुल AC सेल्फ-स्टडी ज़ोन—पर्सनल केबिन, हाई-स्पीड Wi-Fi, रोशनी और मात्र ₹300/महीने से शुरू होने वाले शिफ्ट प्लान के साथ।">
+        A peaceful, fully air-conditioned self-study zone for SSC, UPSC, NDA, UP Police & graduation students—with personal cabins, warm anti-glare lighting, fiber Wi-Fi, and plans starting at ₹300/month.
       </p>
       <div class="hero-btns">
-        <a href="#shifts" class="btn-primary">View Shifts & Fees</a>
-        <a href="tel:+917355407462" class="btn-secondary">📞 Call: 7355407462</a>
+        <a href="#shifts" class="btn-primary" data-en="View Shifts & Fees" data-hi="शिफ्ट और फीस देखें">View Shifts & Fees</a>
+        <a href="tel:+917355407462" class="btn-secondary">📞 7355407462</a>
       </div>
 
       <div class="hero-stats">
         <div class="stat">
-          <h3>3 Shifts</h3>
-          <p>07:30 AM – 12:00 AM</p>
+          <h3 data-en="3 Shifts" data-hi="3 शिफ्ट">3 Shifts</h3>
+          <p>07:30 AM – 12 AM</p>
         </div>
         <div class="stat">
           <h3>₹300+</h3>
-          <p>Flexible Monthly Plans</p>
+          <p data-en="Monthly Plans" data-hi="मासिक प्लान">Monthly Plans</p>
         </div>
         <div class="stat">
           <h3>AC + Wi-Fi</h3>
-          <p>Full Inverter Backup</p>
+          <p data-en="Full Backup" data-hi="फुल बैकअप">Full Backup</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Facilities Section -->
+  <!-- Facilities Section (2-Column on Mobile) -->
   <section id="facilities">
-    <span class="section-tag">Why Choose Us</span>
-    <h2 class="section-title">Designed for Deep Focus</h2>
-    <p class="section-sub">Every seat is planned so you can study long hours without distractions, heat, or power cuts.</p>
+    <span class="section-tag" data-en="Why Choose Us" data-hi="हमारी सुविधाएं">Why Choose Us</span>
+    <h2 class="section-title" data-en="Designed for Deep Focus" data-hi="बिना रुकावट लंबी पढ़ाई के लिए">Designed for Deep Focus</h2>
+    <p class="section-sub" data-en="Every desk is planned for long, comfortable study hours with zero distractions." data-hi="हर सीट इस तरह बनाई गई है कि आप बिना गर्मी, शोर या बिजली की चिंता के घंटों पढ़ सकें।">
+      Every desk is planned for long, comfortable study hours with zero distractions.
+    </p>
 
-    <div class="grid-3">
+    <div class="grid-cards">
       <div class="tilt-card">
         <div class="card-icon">❄️</div>
-        <h3>Fully Air-Conditioned</h3>
-        <p>Cool, comfortable temperature throughout the hall for uninterrupted study sessions.</p>
+        <h3 data-en="Fully AC Hall" data-hi="फुल AC हॉल">Fully AC Hall</h3>
+        <p data-en="Cool & comfortable temperature all day for summer and afternoon study." data-hi="गर्मी और दोपहर में भी आरामदायक ठंडा माहौल।">Cool & comfortable temperature all day for summer and afternoon study.</p>
       </div>
       <div class="tilt-card">
         <div class="card-icon">📶</div>
-        <h3>High-Speed Fiber Wi-Fi</h3>
-        <p>Fast internet for live classes, online mock tests, recorded lectures, and PDF downloads.</p>
+        <h3 data-en="Fiber Wi-Fi" data-hi="हाई-स्पीड Wi-Fi">Fiber Wi-Fi</h3>
+        <p data-en="Smooth high-speed internet for online classes, mock tests & PDFs." data-hi="ऑनलाइन क्लास, मॉक टेस्ट और PDF के लिए तेज़ इंटरनेट।">Smooth high-speed internet for online classes, mock tests & PDFs.</p>
       </div>
       <div class="tilt-card">
         <div class="card-icon">🔐</div>
-        <h3>Personal Lockers & Socket</h3>
-        <p>Dedicated charging socket at every desk with optional personal locker space for books.</p>
+        <h3 data-en="Lockers & Socket" data-hi="लॉकर और चार्जिंग">Lockers & Socket</h3>
+        <p data-en="Personal power socket at every seat with optional book locker." data-hi="हर डेस्क पर चार्जिंग पॉइंट और किताबों के लिए लॉकर सुविधा।">Personal power socket at every seat with optional book locker.</p>
       </div>
       <div class="tilt-card">
         <div class="card-icon">🗺️</div>
-        <h3>Reference Wall Maps</h3>
-        <p>Large World, India, Uttar Pradesh, and Prayagraj maps with warm low-glare lighting for revision.</p>
+        <h3 data-en="Wall Maps" data-hi="दीवार पर नक्शे">Wall Maps</h3>
+        <p data-en="World, India, UP & Prayagraj wall maps with warm backlit visibility." data-hi="विश्व, भारत, यूपी और प्रयागराज के नक्शे त्वरित रिवीजन के लिए।">World, India, UP & Prayagraj wall maps with warm backlit visibility.</p>
       </div>
       <div class="tilt-card">
         <div class="card-icon">💧</div>
-        <h3>RO Chilled Water</h3>
-        <p>Clean, chilled drinking water available all day along with clean washroom facilities.</p>
+        <h3 data-en="RO Chilled Water" data-hi="ठंडा RO पानी">RO Chilled Water</h3>
+        <p data-en="Clean, cold RO drinking water and neat washroom facilities." data-hi="साफ ठंडा पीने का पानी और स्वच्छ वॉशरूम की व्यवस्था।">Clean, cold RO drinking water and neat washroom facilities.</p>
       </div>
       <div class="tilt-card">
         <div class="card-icon">🔇</div>
-        <h3>Silent Study Discipline</h3>
-        <p>Sound-dampened cabins, numbered seats, and a strict pin-drop quiet study atmosphere.</p>
+        <h3 data-en="Pin-Drop Silence" data-hi="बिल्कुल शांत माहौल">Pin-Drop Silence</h3>
+        <p data-en="Numbered cabins, strict discipline, CCTV & full inverter backup." data-hi="नंबर वाली सीटें, अनुशासन, CCTV और फुल इनवर्टर बैकअप।">Numbered cabins, strict discipline, CCTV & full inverter backup.</p>
       </div>
     </div>
   </section>
 
-  <!-- Shifts & Fees Section -->
+  <!-- Shifts & Fees Section (2-Column on Mobile + Live Seat Badges) -->
   <section id="shifts">
-    <span class="section-tag">Affordable Monthly Plans</span>
-    <h2 class="section-title">Shifts & Fee Structure</h2>
-    <p class="section-sub">Pick a single shift or save more with a combo plan. Library open daily from 07:30 AM to 12:00 AM.</p>
+    <span class="section-tag" data-en="Affordable Plans" data-hi="किफायती फीस प्लान">Affordable Plans</span>
+    <h2 class="section-title" data-en="Shifts & Fee Structure" data-hi="शिफ्ट टाइमिंग और मासिक फीस">Shifts & Fee Structure</h2>
+    <p class="section-sub" data-en="Pick a single shift or save more with combo plans. Tap any card to book on WhatsApp." data-hi="अपनी सुविधा के अनुसार सिंगल या कॉम्बो शिफ्ट चुनें। किसी भी कार्ड पर टैप करके सीट बुक करें।">
+      Pick a single shift or save more with combo plans. Tap any card to book on WhatsApp.
+    </p>
 
-    <!-- Single Shifts -->
-    <h3 class="sub-heading">🕒 Single Shift Plans</h3>
-    <div class="grid-3">
-      <div class="tilt-card plan-card">
-        <span class="plan-badge">Single Shift</span>
-        <div>
-          <h3>Only Morning</h3>
-          <div class="plan-time">07:30 AM – 01:30 PM (6 Hrs)</div>
-          <div class="plan-price">₹500 <span>/ month</span></div>
-          <ul class="plan-list">
-            <li>✔ Dedicated AC Study Desk</li>
-            <li>✔ High-Speed Wi-Fi & Power Socket</li>
-            <li>✔ RO Chilled Water & Newspaper</li>
-          </ul>
-        </div>
-        <button class="btn-secondary select-plan-btn" data-plan="Only Morning (07:30 AM - 01:30 PM) - ₹500/month">Select Morning</button>
+    <!-- Live Seat Status Bar (Edit counts in JS at bottom) -->
+    <div class="seat-status-bar">
+      <div class="seat-pill">
+        <strong data-en="Morning (07:30–01:30)" data-hi="सुबह (07:30–01:30)">Morning (07:30–01:30)</strong>
+        <span class="status-dot status-amber" id="statusMorning">● 4 Seats Left</span>
       </div>
-
-      <div class="tilt-card plan-card">
-        <span class="plan-badge">Single Shift</span>
-        <div>
-          <h3>Only Evening</h3>
-          <div class="plan-time">01:30 PM – 07:30 PM (6 Hrs)</div>
-          <div class="plan-price">₹500 <span>/ month</span></div>
-          <ul class="plan-list">
-            <li>✔ Dedicated AC Study Desk</li>
-            <li>✔ High-Speed Wi-Fi & Power Socket</li>
-            <li>✔ Peaceful Afternoon Revision</li>
-          </ul>
-        </div>
-        <button class="btn-secondary select-plan-btn" data-plan="Only Evening (01:30 PM - 07:30 PM) - ₹500/month">Select Evening</button>
+      <div class="seat-pill">
+        <strong data-en="Evening (01:30–07:30)" data-hi="शाम (01:30–07:30)">Evening (01:30–07:30)</strong>
+        <span class="status-dot status-red" id="statusEvening">● Filling Fast</span>
       </div>
-
-      <div class="tilt-card plan-card">
-        <span class="plan-badge">Budget Friendly</span>
-        <div>
-          <h3>Only Night</h3>
-          <div class="plan-time">07:30 PM – 12:00 AM (4.5 Hrs)</div>
-          <div class="plan-price">₹300 <span>/ month</span></div>
-          <ul class="plan-list">
-            <li>✔ Ultra-Quiet Night Atmosphere</li>
-            <li>✔ Inverter Backup & Wi-Fi</li>
-            <li>✔ Ideal After Coaching / College</li>
-          </ul>
-        </div>
-        <button class="btn-secondary select-plan-btn" data-plan="Only Night (07:30 PM - 12:00 AM) - ₹300/month">Select Night</button>
+      <div class="seat-pill">
+        <strong data-en="Night (07:30–12:00)" data-hi="रात (07:30–12:00)">Night (07:30–12:00)</strong>
+        <span class="status-dot status-green" id="statusNight">● Available</span>
       </div>
     </div>
 
-    <!-- Combo Shifts -->
-    <h3 class="sub-heading">🔥 Combo & Full-Day Saver Plans</h3>
-    <div class="grid-3">
+    <!-- 6 Plans: 3x2 on Desktop, 2x3 (Left & Right) on Mobile -->
+    <div class="grid-cards">
       <div class="tilt-card plan-card">
-        <span class="plan-badge">Save ₹200</span>
         <div>
-          <h3>Evening + Night</h3>
-          <div class="plan-time">01:30 PM – 12:00 AM (10.5 Hrs)</div>
-          <div class="plan-price">₹600 <span>/ month</span></div>
+          <div class="plan-top-row"><span class="plan-badge" data-en="Single" data-hi="सिंगल">Single</span></div>
+          <h3 data-en="Only Morning" data-hi="केवल सुबह">Only Morning</h3>
+          <div class="plan-time">07:30 AM – 01:30 PM</div>
+          <div class="plan-price">₹500 <span>/mo</span></div>
           <ul class="plan-list">
-            <li>✔ Evening + Night Continuous Access</li>
-            <li>✔ Best for Morning Class Students</li>
-            <li>✔ Free Wi-Fi, AC & RO Water</li>
+            <li data-en="✔ 6 Hrs AC Seat" data-hi="✔ 6 घंटे AC सीट">✔ 6 Hrs AC Seat</li>
+            <li data-en="✔ Wi-Fi & Socket" data-hi="✔ Wi-Fi व चार्जिंग">✔ Wi-Fi & Socket</li>
+            <li data-en="✔ RO Water & News" data-hi="✔ RO पानी व अखबार">✔ RO Water & News</li>
           </ul>
         </div>
-        <button class="btn-secondary select-plan-btn" data-plan="Evening + Night (01:30 PM - 12:00 AM) - ₹600/month">Select Evening + Night</button>
+        <button class="btn-secondary select-plan-btn" data-plan="Only Morning (07:30 AM - 01:30 PM) - ₹500/month" data-en="Select Plan" data-hi="यह चुनें">Select Plan</button>
       </div>
 
       <div class="tilt-card plan-card">
-        <span class="plan-badge">Save ₹300</span>
         <div>
-          <h3>Morning + Evening</h3>
-          <div class="plan-time">07:30 AM – 07:30 PM (12 Hrs)</div>
-          <div class="plan-price">₹700 <span>/ month</span></div>
+          <div class="plan-top-row"><span class="plan-badge" data-en="Single" data-hi="सिंगल">Single</span></div>
+          <h3 data-en="Only Evening" data-hi="केवल शाम">Only Evening</h3>
+          <div class="plan-time">01:30 PM – 07:30 PM</div>
+          <div class="plan-price">₹500 <span>/mo</span></div>
           <ul class="plan-list">
-            <li>✔ Full 12-Hour Daytime Study</li>
-            <li>✔ High-Speed Wi-Fi & Charging Point</li>
-            <li>✔ Discount on Online Form Filling</li>
+            <li data-en="✔ 6 Hrs AC Seat" data-hi="✔ 6 घंटे AC सीट">✔ 6 Hrs AC Seat</li>
+            <li data-en="✔ Wi-Fi & Socket" data-hi="✔ Wi-Fi व चार्जिंग">✔ Wi-Fi & Socket</li>
+            <li data-en="✔ Quiet Revision" data-hi="✔ शांत रिवीजन">✔ Quiet Revision</li>
           </ul>
         </div>
-        <button class="btn-secondary select-plan-btn" data-plan="Morning + Evening (07:30 AM - 07:30 PM) - ₹700/month">Select Morning + Evening</button>
+        <button class="btn-secondary select-plan-btn" data-plan="Only Evening (01:30 PM - 07:30 PM) - ₹500/month" data-en="Select Plan" data-hi="यह चुनें">Select Plan</button>
+      </div>
+
+      <div class="tilt-card plan-card">
+        <div>
+          <div class="plan-top-row"><span class="plan-badge save" data-en="Budget" data-hi="बजट">Budget</span></div>
+          <h3 data-en="Only Night" data-hi="केवल रात">Only Night</h3>
+          <div class="plan-time">07:30 PM – 12:00 AM</div>
+          <div class="plan-price">₹300 <span>/mo</span></div>
+          <ul class="plan-list">
+            <li data-en="✔ 4.5 Hrs Quiet" data-hi="✔ 4.5 घंटे शांत माहौल">✔ 4.5 Hrs Quiet</li>
+            <li data-en="✔ Wi-Fi & Backup" data-hi="✔ Wi-Fi व बैकअप">✔ Wi-Fi & Backup</li>
+            <li data-en="✔ Post-Class Study" data-hi="✔ क्लास के बाद बेस्ट">✔ Post-Class Study</li>
+          </ul>
+        </div>
+        <button class="btn-secondary select-plan-btn" data-plan="Only Night (07:30 PM - 12:00 AM) - ₹300/month" data-en="Select Plan" data-hi="यह चुनें">Select Plan</button>
+      </div>
+
+      <div class="tilt-card plan-card">
+        <div>
+          <div class="plan-top-row"><span class="plan-badge save" data-en="Save ₹200" data-hi="₹200 बचत">Save ₹200</span></div>
+          <h3 data-en="Evening + Night" data-hi="शाम + रात">Evening + Night</h3>
+          <div class="plan-time">01:30 PM – 12:00 AM</div>
+          <div class="plan-price">₹600 <span>/mo</span></div>
+          <ul class="plan-list">
+            <li data-en="✔ 10.5 Hrs Access" data-hi="✔ 10.5 घंटे एक्सेस">✔ 10.5 Hrs Access</li>
+            <li data-en="✔ AC, Wi-Fi & RO" data-hi="✔ AC, Wi-Fi व RO">✔ AC, Wi-Fi & RO</li>
+            <li data-en="✔ Combo Discount" data-hi="✔ कॉम्बो छूट">✔ Combo Discount</li>
+          </ul>
+        </div>
+        <button class="btn-secondary select-plan-btn" data-plan="Evening + Night (01:30 PM - 12:00 AM) - ₹600/month" data-en="Select Plan" data-hi="यह चुनें">Select Plan</button>
+      </div>
+
+      <div class="tilt-card plan-card">
+        <div>
+          <div class="plan-top-row"><span class="plan-badge save" data-en="Save ₹300" data-hi="₹300 बचत">Save ₹300</span></div>
+          <h3 data-en="Morning + Evening" data-hi="सुबह + शाम">Morning + Evening</h3>
+          <div class="plan-time">07:30 AM – 07:30 PM</div>
+          <div class="plan-price">₹700 <span>/mo</span></div>
+          <ul class="plan-list">
+            <li data-en="✔ 12 Hrs Day Study" data-hi="✔ 12 घंटे दिन की पढ़ाई">✔ 12 Hrs Day Study</li>
+            <li data-en="✔ Wi-Fi & Socket" data-hi="✔ Wi-Fi व चार्जिंग">✔ Wi-Fi & Socket</li>
+            <li data-en="✔ Popular Choice" data-hi="✔ सबसे पॉपुलर">✔ Popular Choice</li>
+          </ul>
+        </div>
+        <button class="btn-secondary select-plan-btn" data-plan="Morning + Evening (07:30 AM - 07:30 PM) - ₹700/month" data-en="Select Plan" data-hi="यह चुनें">Select Plan</button>
       </div>
 
       <div class="tilt-card plan-card featured">
-        <span class="plan-badge">Best Value</span>
         <div>
-          <h3>All 3 Shifts (Full Access)</h3>
-          <div class="plan-time">07:30 AM – 12:00 AM (16.5 Hrs)</div>
-          <div class="plan-price">₹900 <span>/ month</span></div>
+          <div class="plan-top-row"><span class="plan-badge" data-en="Best Value" data-hi="बेस्ट वैल्यू">Best Value</span></div>
+          <h3 data-en="All 3 Shifts" data-hi="तीनों शिफ्ट">All 3 Shifts</h3>
+          <div class="plan-time">07:30 AM – 12:00 AM</div>
+          <div class="plan-price">₹900 <span>/mo</span></div>
           <ul class="plan-list">
-            <li>✔ Morning + Evening + Night Included</li>
-            <li>✔ Save ₹400 Every Month</li>
-            <li>✔ Priority Seat + Form Desk Discount</li>
+            <li data-en="✔ 16.5 Hrs Full Day" data-hi="✔ 16.5 घंटे फुल डे">✔ 16.5 Hrs Full Day</li>
+            <li data-en="✔ Save ₹400/Month" data-hi="✔ ₹400/माह बचत">✔ Save ₹400/Month</li>
+            <li data-en="✔ Priority Seat" data-hi="✔ प्रायोरिटी सीट">✔ Priority Seat</li>
           </ul>
         </div>
-        <button class="btn-primary select-plan-btn" data-plan="All 3 Shifts (07:30 AM - 12:00 AM) - ₹900/month">Book All 3 Shifts</button>
+        <button class="btn-primary select-plan-btn" data-plan="All 3 Shifts (07:30 AM - 12:00 AM) - ₹900/month" data-en="Book Full Day" data-hi="फुल डे बुक करें">Book Full Day</button>
       </div>
     </div>
   </section>
 
-  <!-- Cyber Cafe & Online Form-Filling Section -->
+  <!-- Photo Gallery Section -->
+  <section id="gallery">
+    <span class="section-tag" data-en="Inside Our Campus" data-hi="लाइब्रेरी की झलक">Inside Our Campus</span>
+    <h2 class="section-title" data-en="Library Photo Gallery" data-hi="हमारी लाइब्रेरी देखें">Library Photo Gallery</h2>
+    <p class="section-sub" data-en="Clean study cabins, bright desks, and hygienic facilities—tap any photo to view full screen." data-hi="साफ-सुथरे स्टडी केबिन, डेस्क और स्वच्छ परिसर—फुल स्क्रीन देखने के लिए फोटो पर टैप करें।">
+      Clean study cabins, bright desks, and hygienic facilities—tap any photo to view full screen.
+    </p>
+
+    <!-- Apne GitHub repo mein 'photos' folder banakar cabins.jpg, desk.jpg, entrance.jpg, washroom.jpg daal dena -->
+    <div class="gallery-grid">
+      <div class="gallery-item" data-caption="AC Study Cabin Hall">
+        <img src="photos/cabins.jpg" alt="Vidyapeeth Library AC Study Cabins" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="gallery-fallback">
+          <span>🪑</span>
+          <strong data-en="AC Study Cabins" data-hi="AC स्टडी केबिन">AC Study Cabins</strong>
+          <small>Add photos/cabins.jpg</small>
+        </div>
+        <div class="gallery-caption" data-en="AC Study Cabins" data-hi="AC स्टडी केबिन">AC Study Cabins</div>
+      </div>
+
+      <div class="gallery-item" data-caption="Clean Desk & Lighting">
+        <img src="photos/desk.jpg" alt="Study Desk and Lighting" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="gallery-fallback">
+          <span>💡</span>
+          <strong data-en="Study Desk Setup" data-hi="स्टडी डेस्क सेटअप">Study Desk Setup</strong>
+          <small>Add photos/desk.jpg</small>
+        </div>
+        <div class="gallery-caption" data-en="Study Desk Setup" data-hi="स्टडी डेस्क सेटअप">Study Desk Setup</div>
+      </div>
+
+      <div class="gallery-item" data-caption="Vidyapeeth Entrance">
+        <img src="photos/entrance.jpg" alt="Vidyapeeth Library Entrance" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="gallery-fallback">
+          <span>🏛️</span>
+          <strong data-en="Main Entrance" data-hi="मुख्य प्रवेश द्वार">Main Entrance</strong>
+          <small>Add photos/entrance.jpg</small>
+        </div>
+        <div class="gallery-caption" data-en="Main Entrance" data-hi="मुख्य प्रवेश द्वार">Main Entrance</div>
+      </div>
+
+      <div class="gallery-item" data-caption="Clean Washroom & RO Water">
+        <img src="photos/washroom.jpg" alt="Clean Washroom and RO Water" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="gallery-fallback">
+          <span>💧</span>
+          <strong data-en="RO Water & Hygiene" data-hi="RO पानी व स्वच्छता">RO Water & Hygiene</strong>
+          <small>Add photos/washroom.jpg</small>
+        </div>
+        <div class="gallery-caption" data-en="RO Water & Hygiene" data-hi="RO पानी व स्वच्छता">RO Water & Hygiene</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REAL CYBER CAFE / Form Desk Section -->
   <section id="cyber">
     <div class="cyber-box">
       <div>
-        <span class="section-tag">Student Support Desk</span>
-        <h2 class="section-title">Online Form-Filling & Cyber Services</h2>
-        <p style="color: var(--text-muted);">
-          Save your study hours—get your government exam forms, OTR registration, and printouts done right here with special discounts for Vidyapeeth Library students.
+        <span class="section-tag" data-en="Student Support Desk" data-hi="ऑनलाइन फॉर्म सहायता">Student Support Desk</span>
+        <h2 class="section-title" data-en="REAL CYBER CAFE – Exam Form Desk" data-hi="REAL CYBER CAFE – ऑनलाइन फॉर्म डेस्क">REAL CYBER CAFE – Exam Form Desk</h2>
+        <p style="color: var(--text-muted);" data-en="Save your valuable study time. Fill your government exam forms, OTR, and scholarships accurately right at the library desk without standing in cyber cafe lines." data-hi="अपना कीमती पढ़ाई का समय बचाएं। बिना साइबर कैफे की लाइन में लगे अपने सरकारी परीक्षा फॉर्म, OTR और स्कॉलरशिप यहीं से सटीक भरवाएं।">
+          Save your valuable study time. Fill your government exam forms, OTR, and scholarships accurately right at the library desk without standing in cyber cafe lines.
         </p>
+        <div class="price-pill" data-en="⚡ Flat ₹100 / Form Service Charge" data-hi="⚡ मात्र ₹100 / फॉर्म सर्विस चार्ज">⚡ Flat ₹100 / Form Service Charge</div>
         <div class="service-tags">
           <span>SSC & UPSC OTR</span>
           <span>UP Police & State Exams</span>
           <span>UP Scholarship</span>
           <span>Admit Card & Printout</span>
-          <span>Photo & PDF Resizing</span>
+          <span>Photo & PDF Resize</span>
           <span>e-District Services</span>
         </div>
       </div>
       <div class="tilt-card" style="text-align:center;">
         <div class="card-icon">💻</div>
-        <h3>Fast & Accurate Forms</h3>
-        <p style="margin-bottom:20px;">Bring your documents and submit your form smoothly without cyber cafe queues.</p>
-        <a href="https://wa.me/917355407462?text=Hello%20Vidyapeeth%20Library!%20Mujhe%20online%20form%20filling%20ke%20baare%20mein%20jankari%20chahiye." target="_blank" class="btn-primary">Message for Form Help</a>
+        <h3 data-en="Fast & Accurate Forms" data-hi="तेज़ और सटीक फॉर्म">Fast & Accurate Forms</h3>
+        <p style="margin-bottom:16px;" data-en="Send your query on WhatsApp or visit the desk with your documents for instant submission." data-hi="अपने दस्तावेजों के साथ डेस्क पर आएं या व्हाट्सएप पर मैसेज करें।">
+          Send your query on WhatsApp or visit the desk with your documents for instant submission.
+        </p>
+        <a href="https://wa.me/917355407462?text=Hello%20REAL%20CYBER%20CAFE!%20Mujhe%20online%20govt%20form%20bharwana%20hai." target="_blank" class="btn-primary" style="width:100%;" data-en="WhatsApp for Form" data-hi="फॉर्म के लिए व्हाट्सएप करें">WhatsApp for Form</a>
       </div>
     </div>
   </section>
 
-  <!-- Seat Booking & Contact Section -->
+  <!-- Student Reviews -->
+  <section id="reviews">
+    <span class="section-tag" data-en="Student Feedback" data-hi="छात्रों का अनुभव">Student Feedback</span>
+    <h2 class="section-title" data-en="Trusted by Local Aspirants" data-hi="हमारे छात्र क्या कहते हैं">Trusted by Local Aspirants</h2>
+    <p class="section-sub" data-en="Hear from regular students preparing for competitive exams at Vidyapeeth Library." data-hi="विद्यापीठ लाइब्रेरी में नियमित पढ़ाई करने वाले छात्रों के अनुभव।">
+      Hear from regular students preparing for competitive exams at Vidyapeeth Library.
+    </p>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text" data-en="Pin-drop silence and proper AC even in peak afternoon. Wi-Fi speed is great for attending live SSC lectures without buffering." data-hi="तेज़ दोपहर में भी बढ़िया AC और शांत माहौल रहता है। SSC की लाइव क्लास के लिए Wi-Fi स्पीड भी बहुत अच्छी है।">
+          Pin-drop silence and proper AC even in peak afternoon. Wi-Fi speed is great for attending live SSC lectures without buffering.
+        </p>
+        <div class="reviewer">Aman Verma <span>SSC CGL Aspirant • Full Day</span></div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text" data-en="The ₹300 night shift is super helpful after evening coaching. Clean drinking water, inverter backup, and safe environment." data-hi="शाम की कोचिंग के बाद ₹300 वाली नाइट शिफ्ट बहुत काम आती है। साफ RO पानी, इनवर्टर बैकअप और सुरक्षित माहौल है।">
+          The ₹300 night shift is super helpful after evening coaching. Clean drinking water, inverter backup, and safe environment.
+        </p>
+        <div class="reviewer">Priya Yadav <span>UP Police Aspirant • Night Shift</span></div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text" data-en="Having the online form-filling desk inside saves a lot of time. Got my OTR and exam form done right here smoothly." data-hi="लाइब्रेरी के अंदर ही ऑनलाइन फॉर्म भरने की सुविधा से बहुत समय बचता है। मेरा OTR और एग्जाम फॉर्म यहीं आसानी से भर गया।">
+          Having the online form-filling desk inside saves a lot of time. Got my OTR and exam form done right here smoothly.
+        </p>
+        <div class="reviewer">Rohit Singh <span>UPSC / UPPSC • Morning + Evening</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ & Library Rules -->
+  <section id="faq">
+    <span class="section-tag" data-en="Common Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Common Questions</span>
+    <h2 class="section-title" data-en="FAQ & Library Rules" data-hi="नियम और सवाल-जवाब">FAQ & Library Rules</h2>
+    <p class="section-sub" data-en="Quick answers before you visit or book your seat." data-hi="एडमिशन लेने से पहले ज़रूरी जानकारियां।">
+      Quick answers before you visit or book your seat.
+    </p>
+
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q" type="button">
+          <span data-en="Can I visit and take a trial before joining?" data-hi="क्या जॉइन करने से पहले लाइब्रेरी देख सकते हैं या ट्रायल मिल सकता है?">Can I visit and take a trial before joining?</span>
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-a" data-en="Yes! You can visit Vidyapeeth Library in Trimurtipuram anytime between 7:30 AM and 9:00 PM to check the AC hall, seats, and atmosphere before paying." data-hi="हाँ बिल्कुल! आप सुबह 7:30 से रात 9:00 बजे के बीच आकर AC हॉल, सीटिंग और माहौल खुद देख सकते हैं।">
+          Yes! You can visit Vidyapeeth Library in Trimurtipuram anytime between 7:30 AM and 9:00 PM to check the AC hall, seats, and atmosphere before paying.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-en="What documents are needed for admission?" data-hi="एडमिशन के लिए कौन से डॉक्यूमेंट चाहिए?">What documents are needed for admission?</span>
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-a" data-en="Just bring 1 Aadhaar Card photocopy and 1 passport-size photo for quick seat registration." data-hi="रजिस्ट्रेशन के लिए सिर्फ 1 आधार कार्ड की फोटोकॉपी और 1 पासपोर्ट साइज फोटो लाना होता है।">
+          Just bring 1 Aadhaar Card photocopy and 1 passport-size photo for quick seat registration.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-en="Can I upgrade from a single shift to a combo plan later?" data-hi="क्या बाद में सिंगल शिफ्ट को कॉम्बो प्लान में बदलवा सकते हैं?">Can I upgrade from a single shift to a combo plan later?</span>
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-a" data-en="Yes, you can easily switch to Morning + Evening (₹700), Evening + Night (₹600), or All 3 Shifts (₹900) anytime by paying the difference." data-hi="हाँ, आप कभी भी अंतर राशि देकर Morning + Evening (₹700), Evening + Night (₹600), या All 3 Shifts (₹900) में अपग्रेड कर सकते हैं।">
+          Yes, you can easily switch to Morning + Evening (₹700), Evening + Night (₹600), or All 3 Shifts (₹900) anytime by paying the difference.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-en="What are the basic discipline rules inside the hall?" data-hi="लाइब्रेरी हॉल के अंदर मुख्य नियम क्या हैं?">What are the basic discipline rules inside the hall?</span>
+          <span class="faq-plus">+</span>
+        </button>
+        <div class="faq-a" data-en="Phones must stay on silent mode, attend calls outside the study hall, use earphones for online lectures, and keep desks clean." data-hi="फोन साइलेंट रखें, कॉल हॉल के बाहर रिसीव करें, ऑनलाइन लेक्चर के लिए इयरफोन इस्तेमाल करें और डेस्क साफ रखें।">
+          Phones must stay on silent mode, attend calls outside the study hall, use earphones for online lectures, and keep desks clean.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form, Contact & Interactive Google Map -->
   <section id="book">
-    <span class="section-tag">Admission Open</span>
-    <h2 class="section-title">Book Your Trial or Seat</h2>
-    <p class="section-sub">Fill in your details below to send an instant WhatsApp message to confirm your seat.</p>
+    <span class="section-tag" data-en="Admission Open" data-hi="एडमिशन खुला है">Admission Open</span>
+    <h2 class="section-title" data-en="Book Your Seat or Visit Us" data-hi="सीट बुक करें या हमसे मिलें">Book Your Seat or Visit Us</h2>
+    <p class="section-sub" data-en="Fill the quick form below to send an instant WhatsApp booking inquiry." data-hi="नीचे फॉर्म भरें और सीधे व्हाट्सएप पर अपनी सीट कन्फर्म करें।">
+      Fill the quick form below to send an instant WhatsApp booking inquiry.
+    </p>
 
     <div class="booking-wrapper">
       <div class="contact-card">
         <div class="contact-item">
-          <h4>📍 Address</h4>
-          <p>Vidyapeeth Library, Trimurtipuram, Jhunsi, Prayagraj, Uttar Pradesh – 211019</p>
+          <h4 data-en="📍 Address" data-hi="📍 पता">📍 Address</h4>
+          <p data-en="Vidyapeeth Library, Trimurtipuram, Jhunsi, Prayagraj, UP – 211019" data-hi="विद्यापीठ लाइब्रेरी, त्रिमूर्तिपुरम, झूंसी, प्रयागराज, उत्तर प्रदेश – 211019">
+            Vidyapeeth Library, Trimurtipuram, Jhunsi, Prayagraj, UP – 211019
+          </p>
         </div>
         <div class="contact-item">
-          <h4>📞 Call / WhatsApp</h4>
+          <h4 data-en="📞 Call / WhatsApp" data-hi="📞 कॉल / व्हाट्सएप">📞 Call / WhatsApp</h4>
           <p><a href="tel:+917355407462">+91 73554 07462</a></p>
         </div>
         <div class="contact-item">
-          <h4>🕒 Shift Timings</h4>
+          <h4 data-en="🕒 Shift Timings" data-hi="🕒 शिफ्ट का समय">🕒 Shift Timings</h4>
           <p>
             Morning: 07:30 AM – 01:30 PM<br />
             Evening: 01:30 PM – 07:30 PM<br />
             Night: 07:30 PM – 12:00 AM
           </p>
         </div>
+
+        <!-- Embedded Google Map -->
+        <div class="map-box">
+          <iframe
+            title="Vidyapeeth Library Location Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Trimurtipuram,Jhunsi,Prayagraj,211019&t=&z=15&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+        </div>
+
         <div class="quick-call-row">
-          <a href="tel:+917355407462" class="btn-secondary">📞 Direct Call</a>
-          <a href="https://wa.me/917355407462?text=Hello%20Vidyapeeth%20Library!%20Seat%20availability%20puchhni%20hai." target="_blank" class="btn-primary">💬 WhatsApp Now</a>
+          <a href="tel:+917355407462" class="btn-secondary" data-en="📞 Call Now" data-hi="📞 कॉल करें">📞 Call Now</a>
+          <a href="https://maps.google.com/?q=Vidyapeeth+Library+Trimurtipuram+Jhunsi+Prayagraj+211019" target="_blank" class="btn-primary" data-en="📍 Directions" data-hi="📍 लोकेशन">📍 Directions</a>
         </div>
       </div>
 
       <div class="form-card">
         <form id="bookingForm">
           <div class="form-group">
-            <label for="studentName">Full Name</label>
-            <input type="text" id="studentName" placeholder="Enter your full name" required />
+            <label for="studentName" data-en="Full Name" data-hi="आपका पूरा नाम">Full Name</label>
+            <input type="text" id="studentName" placeholder="Enter your name" required />
           </div>
           <div class="form-group">
-            <label for="studentPhone">Mobile Number</label>
+            <label for="studentPhone" data-en="Mobile Number" data-hi="मोबाइल नंबर">Mobile Number</label>
             <input type="tel" id="studentPhone" placeholder="10-digit mobile number" required />
           </div>
           <div class="form-group">
-            <label for="examPrep">Preparing For</label>
-            <input type="text" id="examPrep" placeholder="e.g., SSC, UP Police, UPSC, NDA, Graduation" />
+            <label for="examPrep" data-en="Preparing For" data-hi="किस परीक्षा की तैयारी कर रहे हैं?">Preparing For</label>
+            <input type="text" id="examPrep" placeholder="e.g., SSC, UP Police, UPSC, NDA" />
           </div>
           <div class="form-group">
-            <label for="shiftSelect">Select Shift / Fee Plan</label>
+            <label for="shiftSelect" data-en="Select Shift / Fee Plan" data-hi="शिफ्ट / फीस प्लान चुनें">Select Shift / Fee Plan</label>
             <select id="shiftSelect">
-              <option value="Only Morning (07:30 AM - 01:30 PM) - ₹500/month">Only Morning (07:30 AM - 01:30 PM) – ₹500/month</option>
-              <option value="Only Evening (01:30 PM - 07:30 PM) - ₹500/month">Only Evening (01:30 PM - 07:30 PM) – ₹500/month</option>
-              <option value="Only Night (07:30 PM - 12:00 AM) - ₹300/month">Only Night (07:30 PM - 12:00 AM) – ₹300/month</option>
-              <option value="Evening + Night (01:30 PM - 12:00 AM) - ₹600/month">Evening + Night (01:30 PM - 12:00 AM) – ₹600/month</option>
-              <option value="Morning + Evening (07:30 AM - 07:30 PM) - ₹700/month">Morning + Evening (07:30 AM - 07:30 PM) – ₹700/month</option>
-              <option value="All 3 Shifts (07:30 AM - 12:00 AM) - ₹900/month" selected>All 3 Shifts (07:30 AM - 12:00 AM) – ₹900/month</option>
+              <option value="Only Morning (07:30 AM - 01:30 PM) - ₹500/month">Only Morning (07:30 AM – 01:30 PM) – ₹500/mo</option>
+              <option value="Only Evening (01:30 PM - 07:30 PM) - ₹500/month">Only Evening (01:30 PM – 07:30 PM) – ₹500/mo</option>
+              <option value="Only Night (07:30 PM - 12:00 AM) - ₹300/month">Only Night (07:30 PM – 12:00 AM) – ₹300/mo</option>
+              <option value="Evening + Night (01:30 PM - 12:00 AM) - ₹600/month">Evening + Night (01:30 PM – 12:00 AM) – ₹600/mo</option>
+              <option value="Morning + Evening (07:30 AM - 07:30 PM) - ₹700/month">Morning + Evening (07:30 AM – 07:30 PM) – ₹700/mo</option>
+              <option value="All 3 Shifts (07:30 AM - 12:00 AM) - ₹900/month" selected>All 3 Shifts (07:30 AM – 12:00 AM) – ₹900/mo</option>
             </select>
           </div>
-          <button type="submit" class="btn-primary" style="width:100%;">Confirm Seat on WhatsApp</button>
+          <button type="submit" class="btn-primary" style="width:100%;" data-en="💬 Confirm Seat on WhatsApp" data-hi="💬 व्हाट्सएप पर सीट कन्फर्म करें">💬 Confirm Seat on WhatsApp</button>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- Floating WhatsApp Button -->
+  <!-- Image Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <img id="lightboxImg" src="" alt="Library Preview" />
+  </div>
+
+  <!-- Compact Floating WhatsApp Button -->
   <a
     href="https://wa.me/917355407462?text=Hello%20Vidyapeeth%20Library!%20Mujhe%20seat%20book%20karni%20hai."
     target="_blank"
     class="wa-float"
-    aria-label="Chat on WhatsApp"
+    aria-label="WhatsApp Chat"
   >
-    💬 WhatsApp: 7355407462
+    💬 <span>WhatsApp</span><span class="wa-num">: 7355407462</span>
   </a>
 
   <footer>
-    <p>© 2026 Vidyapeeth Library, Trimurtipuram, Jhunsi, Prayagraj | Contact: +91 73554 07462</p>
+    <p>© 2026 Vidyapeeth Library, Trimurtipuram, Jhunsi, Prayagraj • +91 73554 07462</p>
   </footer>
 
   <script>
-    // 1. Mobile Menu Toggle
+    // =========================================================
+    // EASY EDIT CONFIG: Yahan se apni seat availability badal lo
+    // =========================================================
+    const SEAT_STATUS = {
+      morning: { text: "● 4 Seats Left", type: "status-amber" },
+      evening: { text: "● Filling Fast", type: "status-red" },
+      night:   { text: "● Available",    type: "status-green" }
+    };
+
+    const WHATSAPP_NUMBER = "917355407462";
+
+    // Apply Seat Status
+    function applySeatStatus(id, cfg) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.textContent = cfg.text;
+      el.className = "status-dot " + cfg.type;
+    }
+    applySeatStatus("statusMorning", SEAT_STATUS.morning);
+    applySeatStatus("statusEvening", SEAT_STATUS.evening);
+    applySeatStatus("statusNight", SEAT_STATUS.night);
+
+    // 1. Mobile Navigation Toggle
     const menuBtn = document.getElementById('menuBtn');
     const navLinks = document.getElementById('navLinks');
-    menuBtn.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
-    });
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('active'));
     document.querySelectorAll('.nav-links a').forEach(link => {
       link.addEventListener('click', () => navLinks.classList.remove('active'));
     });
 
-    // 2. Plan Card Auto-Select in Booking Form
+    // 2. 1-Click English / Hindi Language Toggle
+    let currentLang = "en";
+    const langToggle = document.getElementById('langToggle');
+    langToggle.addEventListener('click', () => {
+      currentLang = currentLang === "en" ? "hi" : "en";
+      langToggle.textContent = currentLang === "en" ? "हिंदी" : "EN";
+      document.querySelectorAll('[data-en][data-hi]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + currentLang);
+      });
+    });
+
+    // 3. Auto-Select Plan in Booking Form
     const shiftSelect = document.getElementById('shiftSelect');
     document.querySelectorAll('.select-plan-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        const chosenPlan = btn.getAttribute('data-plan');
-        shiftSelect.value = chosenPlan;
+        shiftSelect.value = btn.getAttribute('data-plan');
         document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
-        document.getElementById('studentName').focus();
+        setTimeout(() => document.getElementById('studentName').focus(), 450);
       });
     });
 
-    // 3. 3D Hover Tilt Effect for Cards
-    document.querySelectorAll('.tilt-card').forEach(card => {
-      card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        const centerX = rect.width / 2;
-        const centerY = rect.height / 2;
-        const rotateX = ((y - centerY) / centerY) * -8;
-        const rotateY = ((x - centerX) / centerX) * 8;
-        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
-      });
-
-      card.addEventListener('mouseleave', () => {
-        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+    // 4. FAQ Accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+        if (!isOpen) item.classList.add('open');
       });
     });
 
-    // 4. WhatsApp Inquiry Form Handler
-    const WHATSAPP_NUMBER = "917355407462";
+    // 5. Photo Gallery Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        if (img && img.style.display !== 'none' && img.complete && img.naturalWidth > 0) {
+          lightboxImg.src = img.src;
+          lightbox.classList.add('open');
+        }
+      });
+    });
+    document.getElementById('lightboxClose').addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.classList.remove('open');
+    });
 
+    // 6. 3D Hover Tilt ONLY on Desktop Mouse (Smooth Scroll on Mobile)
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.querySelectorAll('.tilt-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const rotateX = ((y - rect.height / 2) / (rect.height / 2)) * -7;
+          const rotateY = ((x - rect.width / 2) / (rect.width / 2)) * 7;
+          card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02,1.02,1.02)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1,1,1)';
+        });
+      });
+    }
+
+    // 7. WhatsApp Booking Form
     document.getElementById('bookingForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const name = document.getElementById('studentName').value.trim();
@@ -874,7 +1617,7 @@
       const exam = document.getElementById('examPrep').value.trim() || "Not specified";
       const plan = shiftSelect.value;
 
-      const message =
+      const msg =
         `Hello Vidyapeeth Library!%0A` +
         `Name: ${encodeURIComponent(name)}%0A` +
         `Phone: ${encodeURIComponent(phone)}%0A` +
@@ -882,147 +1625,113 @@
         `Selected Plan: ${encodeURIComponent(plan)}%0A` +
         `Please confirm seat availability.`;
 
-      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, '_blank');
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank');
     });
 
-    // 5. Three.js Interactive 3D Scene (Floating Books, Knowledge Globe & Warm Particles)
+    // 8. Mobile-Optimized Three.js 3D Background
     try {
+      const isMobile = window.innerWidth < 768;
       const canvas = document.getElementById('bg-3d');
       const scene = new THREE.Scene();
       const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
-      camera.position.z = 18;
+      camera.position.z = isMobile ? 21 : 18;
 
-      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: !isMobile, powerPreference: 'high-performance' });
       renderer.setSize(window.innerWidth, window.innerHeight);
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.25 : 2));
 
-      // Lighting (Warm Amber + Cool Blue Rim Light)
-      const ambientLight = new THREE.AmbientLight(0xffffff, 0.55);
-      scene.add(ambientLight);
-
-      const warmLight = new THREE.PointLight(0xf59e0b, 2.2, 60);
+      scene.add(new THREE.AmbientLight(0xffffff, 0.6));
+      const warmLight = new THREE.PointLight(0xf59e0b, 2.1, 60);
       warmLight.position.set(10, 8, 12);
       scene.add(warmLight);
 
-      const blueLight = new THREE.PointLight(0x38bdf8, 1.8, 60);
+      const blueLight = new THREE.PointLight(0x38bdf8, 1.6, 60);
       blueLight.position.set(-12, -6, 10);
       scene.add(blueLight);
 
-      // 3D Book Mesh Generator
-      function createBook(coverColor) {
-        const bookGroup = new THREE.Group();
-        const coverMat = new THREE.MeshStandardMaterial({
-          color: coverColor,
-          roughness: 0.4,
-          metalness: 0.2
-        });
-        const pageMat = new THREE.MeshStandardMaterial({
-          color: 0xfef3c7,
-          roughness: 0.8
-        });
-
-        const pages = new THREE.Mesh(new THREE.BoxGeometry(1.5, 2.0, 0.32), pageMat);
-        bookGroup.add(pages);
-
-        const frontCover = new THREE.Mesh(new THREE.BoxGeometry(1.58, 2.08, 0.05), coverMat);
-        frontCover.position.z = 0.18;
-        bookGroup.add(frontCover);
-
-        const backCover = new THREE.Mesh(new THREE.BoxGeometry(1.58, 2.08, 0.05), coverMat);
-        backCover.position.z = -0.18;
-        bookGroup.add(backCover);
-
-        const spine = new THREE.Mesh(new THREE.BoxGeometry(0.08, 2.08, 0.41), coverMat);
-        spine.position.x = -0.78;
-        bookGroup.add(spine);
-
-        return bookGroup;
+      function createBook(color) {
+        const g = new THREE.Group();
+        const coverMat = new THREE.MeshStandardMaterial({ color, roughness: 0.45, metalness: 0.2 });
+        const pageMat = new THREE.MeshStandardMaterial({ color: 0xfef3c7, roughness: 0.8 });
+        g.add(new THREE.Mesh(new THREE.BoxGeometry(1.45, 1.95, 0.3), pageMat));
+        const fc = new THREE.Mesh(new THREE.BoxGeometry(1.52, 2.02, 0.05), coverMat);
+        fc.position.z = 0.17;
+        g.add(fc);
+        const bc = new THREE.Mesh(new THREE.BoxGeometry(1.52, 2.02, 0.05), coverMat);
+        bc.position.z = -0.17;
+        g.add(bc);
+        const sp = new THREE.Mesh(new THREE.BoxGeometry(0.08, 2.02, 0.39), coverMat);
+        sp.position.x = -0.74;
+        g.add(sp);
+        return g;
       }
 
-      // Floating 3D Books
-      const bookColors = [0xf59e0b, 0x2563eb, 0x10b981, 0xe11d48, 0x8b5cf6, 0x0284c7];
+      // Fewer objects on mobile for lag-free FPS
+      const bookCount = isMobile ? 5 : 12;
+      const colors = [0xf59e0b, 0x2563eb, 0x10b981, 0xe11d48, 0x8b5cf6, 0x0284c7];
       const books = [];
-      for (let i = 0; i < 12; i++) {
-        const book = createBook(bookColors[i % bookColors.length]);
-        book.position.set(
-          (Math.random() - 0.5) * 28,
-          (Math.random() - 0.5) * 18,
-          (Math.random() - 0.5) * 14 - 4
+      for (let i = 0; i < bookCount; i++) {
+        const b = createBook(colors[i % colors.length]);
+        b.position.set(
+          (Math.random() - 0.5) * (isMobile ? 16 : 28),
+          (Math.random() - 0.5) * 16,
+          (Math.random() - 0.5) * 10 - 5
         );
-        book.rotation.set(Math.random() * Math.PI, Math.random() * Math.PI, Math.random() * Math.PI);
-        const scale = 0.65 + Math.random() * 0.5;
-        book.scale.set(scale, scale, scale);
-        book.userData = {
-          speedY: 0.004 + Math.random() * 0.008,
-          speedX: 0.002 + Math.random() * 0.005,
-          floatOffset: Math.random() * Math.PI * 2,
-          baseY: book.position.y
+        b.rotation.set(Math.random() * Math.PI, Math.random() * Math.PI, Math.random() * Math.PI);
+        const s = (isMobile ? 0.58 : 0.7) + Math.random() * 0.35;
+        b.scale.set(s, s, s);
+        b.userData = {
+          sy: 0.004 + Math.random() * 0.006,
+          sx: 0.002 + Math.random() * 0.004,
+          off: Math.random() * Math.PI * 2,
+          by: b.position.y
         };
-        scene.add(book);
-        books.push(book);
+        scene.add(b);
+        books.push(b);
       }
 
-      // 3D Wireframe Globe
-      const globeGeo = new THREE.IcosahedronGeometry(5.2, 2);
-      const globeMat = new THREE.MeshBasicMaterial({
-        color: 0xf59e0b,
-        wireframe: true,
-        transparent: true,
-        opacity: 0.16
-      });
-      const globe = new THREE.Mesh(globeGeo, globeMat);
-      globe.position.set(8.5, 0.5, -5);
+      const globe = new THREE.Mesh(
+        new THREE.IcosahedronGeometry(isMobile ? 4.2 : 5.2, isMobile ? 1 : 2),
+        new THREE.MeshBasicMaterial({ color: 0xf59e0b, wireframe: true, transparent: true, opacity: 0.14 })
+      );
+      globe.position.set(isMobile ? 4 : 8.5, 0.5, -6);
       scene.add(globe);
 
-      // Warm Floating Particles
-      const particleCount = 260;
-      const posArray = new Float32Array(particleCount * 3);
-      for (let i = 0; i < particleCount * 3; i++) {
-        posArray[i] = (Math.random() - 0.5) * 45;
-      }
-      const particleGeo = new THREE.BufferGeometry();
-      particleGeo.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
-      const particleMat = new THREE.PointsMaterial({
-        size: 0.12,
-        color: 0xfcd34d,
-        transparent: true,
-        opacity: 0.7
-      });
-      const particles = new THREE.Points(particleGeo, particleMat);
+      const pCount = isMobile ? 90 : 240;
+      const pos = new Float32Array(pCount * 3);
+      for (let i = 0; i < pCount * 3; i++) pos[i] = (Math.random() - 0.5) * 42;
+      const pGeo = new THREE.BufferGeometry();
+      pGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+      const particles = new THREE.Points(
+        pGeo,
+        new THREE.PointsMaterial({ size: 0.12, color: 0xfcd34d, transparent: true, opacity: 0.65 })
+      );
       scene.add(particles);
 
-      // Mouse Parallax & Scroll Depth
-      let mouseX = 0;
-      let mouseY = 0;
-      window.addEventListener('mousemove', (e) => {
-        mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
-        mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
-      });
-
-      let scrollY = 0;
-      window.addEventListener('scroll', () => {
-        scrollY = window.scrollY;
-      });
+      let mouseX = 0, mouseY = 0, scrollY = 0;
+      if (!isMobile) {
+        window.addEventListener('mousemove', (e) => {
+          mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
+          mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
+        });
+      }
+      window.addEventListener('scroll', () => { scrollY = window.scrollY; }, { passive: true });
 
       const clock = new THREE.Clock();
       function animate() {
         requestAnimationFrame(animate);
         const t = clock.getElapsedTime();
-
         books.forEach(b => {
-          b.rotation.y += b.userData.speedY;
-          b.rotation.x += b.userData.speedX;
-          b.position.y = b.userData.baseY + Math.sin(t + b.userData.floatOffset) * 0.55;
+          b.rotation.y += b.userData.sy;
+          b.rotation.x += b.userData.sx;
+          b.position.y = b.userData.by + Math.sin(t + b.userData.off) * 0.45;
         });
+        globe.rotation.y += 0.0022;
+        particles.rotation.y = t * 0.02;
 
-        globe.rotation.y += 0.0025;
-        globe.rotation.x += 0.001;
-        particles.rotation.y = t * 0.025;
-
-        camera.position.x += (mouseX * 2.2 - camera.position.x) * 0.04;
-        camera.position.y += (-mouseY * 1.5 - scrollY * 0.004 - camera.position.y) * 0.04;
-        camera.lookAt(0, -scrollY * 0.004, 0);
-
+        camera.position.x += (mouseX * 2 - camera.position.x) * 0.04;
+        camera.position.y += (-mouseY * 1.4 - scrollY * 0.0035 - camera.position.y) * 0.04;
+        camera.lookAt(0, -scrollY * 0.0035, 0);
         renderer.render(scene, camera);
       }
       animate();
@@ -1033,7 +1742,7 @@
         renderer.setSize(window.innerWidth, window.innerHeight);
       });
     } catch (err) {
-      console.log("3D background fallback active:", err);
+      console.log("3D fallback active:", err);
     }
   </script>
 </body>
