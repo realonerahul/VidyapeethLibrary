@@ -226,23 +226,28 @@
       font-size: 0.95rem;
     }
 
-    /* ==================== SIMPLE, CALM HERO SECTION ==================== */
+    /* ==================== HERO SECTION (2-COL ON LAPTOP, 1-COL ON MOBILE) ==================== */
     .hero {
       min-height: 76vh;
       display: flex;
       align-items: center;
-      padding-top: 42px;
-      padding-bottom: 44px;
+      padding-top: 38px;
+      padding-bottom: 42px;
     }
 
     .hero-card {
       max-width: 680px;
-      background: rgba(255, 255, 255, 0.78);
+      background: rgba(255, 255, 255, 0.82);
       backdrop-filter: blur(12px);
       border: 1px solid var(--border-light);
       border-radius: 24px;
-      padding: 38px 36px;
+      padding: 36px 34px;
       box-shadow: 0 18px 45px rgba(27, 54, 93, 0.07);
+    }
+
+    .hero-gallery-slot {
+      display: none;
+      min-width: 0;
     }
 
     .hero-loc {
@@ -259,7 +264,7 @@
     }
 
     .hero h1 {
-      font-size: clamp(1.9rem, 4.4vw, 3.1rem);
+      font-size: clamp(1.9rem, 4.4vw, 3.05rem);
       font-weight: 800;
       line-height: 1.15;
       color: var(--navy-dark);
@@ -340,6 +345,69 @@
     .hero-hl-item span {
       font-size: 0.78rem;
       color: var(--text-muted);
+    }
+
+    /* LAPTOP / DESKTOP SPLIT HERO: GALLERY MOVES TO RIGHT SIDE */
+    @media (min-width: 961px) {
+      .hero {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 30px;
+        align-items: center;
+        min-height: calc(100vh - 100px);
+        padding-top: 28px;
+        padding-bottom: 36px;
+      }
+
+      .hero-card {
+        max-width: 100%;
+        padding: 32px 30px;
+      }
+
+      .hero h1 {
+        font-size: clamp(1.85rem, 3.1vw, 2.7rem);
+      }
+
+      .hero-gallery-slot {
+        display: block;
+      }
+
+      .hero-gallery-slot .slider-shell {
+        max-width: 100%;
+        margin: 0;
+        transition: box-shadow 0.35s ease, border-color 0.35s ease;
+      }
+
+      .hero-gallery-slot .slider-shell.highlight-ring {
+        border-color: var(--gold);
+        box-shadow: 0 0 0 4px rgba(217, 119, 6, 0.2), 0 20px 46px rgba(27, 54, 93, 0.16);
+      }
+
+      .hero-gallery-slot .slide-card {
+        height: 335px;
+      }
+
+      .hero-gallery-slot .slide-info {
+        padding: 15px 18px 16px;
+      }
+
+      .hero-gallery-slot .slide-title {
+        font-size: 1.08rem;
+      }
+
+      .hero-gallery-slot .slide-desc {
+        font-size: 0.84rem;
+        min-height: 40px;
+      }
+
+      .hero-gallery-slot .slider-dots {
+        margin-top: 12px;
+      }
+
+      /* Hide the lower standalone gallery section on laptop so it doesn't repeat */
+      #gallery {
+        display: none;
+      }
     }
 
     /* 3-Col Desktop -> 2-Col Mobile Grid (Facilities & Shifts) */
@@ -1267,7 +1335,7 @@
       font-weight: 600;
     }
 
-    /* ==================== MOBILE OPTIMIZATION ==================== */
+    /* ==================== MOBILE OPTIMIZATION (UNCHANGED) ==================== */
     @media (max-width: 960px) {
       .menu-btn { display: block; }
       .nav-links {
@@ -1380,7 +1448,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#facilities" data-en="Facilities" data-hi="सुविधाएं">Facilities</a></li>
         <li><a href="#shifts" data-en="Shifts & Fees" data-hi="शिफ्ट और फीस">Shifts & Fees</a></li>
-        <li><a href="#gallery" data-en="Campus Tour" data-hi="फोटो टूर">Campus Tour</a></li>
+        <li><a href="#gallery" class="gallery-nav-link" data-en="Campus Tour" data-hi="फोटो टूर">Campus Tour</a></li>
         <li><a href="#cyber" data-en="Exam Portal" data-hi="फॉर्म पोर्टल">Exam Portal</a></li>
         <li><a href="#faq" data-en="FAQ" data-hi="सवाल-जवाब">FAQ</a></li>
         <li><a href="#book" class="nav-cta" data-en="Book Seat" data-hi="सीट बुक करें">Book Seat</a></li>
@@ -1404,8 +1472,8 @@
     </div>
   </div>
 
-  <!-- Simple, Clean Hero Section -->
-  <section class="hero">
+  <!-- Hero Section (Left Card + Right Campus Gallery on Laptop; Only Hero Card on Mobile) -->
+  <section class="hero" id="heroSection">
     <div class="hero-card">
       <span class="hero-loc" data-en="📍 Trimurtipuram, Jhunsi, Prayagraj" data-hi="📍 त्रिमूर्तिपुरम, झूंसी, प्रयागराज">📍 Trimurtipuram, Jhunsi, Prayagraj</span>
       <h1>
@@ -1416,7 +1484,7 @@
         Clean, air-conditioned study cabins with fiber Wi-Fi, backlit wall maps, and flexible shift plans starting at ₹300/month.
       </p>
       <div class="hero-btns">
-        <a href="#gallery" class="btn-primary" data-en="📸 Campus Tour" data-hi="📸 लाइब्रेरी देखें">📸 Campus Tour</a>
+        <a href="#gallery" class="btn-primary gallery-nav-link" data-en="📸 Campus Tour" data-hi="📸 लाइब्रेरी देखें">📸 Campus Tour</a>
         <a href="#shifts" class="btn-secondary" data-en="Shifts & Fees" data-hi="शिफ्ट और फीस">Shifts & Fees</a>
       </div>
 
@@ -1435,6 +1503,9 @@
         </div>
       </div>
     </div>
+
+    <!-- Desktop Right-Side Gallery Slot (Auto-populated on Laptop/Desktop only) -->
+    <div class="hero-gallery-slot" id="desktopGallerySlot"></div>
   </section>
 
   <!-- Facilities Section (2-Col on Mobile) -->
@@ -1595,7 +1666,7 @@
     </div>
   </section>
 
-  <!-- ==================== VIRTUAL CAMPUS TOUR SLIDER ==================== -->
+  <!-- ==================== VIRTUAL CAMPUS TOUR SLIDER (STAYS HERE ON MOBILE, MOVES TO HERO RIGHT ON LAPTOP) ==================== -->
   <section id="gallery">
     <span class="section-tag" data-en="Virtual Campus Tour" data-hi="लाइब्रेरी वर्चुअल टूर">Virtual Campus Tour</span>
     <h2 class="section-title" data-en="Inside Vidyapeeth Digital Library" data-hi="विद्यापीठ डिजिटल लाइब्रेरी की झलक">Inside Vidyapeeth Digital Library</h2>
@@ -1603,33 +1674,35 @@
       Explore from the main entrance to our AC study hall and modern washrooms.
     </p>
 
-    <div class="slider-shell" id="sliderShell">
-      <div class="slider-stage" id="sliderStage">
-        <div class="slide-counter" id="slideCounter">1 / 8</div>
+    <div id="mobileGallerySlot">
+      <div class="slider-shell" id="sliderShell">
+        <div class="slider-stage" id="sliderStage">
+          <div class="slide-counter" id="slideCounter">1 / 8</div>
 
-        <div class="slider-top-right">
-          <div class="zoom-hint" data-en="🔍 Tap to zoom" data-hi="🔍 ज़ूम करें">🔍 Tap to zoom</div>
-          <button type="button" class="autoplay-btn" id="autoplayToggle" aria-label="Toggle auto-slide">⏸ Auto</button>
+          <div class="slider-top-right">
+            <div class="zoom-hint" data-en="🔍 Tap to zoom" data-hi="🔍 ज़ूम करें">🔍 Tap to zoom</div>
+            <button type="button" class="autoplay-btn" id="autoplayToggle" aria-label="Toggle auto-slide">⏸ Auto</button>
+          </div>
+
+          <button type="button" class="slider-arrow prev" id="prevSlide" aria-label="Previous photo">‹</button>
+          <button type="button" class="slider-arrow next" id="nextSlide" aria-label="Next photo">›</button>
+
+          <div class="slider-track" id="sliderTrack"></div>
         </div>
 
-        <button type="button" class="slider-arrow prev" id="prevSlide" aria-label="Previous photo">‹</button>
-        <button type="button" class="slider-arrow next" id="nextSlide" aria-label="Next photo">›</button>
-
-        <div class="slider-track" id="sliderTrack"></div>
-      </div>
-
-      <div class="slider-progress">
-        <div class="slider-progress-fill" id="sliderProgressFill"></div>
-      </div>
-
-      <div class="slide-info">
-        <div class="slide-info-top">
-          <span class="slide-cat" id="slideCat">01 • Main Entrance</span>
-          <span class="swipe-tip" data-en="← Swipe or tap dots →" data-hi="← स्लाइड करें या डॉट्स दबाएं →">← Swipe or tap dots →</span>
+        <div class="slider-progress">
+          <div class="slider-progress-fill" id="sliderProgressFill"></div>
         </div>
-        <h3 class="slide-title" id="slideTitle">Vidyapeeth Digital Library – Main Entrance</h3>
-        <p class="slide-desc" id="slideDesc">Loading campus tour...</p>
-        <div class="slider-dots" id="sliderDots"></div>
+
+        <div class="slide-info">
+          <div class="slide-info-top">
+            <span class="slide-cat" id="slideCat">01 • Main Entrance</span>
+            <span class="swipe-tip" data-en="← Swipe or tap dots →" data-hi="← स्लाइड करें या डॉट्स दबाएं →">← Swipe or tap dots →</span>
+          </div>
+          <h3 class="slide-title" id="slideTitle">Vidyapeeth Digital Library – Main Entrance</h3>
+          <p class="slide-desc" id="slideDesc">Loading campus tour...</p>
+          <div class="slider-dots" id="sliderDots"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -2024,7 +2097,38 @@
     let autoTimer = null;
 
     // =========================================================================
-    // 3. REAL CYBER CAFE EXAM LIST + GOOGLE SHEET CSV SYNC
+    // 3. RESPONSIVE GALLERY PLACEMENT (LAPTOP -> HERO RIGHT, MOBILE -> GALLERY SECTION)
+    // =========================================================================
+    const sliderShell = document.getElementById('sliderShell');
+    const desktopGallerySlot = document.getElementById('desktopGallerySlot');
+    const mobileGallerySlot = document.getElementById('mobileGallerySlot');
+
+    function syncGalleryPlacement() {
+      const isDesktop = window.innerWidth >= 961;
+      if (isDesktop && sliderShell.parentElement !== desktopGallerySlot) {
+        desktopGallerySlot.appendChild(sliderShell);
+      } else if (!isDesktop && sliderShell.parentElement !== mobileGallerySlot) {
+        mobileGallerySlot.appendChild(sliderShell);
+      }
+    }
+
+    syncGalleryPlacement();
+    window.addEventListener('resize', syncGalleryPlacement);
+
+    // Handle "Campus Tour" links smoothly on Laptop vs Mobile
+    document.querySelectorAll('.gallery-nav-link').forEach(link => {
+      link.addEventListener('click', (e) => {
+        if (window.innerWidth >= 961) {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          sliderShell.classList.add('highlight-ring');
+          setTimeout(() => sliderShell.classList.remove('highlight-ring'), 1400);
+        }
+      });
+    });
+
+    // =========================================================================
+    // 4. REAL CYBER CAFE EXAM LIST + GOOGLE SHEET CSV SYNC
     // =========================================================================
     let examList = [...DEFAULT_CYBER_EXAMS];
     let activeExamCategory = "all";
@@ -2155,9 +2259,8 @@
     loadExamsFromGoogleSheet();
 
     // =========================================================================
-    // 4. AUTO-PLAY + SWIPEABLE CAMPUS SLIDER
+    // 5. AUTO-PLAY + SWIPEABLE CAMPUS SLIDER
     // =========================================================================
-    const sliderShell = document.getElementById('sliderShell');
     const sliderStage = document.getElementById('sliderStage');
     const sliderTrack = document.getElementById('sliderTrack');
     const sliderDots = document.getElementById('sliderDots');
@@ -2329,7 +2432,7 @@
     buildSlider();
 
     // =========================================================================
-    // 5. NAVIGATION, LANGUAGE TOGGLE, FAQ & WHATSAPP BOOKING
+    // 6. NAVIGATION, LANGUAGE TOGGLE, FAQ & WHATSAPP BOOKING
     // =========================================================================
     const menuBtn = document.getElementById('menuBtn');
     const navLinks = document.getElementById('navLinks');
@@ -2404,7 +2507,7 @@
     });
 
     // =========================================================================
-    // 6. CALM STUDY-VIBE 3D BACKGROUND (Clean, Soft & Non-Distracting)
+    // 7. CALM STUDY-VIBE 3D BACKGROUND (Clean, Soft & Non-Distracting)
     // =========================================================================
     try {
       const isMobile = window.innerWidth < 768;
