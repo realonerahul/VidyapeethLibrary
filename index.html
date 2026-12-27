@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>Vidyapeeth Digital Library | AC Self-Study Zone & REAL CYBER CAFE, Jhunsi Prayagraj</title>
-  <meta name="description" content="Fully AC self-study library in Trimurtipuram, Jhunsi, Prayagraj. 3 flexible shifts starting ₹300/month, personal cabins, fiber Wi-Fi, backlit wall maps, free student study tools & REAL CYBER CAFE govt exam/yojna form desk." />
+  <meta name="description" content="Fully AC self-study library in Trimurtipuram, Jhunsi, Prayagraj. 3 flexible shifts starting ₹300/month, personal cabins, fiber Wi-Fi, backlit wall maps, free Daily Study Tracker & Photo Resizer, and REAL CYBER CAFE govt exam/yojna form desk." />
 
   <!-- WhatsApp / Instagram Link Preview (Open Graph Tags) -->
   <meta property="og:title" content="Vidyapeeth Digital Library – AC Self-Study Zone, Jhunsi Prayagraj" />
-  <meta property="og:description" content="Peaceful AC self-study hall starting ₹300/month + REAL CYBER CAFE form desk (₹100/form) + Free Photo/Sign Resizer & Focus Timer. Call/WhatsApp: 7355407462" />
+  <meta property="og:description" content="Peaceful AC self-study hall starting ₹300/month + REAL CYBER CAFE form desk (₹100/form) + Free Study Target Tracker & Photo/Sign Resizer. Call/WhatsApp: 7355407462" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://realonerahul.github.io/VidyapeethLibrary/" />
   <meta property="og:image" content="https://realonerahul.github.io/VidyapeethLibrary/photos/1.jpg" />
@@ -632,7 +632,6 @@
     }
     .exam-card.is-yojna .exam-cat-badge { background: rgba(74, 222, 128, 0.14); color: var(--cyber-green); border-color: rgba(74, 222, 128, 0.35); }
 
-    /* Auto Deadline Countdown Badge */
     .deadline-badge {
       display: inline-flex;
       align-items: center;
@@ -643,21 +642,9 @@
       font-weight: 700;
       white-space: nowrap;
     }
-    .deadline-badge.urgent {
-      background: rgba(244, 63, 94, 0.22);
-      color: #fda4af;
-      border: 1px solid rgba(244, 63, 94, 0.5);
-    }
-    .deadline-badge.soon {
-      background: rgba(245, 158, 11, 0.2);
-      color: #fcd34d;
-      border: 1px solid rgba(245, 158, 11, 0.45);
-    }
-    .deadline-badge.normal {
-      background: rgba(56, 189, 248, 0.15);
-      color: #7dd3fc;
-      border: 1px solid rgba(56, 189, 248, 0.35);
-    }
+    .deadline-badge.urgent { background: rgba(244, 63, 94, 0.22); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.5); }
+    .deadline-badge.soon { background: rgba(245, 158, 11, 0.2); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.45); }
+    .deadline-badge.normal { background: rgba(56, 189, 248, 0.15); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35); }
 
     .exam-card h3 {
       font-size: 1.04rem; color: #ffffff; margin-bottom: 10px; line-height: 1.3;
@@ -704,10 +691,10 @@
       color: #ffffff; font-weight: 700; font-size: 0.88rem; text-decoration: none; white-space: nowrap;
     }
 
-    /* ==================== STUDENT TOOLS HUB (FOCUS TIMER / STOPWATCH + PHOTO RESIZER) ==================== */
+    /* ==================== STUDENT TOOLS HUB (STUDY TRACKER + PHOTO RESIZER) ==================== */
     .tools-grid {
       display: grid;
-      grid-template-columns: 1fr 1.15fr;
+      grid-template-columns: 1.05fr 1.1fr;
       gap: 24px;
       align-items: start;
     }
@@ -731,7 +718,7 @@
     }
 
     .tool-head h3 {
-      font-size: 1.24rem;
+      font-size: 1.22rem;
       color: var(--navy-dark);
       display: flex;
       align-items: center;
@@ -755,7 +742,7 @@
       background: var(--bg-soft);
       padding: 5px;
       border-radius: 12px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .tool-tab-btn {
@@ -765,7 +752,7 @@
       background: transparent;
       color: var(--text-muted);
       font-family: inherit;
-      font-size: 0.88rem;
+      font-size: 0.87rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s;
@@ -777,83 +764,311 @@
       box-shadow: 0 3px 10px rgba(27, 54, 93, 0.08);
     }
 
-    .timer-face {
+    /* Daily Target & Syllabus Tracker Styles */
+    .tracker-progress-box {
       background: linear-gradient(155deg, #f8f5ef 0%, #edf2f8 100%);
       border: 1px solid var(--border-light);
-      border-radius: 18px;
-      padding: 24px 16px 20px;
-      text-align: center;
-      margin-bottom: 16px;
+      border-radius: 14px;
+      padding: 13px 15px;
+      margin-bottom: 14px;
     }
 
-    .timer-digits {
-      font-family: 'Outfit', monospace;
-      font-size: clamp(2.25rem, 6vw, 3.2rem);
-      font-weight: 800;
-      color: var(--navy-dark);
-      letter-spacing: 2px;
-      font-variant-numeric: tabular-nums;
-      line-height: 1.1;
-    }
-
-    .timer-sub-status {
+    .tracker-progress-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
       font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-top: 6px;
-      font-weight: 600;
+      font-weight: 700;
+      color: var(--navy-dark);
+      flex-wrap: wrap;
     }
 
-    .timer-sub-status.done { color: var(--green); }
+    .tracker-date-label {
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.78rem;
+    }
 
-    .timer-progress-track {
-      height: 6px;
+    .tracker-pct-pill {
+      padding: 2px 9px;
       border-radius: 999px;
-      background: #dde3ec;
-      margin-top: 14px;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .tracker-bar-track {
+      height: 7px;
+      border-radius: 999px;
+      background: #dce2ec;
       overflow: hidden;
     }
 
-    .timer-progress-bar {
+    .tracker-bar-fill {
       height: 100%;
-      width: 100%;
+      width: 0%;
       background: linear-gradient(90deg, var(--navy), var(--gold));
-      transition: width 0.25s linear;
+      transition: width 0.25s ease;
     }
+
+    .tracker-add-form {
+      display: grid;
+      grid-template-columns: 1fr auto auto;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .tracker-input {
+      width: 100%;
+      min-width: 0;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #d5cebf;
+      background: #fcfbf8;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.88rem;
+      outline: none;
+    }
+
+    .tracker-input:focus {
+      border-color: var(--navy);
+      background: #ffffff;
+    }
+
+    .tracker-subj-select {
+      padding: 10px 8px;
+      border-radius: 10px;
+      border: 1px solid #d5cebf;
+      background: #fcfbf8;
+      color: var(--navy-dark);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      outline: none;
+      max-width: 120px;
+    }
+
+    .tracker-add-btn {
+      padding: 10px 15px;
+      border-radius: 10px;
+      border: none;
+      background: var(--navy);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+
+    .tracker-add-btn:hover { background: var(--navy-dark); }
 
     .preset-chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 7px;
-      margin-bottom: 14px;
+      gap: 6px;
+      margin-bottom: 12px;
     }
 
     .preset-chip {
-      padding: 6px 11px;
-      border-radius: 9px;
+      padding: 5px 10px;
+      border-radius: 999px;
       border: 1px solid var(--border-light);
       background: var(--bg-page);
       color: var(--navy);
       font-family: inherit;
-      font-size: 0.8rem;
-      font-weight: 700;
+      font-size: 0.75rem;
+      font-weight: 600;
       cursor: pointer;
       transition: all 0.15s;
     }
 
-    .preset-chip:hover, .preset-chip.active {
+    .preset-chip:hover {
       background: var(--navy);
       color: #ffffff;
       border-color: var(--navy);
     }
 
-    .custom-time-row {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
-      gap: 8px;
-      align-items: end;
-      margin-bottom: 16px;
+    .syllabus-subj-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
     }
 
+    .subj-pill {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-page);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .subj-pill.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .tracker-list {
+      max-height: 290px;
+      overflow-y: auto;
+      display: grid;
+      gap: 7px;
+      padding-right: 2px;
+    }
+
+    .tracker-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid var(--border-light);
+      background: #fcfbf8;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .tracker-item:hover {
+      border-color: #cbd5e1;
+      background: #ffffff;
+    }
+
+    .tracker-item.done {
+      background: #f0fdf4;
+      border-color: #bbf7d0;
+    }
+
+    .tracker-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--green);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .tracker-item-body {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      cursor: pointer;
+    }
+
+    .tracker-item-text {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy-dark);
+      word-break: break-word;
+    }
+
+    .tracker-item.done .tracker-item-text {
+      text-decoration: line-through;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    .tracker-item-tag {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #e8eef6;
+      color: var(--navy);
+      font-size: 0.67rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .tracker-item.done .tracker-item-tag {
+      background: #dcfce7;
+      color: #15803d;
+    }
+
+    .tracker-del-btn {
+      border: none;
+      background: transparent;
+      color: #94a3b8;
+      font-size: 1.15rem;
+      line-height: 1;
+      padding: 2px 6px;
+      cursor: pointer;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .tracker-del-btn:hover {
+      color: #dc2626;
+      background: #fee2e2;
+    }
+
+    .tracker-empty {
+      padding: 22px 14px;
+      text-align: center;
+      border-radius: 12px;
+      border: 1px dashed #d5cebf;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      background: #fcfbf8;
+    }
+
+    .tracker-footer-row {
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tracker-mini-btn {
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-page);
+      color: var(--navy);
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tracker-mini-btn:hover {
+      background: var(--bg-soft);
+      border-color: var(--navy);
+    }
+
+    .tracker-mini-btn.danger:hover {
+      color: #dc2626;
+      border-color: #fca5a5;
+      background: #fef2f2;
+    }
+
+    .tracker-save-note {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .syllabus-add-custom {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    /* Photo & Signature Resizer Styles */
     .mini-field label {
       display: block;
       font-size: 0.72rem;
@@ -880,173 +1095,37 @@
       background: #ffffff;
     }
 
-    .tool-btn-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .tool-btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tool-btn-row .btn-primary, .tool-btn-row .btn-secondary { flex: 1; padding: 11px 14px; font-size: 0.88rem; }
 
-    .tool-btn-row .btn-primary,
-    .tool-btn-row .btn-secondary {
-      flex: 1;
-      padding: 11px 14px;
-      font-size: 0.88rem;
-    }
-
-    .btn-mute {
-      padding: 11px 14px;
-      border-radius: 11px;
-      border: 1px solid var(--border-light);
-      background: var(--bg-page);
-      color: var(--navy);
-      font-weight: 700;
-      cursor: pointer;
-      font-size: 0.86rem;
-    }
-
-    .session-stats-strip {
-      margin-top: 14px;
-      padding: 10px 14px;
-      border-radius: 12px;
-      background: var(--gold-soft);
-      border: 1px solid rgba(217, 119, 6, 0.25);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: #92400e;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .sw-lap-list {
-      margin-top: 14px;
-      max-height: 175px;
-      overflow-y: auto;
-      display: grid;
-      gap: 6px;
-    }
-
-    .sw-lap-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 8px 12px;
-      border-radius: 10px;
-      background: var(--bg-page);
-      border: 1px solid var(--border-light);
-      font-size: 0.82rem;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .sw-lap-item strong { color: var(--navy); }
-    .sw-lap-item span { color: var(--text-muted); }
-
-    /* Photo & Signature Resizer Styles */
     .resizer-dropzone {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      padding: 20px 14px;
-      border: 2px dashed #c8c0af;
-      border-radius: 14px;
-      background: #fcfbf8;
-      text-align: center;
-      cursor: pointer;
-      margin-bottom: 14px;
-      transition: border-color 0.2s, background 0.2s;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+      padding: 20px 14px; border: 2px dashed #c8c0af; border-radius: 14px; background: #fcfbf8;
+      text-align: center; cursor: pointer; margin-bottom: 14px; transition: border-color 0.2s, background 0.2s;
     }
-
-    .resizer-dropzone:hover, .resizer-dropzone.has-file {
-      border-color: var(--navy);
-      background: #f0f4fa;
-    }
-
+    .resizer-dropzone:hover, .resizer-dropzone.has-file { border-color: var(--navy); background: #f0f4fa; }
     .resizer-dropzone input[type="file"] { display: none; }
     .resizer-dropzone strong { color: var(--navy); font-size: 0.92rem; }
     .resizer-dropzone small { color: var(--text-muted); font-size: 0.76rem; }
 
-    .resizer-controls-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 9px;
-      margin-bottom: 12px;
-    }
-
-    .stamp-toggle-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--navy);
-      margin-bottom: 10px;
-      cursor: pointer;
-    }
-
-    .stamp-fields {
-      display: none;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-bottom: 12px;
-    }
-
+    .resizer-controls-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin-bottom: 12px; }
+    .stamp-toggle-row { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; font-weight: 600; color: var(--navy); margin-bottom: 10px; cursor: pointer; }
+    .stamp-fields { display: none; grid-template-columns: 1fr 1fr; gap: 9px; margin-bottom: 12px; }
     .stamp-fields.open { display: grid; }
 
-    .resizer-status {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-top: 10px;
-      font-weight: 600;
-      min-height: 20px;
-    }
-
+    .resizer-status { font-size: 0.82rem; color: var(--text-muted); margin-top: 10px; font-weight: 600; min-height: 20px; }
     .resizer-status.error { color: #dc2626; }
     .resizer-status.ok { color: var(--green); }
 
     .resizer-result-box {
-      display: none;
-      margin-top: 14px;
-      padding: 14px;
-      border-radius: 14px;
-      background: #f4f7fb;
-      border: 1px solid #d7e1ef;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
+      display: none; margin-top: 14px; padding: 14px; border-radius: 14px; background: #f4f7fb;
+      border: 1px solid #d7e1ef; align-items: center; gap: 14px; flex-wrap: wrap;
     }
-
     .resizer-result-box.show { display: flex; }
-
-    .resizer-preview-img {
-      max-width: 110px;
-      max-height: 110px;
-      border-radius: 8px;
-      border: 1px solid var(--border-light);
-      background: #ffffff;
-      object-fit: contain;
-    }
-
-    .resizer-result-meta {
-      flex: 1;
-      min-width: 160px;
-    }
-
-    .resizer-result-meta p {
-      font-size: 0.84rem;
-      color: var(--navy-dark);
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .resizer-privacy-note {
-      margin-top: 12px;
-      font-size: 0.75rem;
-      color: var(--text-muted);
-    }
+    .resizer-preview-img { max-width: 110px; max-height: 110px; border-radius: 8px; border: 1px solid var(--border-light); background: #ffffff; object-fit: contain; }
+    .resizer-result-meta { flex: 1; min-width: 160px; }
+    .resizer-result-meta p { font-size: 0.84rem; color: var(--navy-dark); font-weight: 600; margin-bottom: 8px; }
+    .resizer-privacy-note { margin-top: 12px; font-size: 0.75rem; color: var(--text-muted); }
 
     /* ==================== FULL-SCREEN EXAM / YOJNA DETAIL PAGE ==================== */
     .detail-page {
@@ -1206,7 +1285,7 @@
       .slide-desc { font-size: 0.83rem; min-height: 52px; }
       .zoom-hint { display: none; }
 
-      /* Mobile Cyber Cafe Section (4 Cards Visible: 2x2 Grid + 4 on Slide) */
+      /* Mobile Cyber Cafe Section */
       .cyber-rate-card { width: 100%; text-align: left; }
       .exam-toolbar { padding: 12px; }
       .exam-filter-btn { padding: 7px 10px; font-size: 0.74rem; }
@@ -1224,8 +1303,9 @@
 
       /* Mobile Tools */
       .tool-card { padding: 20px 15px; border-radius: 18px; }
-      .custom-time-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      .custom-time-row .btn-secondary { grid-column: 1 / -1; padding: 9px; }
+      .tracker-add-form { grid-template-columns: 1fr auto; }
+      .tracker-add-form .tracker-input { grid-column: 1 / -1; }
+      .tracker-subj-select { max-width: none; width: 100%; }
       .resizer-controls-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .resizer-controls-grid .mini-field:last-child { grid-column: 1 / -1; }
       .stamp-fields.open { grid-template-columns: 1fr; }
@@ -1275,11 +1355,11 @@
     <div class="ticker-track">
       <span>📚 Vidyapeeth Digital Library • Admission Open (Free Campus Visit)</span>
       <span>💻 REAL CYBER CAFE • Govt Exam Forms, Sarkari Yojna, Admit Cards & OTR @ ₹100/Form</span>
-      <span>⏱️ Free Study Timer, Stopwatch & Photo/Signature Resizer Available Below</span>
+      <span>✅ Free Daily Study Target Tracker, Syllabus Checklist & Photo/Signature Resizer Below</span>
       <span>📞 Call / WhatsApp: 7355407462</span>
       <span>📚 Vidyapeeth Digital Library • Admission Open (Free Campus Visit)</span>
       <span>💻 REAL CYBER CAFE • Govt Exam Forms, Sarkari Yojna, Admit Cards & OTR @ ₹100/Form</span>
-      <span>⏱️ Free Study Timer, Stopwatch & Photo/Signature Resizer Available Below</span>
+      <span>✅ Free Daily Study Target Tracker, Syllabus Checklist & Photo/Signature Resizer Below</span>
       <span>📞 Call / WhatsApp: 7355407462</span>
     </div>
   </div>
@@ -1560,7 +1640,6 @@
         </div>
       </div>
 
-      <!-- Clean Slide Controls Bar (No duplicate "tap card" wording) -->
       <div class="exam-slider-bar" id="examSliderBar">
         <div class="exam-slide-hint" id="examSlideSwipeLabel" data-en="← Swipe or use arrows for more →" data-hi="← और देखने के लिए स्लाइड करें →">
           ← Swipe or use arrows for more →
@@ -1593,89 +1672,104 @@
     </div>
   </div>
 
-  <!-- ==================== FREE STUDENT TOOLS (FOCUS TIMER/STOPWATCH + PHOTO/SIGN RESIZER) ==================== -->
+  <!-- ==================== FREE STUDENT TOOLS (DAILY TARGET & SYLLABUS TRACKER + PHOTO RESIZER) ==================== -->
   <section id="tools">
     <span class="section-tag" data-en="Free Student Utilities" data-hi="मुफ़्त छात्र टूल्स">Free Student Utilities</span>
-    <h2 class="section-title" data-en="Study Timer & Form Resizer Tools" data-hi="स्टडी टाइमर और फोटो/साइन रिसाइज़र">Study Timer & Form Resizer Tools</h2>
-    <p class="section-sub" data-en="Built right in for library aspirants—set your own custom focus timer, track laps on the stopwatch, or resize exam photos and signatures in seconds." data-hi="छात्रों की रोज़ाना मदद के लिए—अपनी मर्ज़ी से फोकस टाइमर व स्टॉपवॉच चलाएं या फॉर्म के लिए फोटो व सिग्नेचर तुरंत रिसाइज़ करें।">
-      Built right in for library aspirants—set your own custom focus timer, track laps on the stopwatch, or resize exam photos and signatures in seconds.
+    <h2 class="section-title" data-en="Daily Study Tracker & Form Resizer" data-hi="डेली स्टडी ट्रैकर और फोटो/साइन रिसाइज़र">Daily Study Tracker & Form Resizer</h2>
+    <p class="section-sub" data-en="Plan your daily targets, track your exam syllabus progress without any login, and resize exam photos or signatures right in your browser." data-hi="बिना किसी लॉगिन के अपने रोज़ के टारगेट व सिलेबस की प्रोग्रेस ट्रैक करें, और फॉर्म के लिए फोटो व सिग्नेचर तुरंत रिसाइज़ करें।">
+      Plan your daily targets, track your exam syllabus progress without any login, and resize exam photos or signatures right in your browser.
     </p>
 
     <div class="tools-grid">
-      <!-- 1. FOCUS STUDY TIMER + STOPWATCH -->
+      <!-- 1. DAILY STUDY TARGET & SYLLABUS TRACKER -->
       <div class="tool-card">
         <div class="tool-head">
-          <h3 data-en="⏱️ Study Clock" data-hi="⏱️ स्टडी क्लॉक">⏱️ Study Clock</h3>
-          <span class="tool-head-badge" data-en="Custom Duration" data-hi="कस्टम समय">Custom Duration</span>
+          <h3 data-en="✅ Study Target & Syllabus" data-hi="✅ स्टडी टारगेट व सिलेबस">✅ Study Target & Syllabus</h3>
+          <span class="tool-head-badge" data-en="Auto-Saved" data-hi="ऑटो सेव">Auto-Saved</span>
         </div>
 
         <div class="tool-tabs">
-          <button type="button" class="tool-tab-btn active" id="tabTimerBtn" data-en="Focus Timer" data-hi="फोकस टाइमर">Focus Timer</button>
-          <button type="button" class="tool-tab-btn" id="tabStopwatchBtn" data-en="Stopwatch" data-hi="स्टॉपवॉच">Stopwatch</button>
+          <button type="button" class="tool-tab-btn active" id="tabTargetsBtn" data-en="Daily Targets" data-hi="आज के टारगेट">Daily Targets</button>
+          <button type="button" class="tool-tab-btn" id="tabSyllabusBtn" data-en="Syllabus Tracker" data-hi="सिलेबस ट्रैकर">Syllabus Tracker</button>
         </div>
 
-        <!-- Timer Panel -->
-        <div id="timerPanel">
-          <div class="timer-face">
-            <div class="timer-digits" id="timerDisplay">50:00</div>
-            <div class="timer-sub-status" id="timerStatusText" data-en="Ready to focus" data-hi="पढ़ाई के लिए तैयार">Ready to focus</div>
-            <div class="timer-progress-track">
-              <div class="timer-progress-bar" id="timerProgressFill"></div>
+        <!-- Daily Targets Panel -->
+        <div id="targetsPanel">
+          <div class="tracker-progress-box">
+            <div class="tracker-progress-top">
+              <span id="dailyCountText">0 / 0 Done</span>
+              <span class="tracker-date-label" id="todayDateLabel"></span>
+              <span class="tracker-pct-pill" id="dailyPctPill">0%</span>
+            </div>
+            <div class="tracker-bar-track">
+              <div class="tracker-bar-fill" id="dailyBarFill"></div>
             </div>
           </div>
 
-          <div class="preset-chips" id="timerPresets">
-            <button type="button" class="preset-chip" data-mins="15">15m</button>
-            <button type="button" class="preset-chip" data-mins="25">25m</button>
-            <button type="button" class="preset-chip" data-mins="45">45m</button>
-            <button type="button" class="preset-chip active" data-mins="50">50m</button>
-            <button type="button" class="preset-chip" data-mins="60">60m</button>
-            <button type="button" class="preset-chip" data-mins="90">90m</button>
-            <button type="button" class="preset-chip" data-mins="120">2h</button>
+          <form class="tracker-add-form" id="targetAddForm">
+            <input type="text" id="targetInput" class="tracker-input" maxlength="100"
+                   data-en-placeholder="Write today's study target..."
+                   data-hi-placeholder="आज का स्टडी टारगेट लिखें..."
+                   placeholder="Write today's study target..." />
+            <select id="targetSubjSelect" class="tracker-subj-select" aria-label="Subject">
+              <option value="General">General</option>
+              <option value="Maths">Maths</option>
+              <option value="Reasoning">Reasoning</option>
+              <option value="English">English</option>
+              <option value="GS / GK">GS / GK</option>
+              <option value="UP GK">UP GK</option>
+              <option value="Current Affairs">Current Affairs</option>
+              <option value="Mock Test">Mock Test</option>
+            </select>
+            <button type="submit" class="tracker-add-btn" data-en="+ Add" data-hi="+ जोड़ें">+ Add</button>
+          </form>
+
+          <div class="preset-chips" id="quickTargetChips">
+            <button type="button" class="preset-chip" data-text="Current Affairs & Newspaper" data-subj="Current Affairs">+ Current Affairs</button>
+            <button type="button" class="preset-chip" data-text="1 Full Mock Test & Analysis" data-subj="Mock Test">+ 1 Mock Test</button>
+            <button type="button" class="preset-chip" data-text="50 Maths Questions Practice" data-subj="Maths">+ 50 Maths Qs</button>
+            <button type="button" class="preset-chip" data-text="Vocab & Idioms Revision" data-subj="English">+ Vocab Revision</button>
           </div>
 
-          <div class="custom-time-row">
-            <div class="mini-field">
-              <label for="customHours" data-en="Hours" data-hi="घंटे">Hours</label>
-              <input type="number" id="customHours" min="0" max="12" value="0" />
-            </div>
-            <div class="mini-field">
-              <label for="customMinutes" data-en="Minutes" data-hi="मिनट">Minutes</label>
-              <input type="number" id="customMinutes" min="0" max="59" value="50" />
-            </div>
-            <div class="mini-field">
-              <label for="customSeconds" data-en="Seconds" data-hi="सेकंड">Seconds</label>
-              <input type="number" id="customSeconds" min="0" max="59" value="0" />
-            </div>
-            <button type="button" class="btn-secondary" id="setCustomTimeBtn" data-en="Set" data-hi="सेट करें">Set</button>
-          </div>
+          <div class="tracker-list" id="dailyTargetList"></div>
 
-          <div class="tool-btn-row">
-            <button type="button" class="btn-primary" id="timerStartBtn" data-en="▶ Start" data-hi="▶ शुरू करें">▶ Start</button>
-            <button type="button" class="btn-secondary" id="timerResetBtn" data-en="↺ Reset" data-hi="↺ रीसेट">↺ Reset</button>
-            <button type="button" class="btn-mute" id="timerMuteBtn" aria-label="Toggle bell sound">🔔</button>
-          </div>
-
-          <div class="session-stats-strip">
-            <span>✅ <span data-en="Today's Sessions:" data-hi="आज के सेशन:">Today's Sessions:</span> <strong id="todaySessionsCount">0</strong></span>
-            <span>🕒 <span data-en="Focused:" data-hi="कुल पढ़ाई:">Focused:</span> <strong id="todayFocusMins">0m</strong></span>
+          <div class="tracker-footer-row">
+            <span class="tracker-save-note" data-en="🔒 Saved privately in your browser" data-hi="🔒 आपके ब्राउज़र में सुरक्षित सेव">🔒 Saved privately in your browser</span>
+            <div style="display:flex; gap:6px;">
+              <button type="button" class="tracker-mini-btn" id="clearDoneTargetsBtn" data-en="Clear Done" data-hi="पूरे हुए हटाएं">Clear Done</button>
+              <button type="button" class="tracker-mini-btn danger" id="clearAllTargetsBtn" data-en="Reset" data-hi="रीसेट">Reset</button>
+            </div>
           </div>
         </div>
 
-        <!-- Stopwatch Panel -->
-        <div id="stopwatchPanel" style="display:none;">
-          <div class="timer-face">
-            <div class="timer-digits" id="swDisplay">00:00.00</div>
-            <div class="timer-sub-status" id="swStatusText" data-en="Track mock tests & study hours" data-hi="मॉक टेस्ट और पढ़ाई का समय मापें">Track mock tests & study hours</div>
+        <!-- Syllabus Tracker Panel -->
+        <div id="syllabusPanel" style="display:none;">
+          <div class="tracker-progress-box">
+            <div class="tracker-progress-top">
+              <span id="syllabusProgressLabel">Overall: 0 / 0 Topics</span>
+              <span class="tracker-pct-pill" id="syllabusPctPill">0%</span>
+            </div>
+            <div class="tracker-bar-track">
+              <div class="tracker-bar-fill" id="syllabusBarFill"></div>
+            </div>
           </div>
 
-          <div class="tool-btn-row">
-            <button type="button" class="btn-primary" id="swStartBtn" data-en="▶ Start" data-hi="▶ शुरू करें">▶ Start</button>
-            <button type="button" class="btn-secondary" id="swLapBtn" disabled data-en="🏁 Lap" data-hi="🏁 लैप">🏁 Lap</button>
-            <button type="button" class="btn-secondary" id="swResetBtn" data-en="↺ Reset" data-hi="↺ रीसेट">↺ Reset</button>
-          </div>
+          <div class="syllabus-subj-pills" id="syllabusSubjPills"></div>
 
-          <div class="sw-lap-list" id="swLapList"></div>
+          <div class="tracker-list" id="syllabusTopicList"></div>
+
+          <form class="syllabus-add-custom" id="syllabusAddForm">
+            <input type="text" id="syllabusCustomInput" class="tracker-input" maxlength="80"
+                   data-en-placeholder="Add custom chapter to this subject..."
+                   data-hi-placeholder="इस विषय में नया टॉपिक जोड़ें..."
+                   placeholder="Add custom chapter to this subject..." />
+            <button type="submit" class="tracker-add-btn" data-en="+ Topic" data-hi="+ टॉपिक">+ Topic</button>
+          </form>
+
+          <div class="tracker-footer-row">
+            <span class="tracker-save-note" id="syllabusSubjNote">Subject progress auto-saved</span>
+            <button type="button" class="tracker-mini-btn danger" id="resetSubjSyllabusBtn" data-en="Uncheck Subject" data-hi="इस विषय को रीसेट करें">Uncheck Subject</button>
+          </div>
         </div>
       </div>
 
@@ -1737,7 +1831,7 @@
           </div>
           <div class="mini-field">
             <label for="stampDateInput" data-en="Photo Date" data-hi="फोटो की तारीख">Photo Date</label>
-            <input type="text" id="stampDateInput" placeholder="e.g. 27/12/2026" />
+            <input type="text" id="stampDateInput" placeholder="e.g. 28/12/2026" />
           </div>
         </div>
 
@@ -1968,12 +2062,10 @@
     // =========================================================================
     // 1. CONFIG & GOOGLE SHEET AUTO-SYNC FOR REAL CYBER CAFE (EXAMS + YOJNA)
     // =========================================================================
-    const BASE_PAGE_TITLE = document.title;
     const WHATSAPP_NUMBER = "917355407462";
     const AUTO_SLIDE_MS = 4000;
 
-    // Apni published Google Sheet CSV link yahan quotes ke andar paste karo:
-    // Sheet Columns: Name | Category | Eligibility | Last Date | Documents | Start Date | Age Limit | Fees | Full Details | Official Link
+    // Live Google Sheet CSV Link (Auto-updates Exams & Govt Yojna section)
     const CYBER_EXAMS_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSF8ZpKkbd5916eKRIdPiTjeVBJDR9V10RBDcpES60fTG4oJLQc8GRXeyl4Uaxi9pQ-nzPDipwV5XE0/pub?gid=0&single=true&output=csv";
 
     const DEFAULT_CYBER_ITEMS = [
@@ -2295,6 +2387,14 @@
     // =========================================================================
     // 4. AUTO DEADLINE COUNTDOWN PARSER + REAL CYBER CAFE PORTAL
     // =========================================================================
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
     function parseDeadlineDate(raw) {
       if (!raw) return null;
       const s = String(raw).trim();
@@ -2309,14 +2409,12 @@
       }
 
       let y, m, d, match;
-      // YYYY-MM-DD or YYYY/MM/DD
       match = s.match(/^(\d{4})[-\/](\d{1,2})[-\/](\d{1,2})$/);
       if (match) {
         y = parseInt(match[1], 10); m = parseInt(match[2], 10) - 1; d = parseInt(match[3], 10);
         const dt = new Date(y, m, d);
         return (dt.getFullYear() === y && dt.getMonth() === m && dt.getDate() === d) ? dt : null;
       }
-      // DD-MM-YYYY or DD/MM/YYYY
       match = s.match(/^(\d{1,2})[-\/](\d{1,2})[-\/](\d{4})$/);
       if (match) {
         d = parseInt(match[1], 10); m = parseInt(match[2], 10) - 1; y = parseInt(match[3], 10);
@@ -2324,7 +2422,6 @@
         return (dt.getFullYear() === y && dt.getMonth() === m && dt.getDate() === d) ? dt : null;
       }
       const months = { jan:0, feb:1, mar:2, apr:3, may:4, jun:5, jul:6, aug:7, sep:8, oct:9, nov:10, dec:11 };
-      // DD Mon YYYY
       match = s.match(/^(\d{1,2})\s+([a-zA-Z]{3,9})\.?,?\s+(\d{4})$/);
       if (match) {
         d = parseInt(match[1], 10);
@@ -2332,7 +2429,6 @@
         y = parseInt(match[3], 10);
         if (months[mk] !== undefined) return new Date(y, months[mk], d);
       }
-      // Mon DD, YYYY
       match = s.match(/^([a-zA-Z]{3,9})\.?\s+(\d{1,2}),?\s+(\d{4})$/);
       if (match) {
         const mk = match[1].slice(0, 3).toLowerCase();
@@ -2355,6 +2451,45 @@
       if (diffDays <= 7) return { text: isHi ? `🔥 ${diffDays} दिन बाकी` : `🔥 ${diffDays} Days Left`, cls: 'urgent' };
       if (diffDays <= 30) return { text: isHi ? `⏳ ${diffDays} दिन बाकी` : `⏳ ${diffDays} Days Left`, cls: 'soon' };
       return { text: isHi ? `⏳ ${diffDays} दिन बाकी` : `⏳ ${diffDays} Days Left`, cls: 'normal' };
+    }
+
+    // Full RFC-4180 CSV parser (handles commas and line breaks inside quoted cells)
+    function parseCsvMatrix(text) {
+      const rows = [];
+      let row = [];
+      let field = "";
+      let inQuotes = false;
+      const cleanText = String(text || "").replace(/^\uFEFF/, "");
+
+      for (let i = 0; i < cleanText.length; i++) {
+        const ch = cleanText[i];
+        const next = cleanText[i + 1];
+
+        if (ch === '"') {
+          if (inQuotes && next === '"') {
+            field += '"';
+            i++;
+          } else {
+            inQuotes = !inQuotes;
+          }
+        } else if (ch === ',' && !inQuotes) {
+          row.push(field.trim());
+          field = "";
+        } else if ((ch === '\r' || ch === '\n') && !inQuotes) {
+          if (ch === '\r' && next === '\n') i++;
+          row.push(field.trim());
+          if (row.some(cell => cell !== "")) rows.push(row);
+          row = [];
+          field = "";
+        } else {
+          field += ch;
+        }
+      }
+      if (field !== "" || row.length > 0) {
+        row.push(field.trim());
+        if (row.some(cell => cell !== "")) rows.push(row);
+      }
+      return rows;
     }
 
     let examItems = DEFAULT_CYBER_ITEMS.map((item, i) => ({ ...item, id: i }));
@@ -2382,34 +2517,6 @@
 
     function getExamLayout() {
       return window.innerWidth >= 961 ? { perSlide: 6, batchSize: 12 } : { perSlide: 4, batchSize: 8 };
-    }
-
-    function escapeHtml(str) {
-      return String(str || '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-    }
-
-    function parseCsvLine(line) {
-      const result = [];
-      let current = "";
-      let inQuotes = false;
-      for (let i = 0; i < line.length; i++) {
-        const ch = line[i];
-        if (ch === '"') {
-          if (inQuotes && line[i + 1] === '"') { current += '"'; i++; }
-          else { inQuotes = !inQuotes; }
-        } else if (ch === ',' && !inQuotes) {
-          result.push(current.trim());
-          current = "";
-        } else {
-          current += ch;
-        }
-      }
-      result.push(current.trim());
-      return result;
     }
 
     function getFilteredExams() {
@@ -2609,8 +2716,9 @@
         `📢 *${item.name}*\n🎓 Eligibility: ${item.eligibility}\n📅 Last Date: ${item.lastDate}\n📄 Documents: ${item.documents}\n\nForm bharwane ke liye dekhein: ${window.location.origin}${window.location.pathname}#update-${item.id}`
       );
 
-      const officialBtnHtml = item.officialLink
-        ? `<a href="${escapeHtml(item.officialLink)}" target="_blank" rel="noopener" class="detail-sec-btn">🌐 ${isHi ? 'आधिकारिक वेबसाइट' : 'Official Website'}</a>`
+      const cleanLink = (item.officialLink || '').trim();
+      const officialBtnHtml = cleanLink && /^https?:\/\//i.test(cleanLink)
+        ? `<a href="${escapeHtml(cleanLink)}" target="_blank" rel="noopener" class="detail-sec-btn">🌐 ${isHi ? 'आधिकारिक वेबसाइट' : 'Official Website'}</a>`
         : '';
 
       detailContent.innerHTML = `
@@ -2709,13 +2817,13 @@
     async function loadExamsFromGoogleSheet() {
       if (!CYBER_EXAMS_SHEET_CSV_URL) return;
       try {
-        const res = await fetch(CYBER_EXAMS_SHEET_CSV_URL);
+        const res = await fetch(CYBER_EXAMS_SHEET_CSV_URL, { cache: 'no-store' });
         if (!res.ok) return;
         const text = await res.text();
-        const allLines = text.trim().split(/\r?\n/);
-        if (allLines.length < 2) return;
+        const rows = parseCsvMatrix(text);
+        if (rows.length < 2) return;
 
-        const headers = parseCsvLine(allLines[0]).map(h => h.toLowerCase());
+        const headers = rows[0].map(h => h.toLowerCase());
         const findCol = (keywords, fallbackIdx) => {
           const idx = headers.findIndex(h => keywords.some(k => h.includes(k)));
           return idx !== -1 ? idx : fallbackIdx;
@@ -2733,10 +2841,8 @@
         const idxLink  = findCol(['link', 'url', 'website'], -1);
 
         const loaded = [];
-        allLines.slice(1).forEach(line => {
-          if (!line.trim()) return;
-          const cols = parseCsvLine(line);
-          const nameVal = cols[idxName] || '';
+        rows.slice(1).forEach(cols => {
+          const nameVal = (cols[idxName] || '').trim();
           if (!nameVal) return;
 
           loaded.push({
@@ -2778,317 +2884,364 @@
     loadExamsFromGoogleSheet();
 
     // =========================================================================
-    // 5. STUDENT TOOLS: CUSTOM FOCUS TIMER + STOPWATCH
+    // 5. DAILY STUDY TARGET & SYLLABUS TRACKER (LOCALSTORAGE, NO LOGIN NEEDED)
     // =========================================================================
-    const tabTimerBtn = document.getElementById('tabTimerBtn');
-    const tabStopwatchBtn = document.getElementById('tabStopwatchBtn');
-    const timerPanel = document.getElementById('timerPanel');
-    const stopwatchPanel = document.getElementById('stopwatchPanel');
+    const TARGETS_STORAGE_KEY = 'vp_daily_targets_v1';
+    const SYLLABUS_STORAGE_KEY = 'vp_syllabus_tracker_v1';
 
-    tabTimerBtn.addEventListener('click', () => {
-      tabTimerBtn.classList.add('active');
-      tabStopwatchBtn.classList.remove('active');
-      timerPanel.style.display = 'block';
-      stopwatchPanel.style.display = 'none';
+    const DEFAULT_SYLLABUS = {
+      "Maths": [
+        "Number System & Simplification",
+        "HCF & LCM",
+        "Percentage",
+        "Ratio & Proportion",
+        "Profit, Loss & Discount",
+        "Simple & Compound Interest",
+        "Time & Work / Pipes & Cisterns",
+        "Time, Speed, Distance & Trains",
+        "Average & Mixture-Alligation",
+        "Algebra & Equations",
+        "Geometry & Mensuration",
+        "Trigonometry & Data Interpretation"
+      ],
+      "Reasoning": [
+        "Analogy & Classification",
+        "Coding-Decoding",
+        "Number & Alphabet Series",
+        "Blood Relations",
+        "Direction Sense",
+        "Syllogism & Venn Diagram",
+        "Order, Ranking & Sitting Arrangement",
+        "Missing Number & Mathematical Operations",
+        "Dice, Cube & Mirror/Water Image",
+        "Calendar & Clock",
+        "Paper Folding & Embedded Figures"
+      ],
+      "English": [
+        "Parts of Speech & Articles",
+        "Tenses & Subject-Verb Agreement",
+        "Active-Passive Voice & Narration",
+        "Prepositions & Conjunctions",
+        "Error Spotting & Sentence Improvement",
+        "Synonyms & Antonyms",
+        "One-Word Substitution",
+        "Idioms & Phrases",
+        "Cloze Test & Reading Comprehension",
+        "Para Jumbles (PQRS)"
+      ],
+      "GS / GK": [
+        "Ancient, Medieval & Modern History",
+        "Indian Polity & Constitution",
+        "Indian & World Geography (Maps)",
+        "Indian Economy & Budget Basics",
+        "Physics (Mechanics, Light, Electricity)",
+        "Chemistry (Acids, Metals, Daily Life)",
+        "Biology (Human Body, Diseases, Nutrition)",
+        "Static GK (Awards, Books, Dance, Sports)",
+        "Current Affairs (Last 6 Months)"
+      ],
+      "UP GK & Hindi": [
+        "UP History, Art & Culture",
+        "UP Geography, Rivers & Districts",
+        "UP Welfare Schemes & Budget",
+        "Hindi Varnamala & Sandhi",
+        "Samas, Tatsam-Tadbhav & Upsarg-Pratyay",
+        "Paryayvachi, Vilom & Vakya Shuddhi",
+        "Muhavare & Lokoktiyan",
+        "Ras, Chhand, Alankar & Sahitya"
+      ]
+    };
+
+    const tabTargetsBtn = document.getElementById('tabTargetsBtn');
+    const tabSyllabusBtn = document.getElementById('tabSyllabusBtn');
+    const targetsPanel = document.getElementById('targetsPanel');
+    const syllabusPanel = document.getElementById('syllabusPanel');
+
+    tabTargetsBtn.addEventListener('click', () => {
+      tabTargetsBtn.classList.add('active');
+      tabSyllabusBtn.classList.remove('active');
+      targetsPanel.style.display = 'block';
+      syllabusPanel.style.display = 'none';
     });
 
-    tabStopwatchBtn.addEventListener('click', () => {
-      tabStopwatchBtn.classList.add('active');
-      tabTimerBtn.classList.remove('active');
-      stopwatchPanel.style.display = 'block';
-      timerPanel.style.display = 'none';
+    tabSyllabusBtn.addEventListener('click', () => {
+      tabSyllabusBtn.classList.add('active');
+      tabTargetsBtn.classList.remove('active');
+      syllabusPanel.style.display = 'block';
+      targetsPanel.style.display = 'none';
     });
 
-    // Focus Timer State
-    const timerDisplay = document.getElementById('timerDisplay');
-    const timerStatusText = document.getElementById('timerStatusText');
-    const timerProgressFill = document.getElementById('timerProgressFill');
-    const timerStartBtn = document.getElementById('timerStartBtn');
-    const timerResetBtn = document.getElementById('timerResetBtn');
-    const timerMuteBtn = document.getElementById('timerMuteBtn');
-    const customHours = document.getElementById('customHours');
-    const customMinutes = document.getElementById('customMinutes');
-    const customSeconds = document.getElementById('customSeconds');
-    const setCustomTimeBtn = document.getElementById('setCustomTimeBtn');
-    const todaySessionsCountEl = document.getElementById('todaySessionsCount');
-    const todayFocusMinsEl = document.getElementById('todayFocusMins');
-
-    let timerTotalMs = 50 * 60 * 1000;
-    let timerRemainingMs = timerTotalMs;
-    let timerRunning = false;
-    let timerEndTime = 0;
-    let timerInterval = null;
-    let timerMuted = false;
-    let audioCtx = null;
-
-    function getTodayKey() {
-      const d = new Date();
-      return `vp_focus_${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-    }
-
-    function loadFocusStats() {
+    function readJsonStorage(key, fallback) {
       try {
-        const raw = localStorage.getItem(getTodayKey());
-        const data = raw ? JSON.parse(raw) : { sessions: 0, seconds: 0 };
-        todaySessionsCountEl.textContent = data.sessions || 0;
-        const mins = Math.round((data.seconds || 0) / 60);
-        todayFocusMinsEl.textContent = mins >= 60
-          ? `${Math.floor(mins / 60)}h ${mins % 60}m`
-          : `${mins}m`;
-      } catch (e) {}
-    }
-
-    function recordFocusSession(durationSec) {
-      try {
-        const raw = localStorage.getItem(getTodayKey());
-        const data = raw ? JSON.parse(raw) : { sessions: 0, seconds: 0 };
-        data.sessions += 1;
-        data.seconds += Math.max(1, Math.round(durationSec));
-        localStorage.setItem(getTodayKey(), JSON.stringify(data));
-      } catch (e) {}
-      loadFocusStats();
-    }
-
-    function playFinishBell() {
-      if (timerMuted) return;
-      try {
-        const Ctx = window.AudioContext || window.webkitAudioContext;
-        if (!Ctx) return;
-        if (!audioCtx) audioCtx = new Ctx();
-        if (audioCtx.state === 'suspended') audioCtx.resume();
-        const now = audioCtx.currentTime;
-        [523.25, 659.25, 783.99].forEach((freq, i) => {
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(freq, now + i * 0.22);
-          gain.gain.setValueAtTime(0.001, now + i * 0.22);
-          gain.gain.exponentialRampToValueAtTime(0.18, now + i * 0.22 + 0.04);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.22 + 0.55);
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start(now + i * 0.22);
-          osc.stop(now + i * 0.22 + 0.6);
-        });
-      } catch (e) {}
-    }
-
-    function formatTimerMs(ms) {
-      const totalSec = Math.max(0, Math.ceil(ms / 1000));
-      const hrs = Math.floor(totalSec / 3600);
-      const mins = Math.floor((totalSec % 3600) / 60);
-      const secs = totalSec % 60;
-      const p = n => String(n).padStart(2, '0');
-      return hrs > 0 ? `${p(hrs)}:${p(mins)}:${p(secs)}` : `${p(mins)}:${p(secs)}`;
-    }
-
-    function updateTimerUI() {
-      const txt = formatTimerMs(timerRemainingMs);
-      timerDisplay.textContent = txt;
-      const pct = timerTotalMs > 0 ? Math.max(0, Math.min(100, (timerRemainingMs / timerTotalMs) * 100)) : 0;
-      timerProgressFill.style.width = pct + '%';
-      if (timerRunning) {
-        document.title = `(${txt}) Vidyapeeth Library`;
-      } else {
-        document.title = BASE_PAGE_TITLE;
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
       }
     }
 
-    function updateToolDynamicLabels() {
+    function writeJsonStorage(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+    }
+
+    const targetAddForm = document.getElementById('targetAddForm');
+    const targetInput = document.getElementById('targetInput');
+    const targetSubjSelect = document.getElementById('targetSubjSelect');
+    const dailyTargetList = document.getElementById('dailyTargetList');
+    const dailyCountText = document.getElementById('dailyCountText');
+    const dailyPctPill = document.getElementById('dailyPctPill');
+    const dailyBarFill = document.getElementById('dailyBarFill');
+    const todayDateLabel = document.getElementById('todayDateLabel');
+    const clearDoneTargetsBtn = document.getElementById('clearDoneTargetsBtn');
+    const clearAllTargetsBtn = document.getElementById('clearAllTargetsBtn');
+
+    let dailyTargets = readJsonStorage(TARGETS_STORAGE_KEY, []);
+    if (!Array.isArray(dailyTargets)) dailyTargets = [];
+
+    function updateTodayDateLabel() {
+      const now = new Date();
+      try {
+        todayDateLabel.textContent = now.toLocaleDateString(
+          currentLang === 'hi' ? 'hi-IN' : 'en-IN',
+          { weekday: 'short', day: 'numeric', month: 'short' }
+        );
+      } catch (e) {
+        todayDateLabel.textContent = `${now.getDate()}/${now.getMonth() + 1}/${now.getFullYear()}`;
+      }
+    }
+
+    function saveAndRenderTargets() {
+      writeJsonStorage(TARGETS_STORAGE_KEY, dailyTargets);
+      renderDailyTargets();
+    }
+
+    function addDailyTarget(text, subject) {
+      const clean = String(text || '').trim();
+      if (!clean) return;
+      dailyTargets.unshift({
+        id: Date.now() + Math.floor(Math.random() * 1000),
+        text: clean,
+        subject: subject || 'General',
+        done: false
+      });
+      saveAndRenderTargets();
+    }
+
+    function renderDailyTargets() {
+      updateTodayDateLabel();
       const isHi = currentLang === 'hi';
-      if (timerRunning) {
-        timerStartBtn.textContent = isHi ? '⏸ रोकें' : '⏸ Pause';
-        timerStatusText.textContent = isHi ? 'फोकस सेशन चल रहा है...' : 'Focus session running...';
-        timerStatusText.classList.remove('done');
-      } else if (timerRemainingMs === 0) {
-        timerStartBtn.textContent = isHi ? '▶ शुरू करें' : '▶ Start';
-        timerStatusText.textContent = isHi ? '🎉 सेशन पूरा हुआ! छोटा ब्रेक लें।' : '🎉 Session complete! Take a short break.';
-        timerStatusText.classList.add('done');
-      } else if (timerRemainingMs < timerTotalMs) {
-        timerStartBtn.textContent = isHi ? '▶ जारी रखें' : '▶ Resume';
-        timerStatusText.textContent = isHi ? 'रोका गया' : 'Paused';
-        timerStatusText.classList.remove('done');
-      } else {
-        timerStartBtn.textContent = isHi ? '▶ शुरू करें' : '▶ Start';
-        timerStatusText.textContent = isHi ? 'पढ़ाई के लिए तैयार' : 'Ready to focus';
-        timerStatusText.classList.remove('done');
+      const total = dailyTargets.length;
+      const done = dailyTargets.filter(t => t.done).length;
+      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+
+      dailyCountText.textContent = isHi ? `${done} / ${total} पूरे` : `${done} / ${total} Done`;
+      dailyPctPill.textContent = `${pct}%`;
+      dailyBarFill.style.width = `${pct}%`;
+
+      if (!total) {
+        dailyTargetList.innerHTML = `<div class="tracker-empty">${
+          isHi
+            ? 'अभी कोई टारगेट नहीं जोड़ा गया है। ऊपर लिखकर "+ जोड़ें" दबाएं या नीचे दिए शॉर्टकट पर टैप करें।'
+            : 'No targets added yet. Type your study goal above or tap a quick suggestion.'
+        }</div>`;
+        return;
       }
 
-      if (swRunning) {
-        swStartBtn.textContent = isHi ? '⏸ रोकें' : '⏸ Pause';
-        swStatusText.textContent = isHi ? 'स्टॉपवॉच चल रही है...' : 'Stopwatch running...';
-      } else if (swAccumulated > 0) {
-        swStartBtn.textContent = isHi ? '▶ जारी रखें' : '▶ Resume';
-        swStatusText.textContent = isHi ? 'रोका गया' : 'Paused';
-      } else {
-        swStartBtn.textContent = isHi ? '▶ शुरू करें' : '▶ Start';
-        swStatusText.textContent = isHi ? 'मॉक टेस्ट और पढ़ाई का समय मापें' : 'Track mock tests & study hours';
-      }
+      dailyTargetList.innerHTML = dailyTargets.map(t => `
+        <div class="tracker-item ${t.done ? 'done' : ''}" data-target-id="${t.id}">
+          <input type="checkbox" ${t.done ? 'checked' : ''} aria-label="Mark target complete" />
+          <div class="tracker-item-body">
+            <span class="tracker-item-text">${escapeHtml(t.text)}</span>
+            <span class="tracker-item-tag">${escapeHtml(t.subject || 'General')}</span>
+          </div>
+          <button type="button" class="tracker-del-btn" aria-label="Delete target">×</button>
+        </div>
+      `).join('');
+
+      dailyTargetList.querySelectorAll('.tracker-item').forEach(row => {
+        const id = Number(row.getAttribute('data-target-id'));
+        const checkbox = row.querySelector('input[type="checkbox"]');
+        const body = row.querySelector('.tracker-item-body');
+        const delBtn = row.querySelector('.tracker-del-btn');
+
+        const toggle = () => {
+          const item = dailyTargets.find(x => x.id === id);
+          if (item) {
+            item.done = !item.done;
+            saveAndRenderTargets();
+          }
+        };
+
+        checkbox.addEventListener('change', toggle);
+        body.addEventListener('click', toggle);
+        delBtn.addEventListener('click', () => {
+          dailyTargets = dailyTargets.filter(x => x.id !== id);
+          saveAndRenderTargets();
+        });
+      });
     }
 
-    function stopTimerLoop() {
-      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
-      timerRunning = false;
-    }
+    targetAddForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      addDailyTarget(targetInput.value, targetSubjSelect.value);
+      targetInput.value = '';
+      targetInput.focus();
+    });
 
-    function setTimerDuration(hrs, mins, secs) {
-      stopTimerLoop();
-      const totalSec = Math.max(1, (hrs * 3600) + (mins * 60) + secs);
-      timerTotalMs = totalSec * 1000;
-      timerRemainingMs = timerTotalMs;
-      customHours.value = Math.floor(totalSec / 3600);
-      customMinutes.value = Math.floor((totalSec % 3600) / 60);
-      customSeconds.value = totalSec % 60;
-      updateTimerUI();
-      updateToolDynamicLabels();
-    }
-
-    document.querySelectorAll('.preset-chip').forEach(chip => {
+    document.querySelectorAll('#quickTargetChips .preset-chip').forEach(chip => {
       chip.addEventListener('click', () => {
-        document.querySelectorAll('.preset-chip').forEach(c => c.classList.remove('active'));
-        chip.classList.add('active');
-        const m = parseInt(chip.getAttribute('data-mins'), 10);
-        setTimerDuration(Math.floor(m / 60), m % 60, 0);
+        const text = chip.getAttribute('data-text');
+        const subj = chip.getAttribute('data-subj');
+        if (!dailyTargets.some(t => t.text.toLowerCase() === text.toLowerCase() && !t.done)) {
+          addDailyTarget(text, subj);
+        }
       });
     });
 
-    setCustomTimeBtn.addEventListener('click', () => {
-      const h = Math.max(0, Math.min(12, parseInt(customHours.value, 10) || 0));
-      const m = Math.max(0, Math.min(59, parseInt(customMinutes.value, 10) || 0));
-      const s = Math.max(0, Math.min(59, parseInt(customSeconds.value, 10) || 0));
-      if (h === 0 && m === 0 && s === 0) {
-        setTimerDuration(0, 25, 0);
-      } else {
-        document.querySelectorAll('.preset-chip').forEach(c => c.classList.remove('active'));
-        setTimerDuration(h, m, s);
+    clearDoneTargetsBtn.addEventListener('click', () => {
+      dailyTargets = dailyTargets.filter(t => !t.done);
+      saveAndRenderTargets();
+    });
+
+    clearAllTargetsBtn.addEventListener('click', () => {
+      if (!dailyTargets.length) return;
+      dailyTargets = [];
+      saveAndRenderTargets();
+    });
+
+    // Syllabus Tracker
+    const syllabusSubjPills = document.getElementById('syllabusSubjPills');
+    const syllabusTopicList = document.getElementById('syllabusTopicList');
+    const syllabusProgressLabel = document.getElementById('syllabusProgressLabel');
+    const syllabusPctPill = document.getElementById('syllabusPctPill');
+    const syllabusBarFill = document.getElementById('syllabusBarFill');
+    const syllabusAddForm = document.getElementById('syllabusAddForm');
+    const syllabusCustomInput = document.getElementById('syllabusCustomInput');
+    const syllabusSubjNote = document.getElementById('syllabusSubjNote');
+    const resetSubjSyllabusBtn = document.getElementById('resetSubjSyllabusBtn');
+
+    function buildInitialSyllabusState() {
+      const saved = readJsonStorage(SYLLABUS_STORAGE_KEY, null);
+      if (saved && typeof saved === 'object' && !Array.isArray(saved) && Object.keys(saved).length > 0) {
+        Object.keys(DEFAULT_SYLLABUS).forEach(subj => {
+          if (!Array.isArray(saved[subj])) {
+            saved[subj] = DEFAULT_SYLLABUS[subj].map((name, i) => ({
+              id: `${subj}_${i}`, name, done: false, custom: false
+            }));
+          }
+        });
+        return saved;
       }
-    });
-
-    timerStartBtn.addEventListener('click', () => {
-      if (timerRunning) {
-        timerRemainingMs = Math.max(0, timerEndTime - Date.now());
-        stopTimerLoop();
-        updateTimerUI();
-        updateToolDynamicLabels();
-        return;
-      }
-      if (timerRemainingMs <= 0) timerRemainingMs = timerTotalMs;
-      try {
-        const Ctx = window.AudioContext || window.webkitAudioContext;
-        if (Ctx && !audioCtx) audioCtx = new Ctx();
-        if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
-      } catch (e) {}
-
-      timerRunning = true;
-      timerEndTime = Date.now() + timerRemainingMs;
-      updateToolDynamicLabels();
-      updateTimerUI();
-
-      timerInterval = setInterval(() => {
-        timerRemainingMs = timerEndTime - Date.now();
-        if (timerRemainingMs <= 0) {
-          timerRemainingMs = 0;
-          stopTimerLoop();
-          recordFocusSession(timerTotalMs / 1000);
-          playFinishBell();
-          updateTimerUI();
-          updateToolDynamicLabels();
-        } else {
-          updateTimerUI();
-        }
-      }, 250);
-    });
-
-    timerResetBtn.addEventListener('click', () => {
-      stopTimerLoop();
-      timerRemainingMs = timerTotalMs;
-      updateTimerUI();
-      updateToolDynamicLabels();
-    });
-
-    timerMuteBtn.addEventListener('click', () => {
-      timerMuted = !timerMuted;
-      timerMuteBtn.textContent = timerMuted ? '🔇' : '🔔';
-    });
-
-    loadFocusStats();
-    updateTimerUI();
-
-    // Stopwatch State
-    const swDisplay = document.getElementById('swDisplay');
-    const swStatusText = document.getElementById('swStatusText');
-    const swStartBtn = document.getElementById('swStartBtn');
-    const swLapBtn = document.getElementById('swLapBtn');
-    const swResetBtn = document.getElementById('swResetBtn');
-    const swLapList = document.getElementById('swLapList');
-
-    let swRunning = false;
-    let swStartTime = 0;
-    let swAccumulated = 0;
-    let swInterval = null;
-    let swLaps = [];
-
-    function formatSwMs(ms) {
-      const totalCs = Math.floor(ms / 10);
-      const cs = totalCs % 100;
-      const totalSec = Math.floor(totalCs / 100);
-      const secs = totalSec % 60;
-      const totalMin = Math.floor(totalSec / 60);
-      const mins = totalMin % 60;
-      const hrs = Math.floor(totalMin / 60);
-      const p = n => String(n).padStart(2, '0');
-      return hrs > 0
-        ? `${p(hrs)}:${p(mins)}:${p(secs)}.${p(cs)}`
-        : `${p(mins)}:${p(secs)}.${p(cs)}`;
+      const state = {};
+      Object.keys(DEFAULT_SYLLABUS).forEach(subj => {
+        state[subj] = DEFAULT_SYLLABUS[subj].map((name, i) => ({
+          id: `${subj}_${i}`, name, done: false, custom: false
+        }));
+      });
+      return state;
     }
 
-    function getCurrentSwMs() {
-      return swRunning ? swAccumulated + (Date.now() - swStartTime) : swAccumulated;
+    let syllabusState = buildInitialSyllabusState();
+    let activeSyllabusSubject = Object.keys(DEFAULT_SYLLABUS)[0];
+
+    function saveAndRenderSyllabus() {
+      writeJsonStorage(SYLLABUS_STORAGE_KEY, syllabusState);
+      renderSyllabusTracker();
     }
 
-    swStartBtn.addEventListener('click', () => {
-      if (swRunning) {
-        swAccumulated += Date.now() - swStartTime;
-        swRunning = false;
-        clearInterval(swInterval);
-        swInterval = null;
-        swLapBtn.disabled = true;
-      } else {
-        swStartTime = Date.now();
-        swRunning = true;
-        swLapBtn.disabled = false;
-        swInterval = setInterval(() => {
-          swDisplay.textContent = formatSwMs(getCurrentSwMs());
-        }, 40);
-      }
-      updateToolDynamicLabels();
-    });
+    function renderSyllabusTracker() {
+      const isHi = currentLang === 'hi';
+      const subjects = Object.keys(syllabusState);
 
-    swLapBtn.addEventListener('click', () => {
-      if (!swRunning) return;
-      const total = getCurrentSwMs();
-      const prevTotal = swLaps.length ? swLaps[0].total : 0;
-      swLaps.unshift({ num: swLaps.length + 1, split: total - prevTotal, total });
-      swLapList.innerHTML = swLaps.map(lap => `
-        <div class="sw-lap-item">
-          <strong>Lap #${lap.num}</strong>
-          <span>+${formatSwMs(lap.split)}</span>
-          <strong>${formatSwMs(lap.total)}</strong>
+      let allTotal = 0, allDone = 0;
+      subjects.forEach(subj => {
+        const list = syllabusState[subj] || [];
+        allTotal += list.length;
+        allDone += list.filter(t => t.done).length;
+      });
+      const overallPct = allTotal > 0 ? Math.round((allDone / allTotal) * 100) : 0;
+
+      syllabusProgressLabel.textContent = isHi
+        ? `कुल सिलेबस: ${allDone} / ${allTotal} टॉपिक`
+        : `Overall: ${allDone} / ${allTotal} Topics`;
+      syllabusPctPill.textContent = `${overallPct}%`;
+      syllabusBarFill.style.width = `${overallPct}%`;
+
+      syllabusSubjPills.innerHTML = subjects.map(subj => {
+        const list = syllabusState[subj] || [];
+        const d = list.filter(t => t.done).length;
+        return `<button type="button" class="subj-pill ${subj === activeSyllabusSubject ? 'active' : ''}" data-subj="${escapeHtml(subj)}">${escapeHtml(subj)} (${d}/${list.length})</button>`;
+      }).join('');
+
+      syllabusSubjPills.querySelectorAll('.subj-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeSyllabusSubject = btn.getAttribute('data-subj');
+          renderSyllabusTracker();
+        });
+      });
+
+      const currentList = syllabusState[activeSyllabusSubject] || [];
+      const subjDone = currentList.filter(t => t.done).length;
+      syllabusSubjNote.textContent = isHi
+        ? `${activeSyllabusSubject}: ${subjDone}/${currentList.length} पूरे`
+        : `${activeSyllabusSubject}: ${subjDone}/${currentList.length} completed`;
+
+      syllabusTopicList.innerHTML = currentList.map(topic => `
+        <div class="tracker-item ${topic.done ? 'done' : ''}" data-topic-id="${escapeHtml(topic.id)}">
+          <input type="checkbox" ${topic.done ? 'checked' : ''} aria-label="Mark topic complete" />
+          <div class="tracker-item-body">
+            <span class="tracker-item-text">${escapeHtml(topic.name)}</span>
+            ${topic.custom ? `<span class="tracker-item-tag">${isHi ? 'कस्टम' : 'Custom'}</span>` : ''}
+          </div>
+          ${topic.custom ? `<button type="button" class="tracker-del-btn" aria-label="Remove custom topic">×</button>` : ''}
         </div>
       `).join('');
+
+      syllabusTopicList.querySelectorAll('.tracker-item').forEach(row => {
+        const id = row.getAttribute('data-topic-id');
+        const checkbox = row.querySelector('input[type="checkbox"]');
+        const body = row.querySelector('.tracker-item-body');
+        const delBtn = row.querySelector('.tracker-del-btn');
+
+        const toggle = () => {
+          const item = (syllabusState[activeSyllabusSubject] || []).find(t => t.id === id);
+          if (item) {
+            item.done = !item.done;
+            saveAndRenderSyllabus();
+          }
+        };
+        checkbox.addEventListener('change', toggle);
+        body.addEventListener('click', toggle);
+        if (delBtn) {
+          delBtn.addEventListener('click', () => {
+            syllabusState[activeSyllabusSubject] = syllabusState[activeSyllabusSubject].filter(t => t.id !== id);
+            saveAndRenderSyllabus();
+          });
+        }
+      });
+    }
+
+    syllabusAddForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const val = syllabusCustomInput.value.trim();
+      if (!val) return;
+      syllabusState[activeSyllabusSubject].push({
+        id: `custom_${Date.now()}_${Math.floor(Math.random() * 1000)}`,
+        name: val,
+        done: false,
+        custom: true
+      });
+      syllabusCustomInput.value = '';
+      saveAndRenderSyllabus();
     });
 
-    swResetBtn.addEventListener('click', () => {
-      swRunning = false;
-      clearInterval(swInterval);
-      swInterval = null;
-      swAccumulated = 0;
-      swLaps = [];
-      swDisplay.textContent = '00:00.00';
-      swLapList.innerHTML = '';
-      swLapBtn.disabled = true;
-      updateToolDynamicLabels();
+    resetSubjSyllabusBtn.addEventListener('click', () => {
+      (syllabusState[activeSyllabusSubject] || []).forEach(t => { t.done = false; });
+      saveAndRenderSyllabus();
     });
+
+    renderDailyTargets();
+    renderSyllabusTracker();
 
     // =========================================================================
     // 6. PHOTO & SIGNATURE RESIZER (100% BROWSER-SIDE CANVAS)
@@ -3117,7 +3270,6 @@
     let loadedFileName = 'photo';
     let lastOutputBlobUrl = null;
 
-    // Default today's date in DD/MM/YYYY for photo stamp
     (function fillDefaultStampDate() {
       const now = new Date();
       stampDateInput.value = `${String(now.getDate()).padStart(2, '0')}/${String(now.getMonth() + 1).padStart(2, '0')}/${now.getFullYear()}`;
@@ -3486,7 +3638,8 @@
       updateSlideUI();
       updateAutoplayLabel();
       renderExamPortal();
-      updateToolDynamicLabels();
+      renderDailyTargets();
+      renderSyllabusTracker();
       if (activeDetailItem) renderDetailContent(activeDetailItem);
     });
 
