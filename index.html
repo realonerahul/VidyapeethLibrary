@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>Vidyapeeth Digital Library | AC Self-Study Zone & REAL CYBER CAFE, Jhunsi Prayagraj</title>
-  <meta name="description" content="Fully AC self-study library in Trimurtipuram, Jhunsi, Prayagraj. 3 flexible shifts starting ₹300/month, personal cabins, fiber Wi-Fi, backlit wall maps, RO water & REAL CYBER CAFE govt exam & yojna form desk." />
+  <meta name="description" content="Fully AC self-study library in Trimurtipuram, Jhunsi, Prayagraj. 3 flexible shifts starting ₹300/month, personal cabins, fiber Wi-Fi, backlit wall maps, free student study tools & REAL CYBER CAFE govt exam/yojna form desk." />
 
   <!-- WhatsApp / Instagram Link Preview (Open Graph Tags) -->
   <meta property="og:title" content="Vidyapeeth Digital Library – AC Self-Study Zone, Jhunsi Prayagraj" />
-  <meta property="og:description" content="Peaceful AC self-study hall starting ₹300/month + REAL CYBER CAFE govt exam & yojna form desk (₹100/form). Call/WhatsApp: 7355407462" />
+  <meta property="og:description" content="Peaceful AC self-study hall starting ₹300/month + REAL CYBER CAFE form desk (₹100/form) + Free Photo/Sign Resizer & Focus Timer. Call/WhatsApp: 7355407462" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://realonerahul.github.io/VidyapeethLibrary/" />
   <meta property="og:image" content="https://realonerahul.github.io/VidyapeethLibrary/photos/1.jpg" />
@@ -30,7 +30,7 @@
       /* Warm Library Palette Matched to Real Photos */
       --bg-page: #faf8f4;
       --bg-soft: #f2eee6;
-      --bg-card: rgba(255, 255, 255, 0.9);
+      --bg-card: rgba(255, 255, 255, 0.92);
       --navy: #1b365d;
       --navy-dark: #112442;
       --gold: #d97706;
@@ -66,9 +66,7 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    body.detail-open {
-      overflow: hidden;
-    }
+    body.detail-open { overflow: hidden; }
 
     h1, h2, h3, .logo {
       font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif;
@@ -98,7 +96,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: rgba(252, 251, 248, 0.9);
+      background: rgba(252, 251, 248, 0.92);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-light);
       z-index: 1000;
@@ -117,12 +115,12 @@
     .nav-right {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .nav-links {
       display: flex;
-      gap: 20px;
+      gap: 16px;
       list-style: none;
       align-items: center;
     }
@@ -131,14 +129,15 @@
       color: var(--text-muted);
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.87rem;
       transition: color 0.2s;
+      white-space: nowrap;
     }
 
     .nav-links a:hover { color: var(--navy); }
 
     .nav-cta {
-      padding: 8px 15px;
+      padding: 8px 14px;
       background: var(--navy);
       color: #ffffff !important;
       font-weight: 700 !important;
@@ -181,7 +180,7 @@
       display: flex;
       width: max-content;
       gap: 48px;
-      animation: tickerMove 30s linear infinite;
+      animation: tickerMove 32s linear infinite;
       font-size: 0.82rem;
       font-weight: 600;
       color: #f8fafc;
@@ -225,12 +224,12 @@
 
     .section-sub {
       color: var(--text-muted);
-      max-width: 600px;
+      max-width: 620px;
       margin-bottom: 30px;
       font-size: 0.95rem;
     }
 
-    /* ==================== HERO SECTION (2-COL ON LAPTOP, 1-COL ON MOBILE) ==================== */
+    /* ==================== HERO SECTION ==================== */
     .hero {
       min-height: 76vh;
       display: flex;
@@ -249,10 +248,7 @@
       box-shadow: 0 18px 45px rgba(27, 54, 93, 0.07);
     }
 
-    .hero-gallery-slot {
-      display: none;
-      min-width: 0;
-    }
+    .hero-gallery-slot { display: none; min-width: 0; }
 
     .hero-loc {
       display: inline-flex;
@@ -284,11 +280,7 @@
       max-width: 540px;
     }
 
-    .hero-btns {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
+    .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
 
     .btn-primary, .btn-secondary {
       display: inline-flex;
@@ -344,12 +336,8 @@
       color: var(--navy);
     }
 
-    .hero-hl-item span {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
+    .hero-hl-item span { font-size: 0.78rem; color: var(--text-muted); }
 
-    /* LAPTOP / DESKTOP SPLIT HERO: GALLERY MOVES TO RIGHT SIDE */
     @media (min-width: 961px) {
       .hero {
         display: grid;
@@ -361,11 +349,7 @@
         padding-bottom: 36px;
       }
 
-      .hero-card {
-        max-width: 100%;
-        padding: 32px 30px;
-      }
-
+      .hero-card { max-width: 100%; padding: 32px 30px; }
       .hero h1 { font-size: clamp(1.85rem, 3.1vw, 2.7rem); }
       .hero-gallery-slot { display: block; }
 
@@ -415,23 +399,9 @@
       box-shadow: 0 16px 34px rgba(27, 54, 93, 0.11);
     }
 
-    .card-icon {
-      font-size: 1.75rem;
-      margin-bottom: 10px;
-      display: inline-block;
-    }
-
-    .tilt-card h3 {
-      font-size: 1.1rem;
-      color: var(--navy-dark);
-      margin-bottom: 6px;
-      line-height: 1.25;
-    }
-
-    .tilt-card p {
-      color: var(--text-muted);
-      font-size: 0.88rem;
-    }
+    .card-icon { font-size: 1.75rem; margin-bottom: 10px; display: inline-block; }
+    .tilt-card h3 { font-size: 1.1rem; color: var(--navy-dark); margin-bottom: 6px; line-height: 1.25; }
+    .tilt-card p { color: var(--text-muted); font-size: 0.88rem; }
 
     /* Shift Timings Quick Bar */
     .shift-timing-bar {
@@ -470,26 +440,14 @@
     }
 
     /* Shift Plan Cards */
-    .plan-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
+    .plan-card { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
     .plan-card.featured {
       border: 2px solid var(--navy);
       background: linear-gradient(165deg, #ffffff 0%, #fffbeb 100%);
       box-shadow: 0 14px 32px rgba(27, 54, 93, 0.12);
     }
 
-    .plan-top-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 6px;
-    }
-
+    .plan-top-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
     .plan-badge {
       display: inline-block;
       padding: 3px 9px;
@@ -500,52 +458,14 @@
       background: #e8eef6;
       color: var(--navy);
     }
-
-    .plan-badge.save {
-      background: #dcfce7;
-      color: #15803d;
-    }
-
-    .plan-card.featured .plan-badge {
-      background: var(--gold);
-      color: #ffffff;
-    }
-
-    .plan-time {
-      color: var(--navy);
-      font-weight: 600;
-      font-size: 0.83rem;
-      margin-bottom: 4px;
-    }
-
-    .plan-price {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.9rem;
-      font-weight: 800;
-      color: var(--gold);
-      margin: 4px 0 8px;
-      line-height: 1.1;
-    }
-
-    .plan-price span {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-
-    .plan-list {
-      list-style: none;
-      color: var(--text-muted);
-      font-size: 0.83rem;
-    }
-
+    .plan-badge.save { background: #dcfce7; color: #15803d; }
+    .plan-card.featured .plan-badge { background: var(--gold); color: #ffffff; }
+    .plan-time { color: var(--navy); font-weight: 600; font-size: 0.83rem; margin-bottom: 4px; }
+    .plan-price { font-family: 'Outfit', sans-serif; font-size: 1.9rem; font-weight: 800; color: var(--gold); margin: 4px 0 8px; line-height: 1.1; }
+    .plan-price span { font-size: 0.8rem; color: var(--text-muted); font-weight: 500; }
+    .plan-list { list-style: none; color: var(--text-muted); font-size: 0.83rem; }
     .plan-list li { margin-bottom: 4px; }
-
-    .select-plan-btn {
-      width: 100%;
-      padding: 10px 12px;
-      font-size: 0.86rem;
-    }
+    .select-plan-btn { width: 100%; padding: 10px 12px; font-size: 0.86rem; }
 
     /* ==================== AUTO + SWIPEABLE CAMPUS TOUR SLIDER ==================== */
     .slider-shell {
@@ -558,251 +478,56 @@
       box-shadow: 0 18px 44px rgba(27, 54, 93, 0.1);
     }
 
-    .slider-stage {
-      position: relative;
-      width: 100%;
-      overflow: hidden;
-      background: #132035;
-      touch-action: pan-y;
-    }
+    .slider-stage { position: relative; width: 100%; overflow: hidden; background: #132035; touch-action: pan-y; }
+    .slider-track { display: flex; transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
+    .slide-card { min-width: 100%; height: 470px; display: flex; align-items: center; justify-content: center; position: relative; cursor: zoom-in; }
+    .slide-card img { width: 100%; height: 100%; object-fit: contain; display: block; user-select: none; -webkit-user-drag: none; }
 
-    .slider-track {
-      display: flex;
-      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: transform;
-    }
-
-    .slide-card {
-      min-width: 100%;
-      height: 470px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      cursor: zoom-in;
-    }
-
-    .slide-card img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      display: block;
-      user-select: none;
-      -webkit-user-drag: none;
-    }
-
-    .slide-fallback {
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 24px;
-      color: #cbd5e1;
-      gap: 8px;
-    }
-
+    .slide-fallback { display: none; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #cbd5e1; gap: 8px; }
     .slide-fallback span { font-size: 2.5rem; }
     .slide-fallback small { color: #fcd34d; font-size: 0.85rem; }
 
     .slide-counter {
-      position: absolute;
-      top: 14px;
-      left: 14px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(17, 36, 66, 0.82);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      color: #fcd34d;
-      font-size: 0.78rem;
-      font-weight: 700;
-      z-index: 5;
+      position: absolute; top: 14px; left: 14px; padding: 5px 12px; border-radius: 999px;
+      background: rgba(17, 36, 66, 0.82); border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #fcd34d; font-size: 0.78rem; font-weight: 700; z-index: 5;
     }
 
-    .slider-top-right {
-      position: absolute;
-      top: 14px;
-      right: 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      z-index: 6;
-    }
-
-    .zoom-hint {
-      padding: 5px 11px;
-      border-radius: 999px;
-      background: rgba(17, 36, 66, 0.78);
-      color: #e2e8f0;
-      font-size: 0.72rem;
-      font-weight: 600;
-      pointer-events: none;
-    }
-
-    .autoplay-btn {
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(17, 36, 66, 0.85);
-      border: 1px solid rgba(245, 158, 11, 0.5);
-      color: #fcd34d;
-      font-size: 0.74rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
+    .slider-top-right { position: absolute; top: 14px; right: 14px; display: flex; align-items: center; gap: 8px; z-index: 6; }
+    .zoom-hint { padding: 5px 11px; border-radius: 999px; background: rgba(17, 36, 66, 0.78); color: #e2e8f0; font-size: 0.72rem; font-weight: 600; pointer-events: none; }
+    .autoplay-btn { padding: 5px 12px; border-radius: 999px; background: rgba(17, 36, 66, 0.85); border: 1px solid rgba(245, 158, 11, 0.5); color: #fcd34d; font-size: 0.74rem; font-weight: 700; cursor: pointer; }
 
     .slider-arrow {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      background: rgba(17, 36, 66, 0.78);
-      color: #ffffff;
-      font-size: 1.25rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      z-index: 6;
-      transition: background 0.2s, transform 0.2s;
+      position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25); background: rgba(17, 36, 66, 0.78); color: #ffffff;
+      font-size: 1.25rem; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 6; transition: background 0.2s, transform 0.2s;
     }
-
-    .slider-arrow:hover {
-      background: var(--gold);
-      transform: translateY(-50%) scale(1.06);
-    }
-
+    .slider-arrow:hover { background: var(--gold); transform: translateY(-50%) scale(1.06); }
     .slider-arrow.prev { left: 14px; }
     .slider-arrow.next { right: 14px; }
 
-    .slider-progress {
-      width: 100%;
-      height: 3px;
-      background: #e5dfd3;
-      overflow: hidden;
-    }
+    .slider-progress { width: 100%; height: 3px; background: #e5dfd3; overflow: hidden; }
+    .slider-progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--navy), var(--gold)); }
 
-    .slider-progress-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, var(--navy), var(--gold));
-    }
-
-    .slide-info {
-      padding: 20px 24px 22px;
-      background: #ffffff;
-    }
-
-    .slide-info-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 6px;
-    }
-
-    .slide-cat {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: #e8eef6;
-      color: var(--navy);
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-
+    .slide-info { padding: 20px 24px 22px; background: #ffffff; }
+    .slide-info-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+    .slide-cat { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #e8eef6; color: var(--navy); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; }
     .swipe-tip { font-size: 0.75rem; color: var(--text-muted); }
+    .slide-title { font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif; font-size: 1.24rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 5px; }
+    .slide-desc { color: var(--text-muted); font-size: 0.9rem; line-height: 1.55; min-height: 44px; }
 
-    .slide-title {
-      font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif;
-      font-size: 1.24rem;
-      font-weight: 700;
-      color: var(--navy-dark);
-      margin-bottom: 5px;
-    }
-
-    .slide-desc {
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      line-height: 1.55;
-      min-height: 44px;
-    }
-
-    .slider-dots {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 16px;
-      flex-wrap: wrap;
-    }
-
-    .slider-dot {
-      height: 9px;
-      width: 9px;
-      border-radius: 999px;
-      border: none;
-      background: #d5cebf;
-      cursor: pointer;
-      transition: all 0.25s ease;
-    }
-
-    .slider-dot.active {
-      width: 26px;
-      background: var(--navy);
-    }
+    .slider-dots { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+    .slider-dot { height: 9px; width: 9px; border-radius: 999px; border: none; background: #d5cebf; cursor: pointer; transition: all 0.25s ease; }
+    .slider-dot.active { width: 26px; background: var(--navy); }
 
     /* Lightbox */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      background: rgba(11, 18, 32, 0.94);
-      backdrop-filter: blur(8px);
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      z-index: 2000;
-      gap: 12px;
-    }
-
+    .lightbox { position: fixed; inset: 0; background: rgba(11, 18, 32, 0.94); backdrop-filter: blur(8px); display: none; flex-direction: column; align-items: center; justify-content: center; padding: 20px; z-index: 2000; gap: 12px; }
     .lightbox.open { display: flex; }
+    .lightbox img { max-width: 94vw; max-height: 78vh; border-radius: 12px; object-fit: contain; }
+    .lightbox-caption { color: #fcd34d; font-size: 0.94rem; font-weight: 600; text-align: center; max-width: 640px; }
+    .lightbox-close { position: absolute; top: 18px; right: 22px; background: rgba(255, 255, 255, 0.16); color: #fff; border: none; width: 42px; height: 42px; border-radius: 50%; font-size: 1.3rem; cursor: pointer; }
 
-    .lightbox img {
-      max-width: 94vw;
-      max-height: 78vh;
-      border-radius: 12px;
-      object-fit: contain;
-    }
-
-    .lightbox-caption {
-      color: #fcd34d;
-      font-size: 0.94rem;
-      font-weight: 600;
-      text-align: center;
-      max-width: 640px;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      top: 18px;
-      right: 22px;
-      background: rgba(255, 255, 255, 0.16);
-      color: #fff;
-      border: none;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      font-size: 1.3rem;
-      cursor: pointer;
-    }
-
-    /* ==================== REAL CYBER CAFE PORTAL (EXAMS + GOVT YOJNA SLIDER) ==================== */
+    /* ==================== REAL CYBER CAFE PORTAL ==================== */
     .cyber-section-wrap {
       background:
         linear-gradient(rgba(34, 211, 238, 0.045) 1px, transparent 1px),
@@ -817,668 +542,569 @@
       margin: 24px 0;
     }
 
-    .cyber-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 72px 5%;
-    }
-
-    .cyber-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      flex-wrap: wrap;
-      gap: 20px;
-      margin-bottom: 24px;
-    }
+    .cyber-inner { max-width: 1200px; margin: 0 auto; padding: 72px 5%; }
+    .cyber-header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px; margin-bottom: 24px; }
 
     .cyber-live-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 5px 13px;
-      border-radius: 999px;
-      background: rgba(34, 211, 238, 0.12);
-      border: 1px solid rgba(34, 211, 238, 0.4);
-      color: var(--cyber-cyan);
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.8px;
-      text-transform: uppercase;
-      margin-bottom: 10px;
+      display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px; border-radius: 999px;
+      background: rgba(34, 211, 238, 0.12); border: 1px solid rgba(34, 211, 238, 0.4);
+      color: var(--cyber-cyan); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 10px;
     }
 
-    .live-pulse {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--cyber-green);
-      box-shadow: 0 0 10px var(--cyber-green);
-      animation: pulseDot 1.6s infinite;
-    }
+    .live-pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--cyber-green); box-shadow: 0 0 10px var(--cyber-green); animation: pulseDot 1.6s infinite; }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(0.8); } }
 
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.8); }
-    }
-
-    .cyber-title {
-      font-size: clamp(1.65rem, 3.8vw, 2.45rem);
-      font-weight: 800;
-      color: #ffffff;
-      margin-bottom: 8px;
-      line-height: 1.18;
-    }
-
+    .cyber-title { font-size: clamp(1.65rem, 3.8vw, 2.45rem); font-weight: 800; color: #ffffff; margin-bottom: 8px; line-height: 1.18; }
     .cyber-title span { color: var(--cyber-cyan); }
-
-    .cyber-sub {
-      color: #94a3b8;
-      max-width: 620px;
-      font-size: 0.94rem;
-    }
+    .cyber-sub { color: #cbd5e1; max-width: 640px; font-size: 0.95rem; line-height: 1.6; }
 
     .cyber-rate-card {
       background: linear-gradient(135deg, rgba(34, 211, 238, 0.14), rgba(74, 222, 128, 0.14));
-      border: 1px solid rgba(74, 222, 128, 0.42);
-      border-radius: 16px;
-      padding: 14px 20px;
-      text-align: right;
+      border: 1px solid rgba(74, 222, 128, 0.42); border-radius: 16px; padding: 14px 20px; text-align: right;
     }
+    .cyber-rate-card strong { display: block; font-family: 'Outfit', sans-serif; font-size: 1.45rem; color: var(--cyber-green); line-height: 1.1; }
+    .cyber-rate-card span { font-size: 0.78rem; color: #cbd5e1; }
 
-    .cyber-rate-card strong {
-      display: block;
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.45rem;
-      color: var(--cyber-green);
-      line-height: 1.1;
-    }
-
-    .cyber-rate-card span {
-      font-size: 0.78rem;
-      color: #cbd5e1;
-    }
-
-    .cyber-services-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-
+    .cyber-services-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
     .cyber-services-strip span {
-      padding: 6px 12px;
-      border-radius: 9px;
-      background: rgba(15, 27, 48, 0.9);
-      border: 1px solid rgba(148, 163, 184, 0.22);
-      color: #e2e8f0;
-      font-size: 0.8rem;
-      font-weight: 500;
+      padding: 6px 12px; border-radius: 9px; background: rgba(15, 27, 48, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.22); color: #e2e8f0; font-size: 0.8rem; font-weight: 500;
     }
 
     .exam-toolbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 18px;
-      padding: 14px;
-      border-radius: 16px;
-      background: rgba(15, 27, 48, 0.78);
-      border: 1px solid var(--cyber-border);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+      margin-bottom: 18px; padding: 14px; border-radius: 16px; background: rgba(15, 27, 48, 0.78); border: 1px solid var(--cyber-border);
     }
 
     .exam-search {
-      flex: 1;
-      min-width: 220px;
-      padding: 10px 14px;
-      border-radius: 10px;
-      border: 1px solid rgba(148, 163, 184, 0.28);
-      background: #060d19;
-      color: #f8fafc;
-      font-family: inherit;
-      font-size: 0.9rem;
-      outline: none;
+      flex: 1; min-width: 220px; padding: 10px 14px; border-radius: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.28); background: #060d19; color: #f8fafc; font-family: inherit; font-size: 0.9rem; outline: none;
     }
+    .exam-search:focus { border-color: var(--cyber-cyan); box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.16); }
 
-    .exam-search:focus {
-      border-color: var(--cyber-cyan);
-      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.16);
-    }
-
-    .exam-filters {
-      display: flex;
-      gap: 7px;
-      flex-wrap: wrap;
-    }
-
+    .exam-filters { display: flex; gap: 7px; flex-wrap: wrap; }
     .exam-filter-btn {
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(148, 163, 184, 0.25);
-      background: rgba(6, 13, 25, 0.8);
-      color: #cbd5e1;
-      font-family: inherit;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s;
+      padding: 8px 13px; border-radius: 9px; border: 1px solid rgba(148, 163, 184, 0.25);
+      background: rgba(6, 13, 25, 0.8); color: #cbd5e1; font-family: inherit; font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: all 0.2s;
+    }
+    .exam-filter-btn.active, .exam-filter-btn:hover { background: var(--cyber-cyan); color: #06101f; border-color: var(--cyber-cyan); font-weight: 700; }
+
+    .exam-slider-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+    .exam-slide-hint { font-size: 0.82rem; color: var(--cyber-cyan); font-weight: 600; }
+    .exam-nav-controls { display: flex; align-items: center; gap: 8px; }
+    .exam-nav-btn {
+      padding: 7px 14px; border-radius: 10px; border: 1px solid var(--cyber-border);
+      background: rgba(15, 27, 48, 0.95); color: #f8fafc; font-family: inherit; font-size: 0.82rem; font-weight: 700; cursor: pointer; transition: all 0.2s;
+    }
+    .exam-nav-btn:hover:not(:disabled) { background: var(--cyber-cyan); color: #06101f; border-color: var(--cyber-cyan); }
+    .exam-nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+    .exam-page-pill {
+      padding: 6px 12px; border-radius: 999px; background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.32); color: var(--cyber-cyan); font-size: 0.78rem; font-weight: 700; white-space: nowrap;
     }
 
-    .exam-filter-btn.active,
-    .exam-filter-btn:hover {
-      background: var(--cyber-cyan);
-      color: #06101f;
-      border-color: var(--cyber-cyan);
+    .exam-slider-viewport { overflow: hidden; width: 100%; touch-action: pan-y; }
+    .exam-slider-track { display: flex; transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
+
+    .exam-slide-page { min-width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 2px 1px 6px; }
+
+    .exam-card {
+      background: var(--cyber-card); border: 1px solid var(--cyber-border); border-radius: 16px; padding: 18px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+      cursor: pointer; text-align: left; transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s; min-width: 0;
+    }
+    .exam-card:hover { transform: translateY(-3px); border-color: var(--cyber-cyan); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38), 0 0 18px rgba(34, 211, 238, 0.16); }
+    .exam-card.is-yojna { border-color: rgba(74, 222, 128, 0.3); }
+    .exam-card.is-yojna:hover { border-color: var(--cyber-green); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38), 0 0 18px rgba(74, 222, 128, 0.16); }
+
+    .exam-card-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .exam-cat-badge {
+      display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
+      background: rgba(34, 211, 238, 0.14); color: var(--cyber-cyan); border: 1px solid rgba(34, 211, 238, 0.32);
+    }
+    .exam-card.is-yojna .exam-cat-badge { background: rgba(74, 222, 128, 0.14); color: var(--cyber-green); border-color: rgba(74, 222, 128, 0.35); }
+
+    /* Auto Deadline Countdown Badge */
+    .deadline-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.67rem;
       font-weight: 700;
+      white-space: nowrap;
+    }
+    .deadline-badge.urgent {
+      background: rgba(244, 63, 94, 0.22);
+      color: #fda4af;
+      border: 1px solid rgba(244, 63, 94, 0.5);
+    }
+    .deadline-badge.soon {
+      background: rgba(245, 158, 11, 0.2);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+    }
+    .deadline-badge.normal {
+      background: rgba(56, 189, 248, 0.15);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.35);
     }
 
-    /* Slide Header Bar (Arrows + Slide Counter) */
-    .exam-slider-bar {
+    .exam-card h3 {
+      font-size: 1.04rem; color: #ffffff; margin-bottom: 10px; line-height: 1.3;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+
+    .exam-info-rows { display: grid; gap: 7px; }
+    .exam-info-line {
+      font-size: 0.81rem; color: #cbd5e1; line-height: 1.38;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .exam-info-line strong { color: #94a3b8; font-weight: 600; }
+    .exam-info-line.last-date-line { color: #fcd34d; font-weight: 700; }
+    .exam-info-line.last-date-line strong { color: #fde68a; }
+
+    .exam-card-footer {
+      padding-top: 10px; border-top: 1px solid rgba(148, 163, 184, 0.16);
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.8rem; font-weight: 700; color: var(--cyber-cyan);
+    }
+    .exam-card.is-yojna .exam-card-footer { color: var(--cyber-green); }
+
+    .exam-dots-row { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+    .exam-dot { height: 9px; width: 9px; border-radius: 999px; border: none; background: rgba(148, 163, 184, 0.35); cursor: pointer; transition: all 0.25s; }
+    .exam-dot.active { width: 28px; background: var(--cyber-cyan); box-shadow: 0 0 10px rgba(34, 211, 238, 0.55); }
+
+    .exam-view-more-wrap { display: flex; justify-content: center; margin-top: 18px; }
+    .view-more-btn {
+      padding: 12px 28px; border-radius: 12px; border: 1.5px solid var(--cyber-cyan);
+      background: rgba(34, 211, 238, 0.12); color: var(--cyber-cyan); font-family: inherit;
+      font-size: 0.92rem; font-weight: 700; cursor: pointer; transition: all 0.2s; display: inline-flex; align-items: center; gap: 8px;
+    }
+    .view-more-btn:hover { background: var(--cyber-cyan); color: #06101f; transform: translateY(-2px); box-shadow: 0 8px 22px rgba(34, 211, 238, 0.32); }
+
+    .exam-empty { text-align: center; padding: 28px; color: #94a3b8; background: rgba(15, 27, 48, 0.6); border-radius: 14px; border: 1px dashed rgba(148, 163, 184, 0.3); }
+
+    .cyber-bottom-cta {
+      margin-top: 22px; padding: 18px 22px; border-radius: 16px; background: rgba(15, 27, 48, 0.85);
+      border: 1px solid rgba(74, 222, 128, 0.3); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;
+    }
+    .cyber-bottom-cta p { color: #cbd5e1; font-size: 0.9rem; }
+    .cyber-wa-btn {
+      padding: 11px 20px; border-radius: 10px; background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #ffffff; font-weight: 700; font-size: 0.88rem; text-decoration: none; white-space: nowrap;
+    }
+
+    /* ==================== STUDENT TOOLS HUB (FOCUS TIMER / STOPWATCH + PHOTO RESIZER) ==================== */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .tool-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: var(--shadow-card);
+      min-width: 0;
+    }
+
+    .tool-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 10px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
       flex-wrap: wrap;
     }
 
-    .exam-slide-hint {
-      font-size: 0.82rem;
-      color: #94a3b8;
+    .tool-head h3 {
+      font-size: 1.24rem;
+      color: var(--navy-dark);
       display: flex;
       align-items: center;
       gap: 8px;
     }
 
-    .exam-slide-hint strong {
-      color: var(--cyber-cyan);
+    .tool-head-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #15803d;
     }
 
-    .exam-nav-controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
+    .tool-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      background: var(--bg-soft);
+      padding: 5px;
+      border-radius: 12px;
+      margin-bottom: 18px;
     }
 
-    .exam-nav-btn {
-      padding: 7px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--cyber-border);
-      background: rgba(15, 27, 48, 0.95);
-      color: #f8fafc;
+    .tool-tab-btn {
+      padding: 9px 12px;
+      border: none;
+      border-radius: 9px;
+      background: transparent;
+      color: var(--text-muted);
       font-family: inherit;
-      font-size: 0.82rem;
+      font-size: 0.88rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s;
     }
 
-    .exam-nav-btn:hover:not(:disabled) {
-      background: var(--cyber-cyan);
-      color: #06101f;
-      border-color: var(--cyber-cyan);
+    .tool-tab-btn.active {
+      background: #ffffff;
+      color: var(--navy);
+      box-shadow: 0 3px 10px rgba(27, 54, 93, 0.08);
     }
 
-    .exam-nav-btn:disabled {
-      opacity: 0.35;
-      cursor: not-allowed;
+    .timer-face {
+      background: linear-gradient(155deg, #f8f5ef 0%, #edf2f8 100%);
+      border: 1px solid var(--border-light);
+      border-radius: 18px;
+      padding: 24px 16px 20px;
+      text-align: center;
+      margin-bottom: 16px;
     }
 
-    .exam-page-pill {
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: rgba(34, 211, 238, 0.12);
-      border: 1px solid rgba(34, 211, 238, 0.32);
-      color: var(--cyber-cyan);
-      font-size: 0.78rem;
-      font-weight: 700;
-      white-space: nowrap;
+    .timer-digits {
+      font-family: 'Outfit', monospace;
+      font-size: clamp(2.25rem, 6vw, 3.2rem);
+      font-weight: 800;
+      color: var(--navy-dark);
+      letter-spacing: 2px;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
     }
 
-    /* Paged Horizontal Slider Viewport */
-    .exam-slider-viewport {
-      overflow: hidden;
-      width: 100%;
-      touch-action: pan-y;
-    }
-
-    .exam-slider-track {
-      display: flex;
-      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: transform;
-    }
-
-    /* Each Slide = 6 Cards on Laptop (3x2), 4 Cards on Mobile (2x2) */
-    .exam-slide-page {
-      min-width: 100%;
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-      padding: 2px 1px 6px;
-    }
-
-    .exam-card {
-      background: var(--cyber-card);
-      border: 1px solid var(--cyber-border);
-      border-radius: 16px;
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-      cursor: pointer;
-      text-align: left;
-      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
-      position: relative;
-      min-width: 0;
-    }
-
-    .exam-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--cyber-cyan);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38), 0 0 18px rgba(34, 211, 238, 0.16);
-    }
-
-    .exam-card.is-yojna {
-      border-color: rgba(74, 222, 128, 0.3);
-    }
-
-    .exam-card.is-yojna:hover {
-      border-color: var(--cyber-green);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38), 0 0 18px rgba(74, 222, 128, 0.16);
-    }
-
-    .exam-cat-badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 0.68rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      background: rgba(34, 211, 238, 0.14);
-      color: var(--cyber-cyan);
-      border: 1px solid rgba(34, 211, 238, 0.32);
-      margin-bottom: 8px;
-    }
-
-    .exam-card.is-yojna .exam-cat-badge {
-      background: rgba(74, 222, 128, 0.14);
-      color: var(--cyber-green);
-      border-color: rgba(74, 222, 128, 0.35);
-    }
-
-    .exam-card h3 {
-      font-size: 1.04rem;
-      color: #ffffff;
-      margin-bottom: 10px;
-      line-height: 1.3;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .exam-info-rows {
-      display: grid;
-      gap: 7px;
-    }
-
-    .exam-info-line {
-      font-size: 0.81rem;
-      color: #cbd5e1;
-      line-height: 1.38;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .exam-info-line strong {
-      color: #94a3b8;
+    .timer-sub-status {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 6px;
       font-weight: 600;
     }
 
-    .exam-info-line.last-date-line {
-      color: #fcd34d;
+    .timer-sub-status.done { color: var(--green); }
+
+    .timer-progress-track {
+      height: 6px;
+      border-radius: 999px;
+      background: #dde3ec;
+      margin-top: 14px;
+      overflow: hidden;
+    }
+
+    .timer-progress-bar {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, var(--navy), var(--gold));
+      transition: width 0.25s linear;
+    }
+
+    .preset-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 14px;
+    }
+
+    .preset-chip {
+      padding: 6px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-page);
+      color: var(--navy);
+      font-family: inherit;
+      font-size: 0.8rem;
       font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
     }
 
-    .exam-info-line.last-date-line strong {
-      color: #fde68a;
+    .preset-chip:hover, .preset-chip.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
     }
 
-    .exam-card-footer {
-      padding-top: 10px;
-      border-top: 1px solid rgba(148, 163, 184, 0.16);
+    .custom-time-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+      gap: 8px;
+      align-items: end;
+      margin-bottom: 16px;
+    }
+
+    .mini-field label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+    }
+
+    .mini-field input, .mini-field select {
+      width: 100%;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid #d5cebf;
+      background: #fcfbf8;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.88rem;
+      outline: none;
+    }
+
+    .mini-field input:focus, .mini-field select:focus {
+      border-color: var(--navy);
+      background: #ffffff;
+    }
+
+    .tool-btn-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-btn-row .btn-primary,
+    .tool-btn-row .btn-secondary {
+      flex: 1;
+      padding: 11px 14px;
+      font-size: 0.88rem;
+    }
+
+    .btn-mute {
+      padding: 11px 14px;
+      border-radius: 11px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-page);
+      color: var(--navy);
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.86rem;
+    }
+
+    .session-stats-strip {
+      margin-top: 14px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(217, 119, 6, 0.25);
       display: flex;
       justify-content: space-between;
       align-items: center;
       font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--cyber-cyan);
-    }
-
-    .exam-card.is-yojna .exam-card-footer {
-      color: var(--cyber-green);
-    }
-
-    .exam-dots-row {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 8px;
-      margin-top: 16px;
+      font-weight: 600;
+      color: #92400e;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
-    .exam-dot {
-      height: 9px;
-      width: 9px;
-      border-radius: 999px;
-      border: none;
-      background: rgba(148, 163, 184, 0.35);
-      cursor: pointer;
-      transition: all 0.25s;
+    .sw-lap-list {
+      margin-top: 14px;
+      max-height: 175px;
+      overflow-y: auto;
+      display: grid;
+      gap: 6px;
     }
 
-    .exam-dot.active {
-      width: 28px;
-      background: var(--cyber-cyan);
-      box-shadow: 0 0 10px rgba(34, 211, 238, 0.55);
-    }
-
-    .exam-view-more-wrap {
-      display: flex;
-      justify-content: center;
-      margin-top: 18px;
-    }
-
-    .view-more-btn {
-      padding: 12px 28px;
-      border-radius: 12px;
-      border: 1.5px solid var(--cyber-cyan);
-      background: rgba(34, 211, 238, 0.12);
-      color: var(--cyber-cyan);
-      font-family: inherit;
-      font-size: 0.92rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .view-more-btn:hover {
-      background: var(--cyber-cyan);
-      color: #06101f;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 22px rgba(34, 211, 238, 0.32);
-    }
-
-    .exam-empty {
-      text-align: center;
-      padding: 28px;
-      color: #94a3b8;
-      background: rgba(15, 27, 48, 0.6);
-      border-radius: 14px;
-      border: 1px dashed rgba(148, 163, 184, 0.3);
-    }
-
-    .cyber-bottom-cta {
-      margin-top: 22px;
-      padding: 18px 22px;
-      border-radius: 16px;
-      background: rgba(15, 27, 48, 0.85);
-      border: 1px solid rgba(74, 222, 128, 0.3);
+    .sw-lap-item {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--bg-page);
+      border: 1px solid var(--border-light);
+      font-size: 0.82rem;
+      font-variant-numeric: tabular-nums;
     }
 
-    .cyber-bottom-cta p { color: #cbd5e1; font-size: 0.9rem; }
+    .sw-lap-item strong { color: var(--navy); }
+    .sw-lap-item span { color: var(--text-muted); }
 
-    .cyber-wa-btn {
-      padding: 11px 20px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #22c55e, #16a34a);
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 0.88rem;
-      text-decoration: none;
-      white-space: nowrap;
+    /* Photo & Signature Resizer Styles */
+    .resizer-dropzone {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 20px 14px;
+      border: 2px dashed #c8c0af;
+      border-radius: 14px;
+      background: #fcfbf8;
+      text-align: center;
+      cursor: pointer;
+      margin-bottom: 14px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .resizer-dropzone:hover, .resizer-dropzone.has-file {
+      border-color: var(--navy);
+      background: #f0f4fa;
+    }
+
+    .resizer-dropzone input[type="file"] { display: none; }
+    .resizer-dropzone strong { color: var(--navy); font-size: 0.92rem; }
+    .resizer-dropzone small { color: var(--text-muted); font-size: 0.76rem; }
+
+    .resizer-controls-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 9px;
+      margin-bottom: 12px;
+    }
+
+    .stamp-toggle-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+
+    .stamp-fields {
+      display: none;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-bottom: 12px;
+    }
+
+    .stamp-fields.open { display: grid; }
+
+    .resizer-status {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+      font-weight: 600;
+      min-height: 20px;
+    }
+
+    .resizer-status.error { color: #dc2626; }
+    .resizer-status.ok { color: var(--green); }
+
+    .resizer-result-box {
+      display: none;
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 14px;
+      background: #f4f7fb;
+      border: 1px solid #d7e1ef;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .resizer-result-box.show { display: flex; }
+
+    .resizer-preview-img {
+      max-width: 110px;
+      max-height: 110px;
+      border-radius: 8px;
+      border: 1px solid var(--border-light);
+      background: #ffffff;
+      object-fit: contain;
+    }
+
+    .resizer-result-meta {
+      flex: 1;
+      min-width: 160px;
+    }
+
+    .resizer-result-meta p {
+      font-size: 0.84rem;
+      color: var(--navy-dark);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .resizer-privacy-note {
+      margin-top: 12px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
     }
 
     /* ==================== FULL-SCREEN EXAM / YOJNA DETAIL PAGE ==================== */
     .detail-page {
-      position: fixed;
-      inset: 0;
-      z-index: 3000;
+      position: fixed; inset: 0; z-index: 3000;
       background:
         radial-gradient(circle at 85% 10%, rgba(34, 211, 238, 0.14), transparent 45%),
         radial-gradient(circle at 10% 85%, rgba(74, 222, 128, 0.1), transparent 45%),
         #07101f;
-      color: #f8fafc;
-      overflow-y: auto;
-      display: none;
-      -webkit-overflow-scrolling: touch;
+      color: #f8fafc; overflow-y: auto; display: none; -webkit-overflow-scrolling: touch;
     }
-
-    .detail-page.open {
-      display: block;
-      animation: pageFadeIn 0.22s ease-out;
-    }
-
-    @keyframes pageFadeIn {
-      from { opacity: 0; transform: translateY(14px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+    .detail-page.open { display: block; animation: pageFadeIn 0.22s ease-out; }
+    @keyframes pageFadeIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
 
     .detail-topbar {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(7, 16, 31, 0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--cyber-border);
-      padding: 14px 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
+      position: sticky; top: 0; z-index: 10; background: rgba(7, 16, 31, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--cyber-border); padding: 14px 5%; display: flex; justify-content: space-between; align-items: center; gap: 12px;
     }
-
     .detail-back-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 8px 15px;
-      border-radius: 10px;
-      border: 1px solid var(--cyber-border);
-      background: rgba(15, 27, 48, 0.95);
-      color: var(--cyber-cyan);
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 700;
-      cursor: pointer;
+      display: inline-flex; align-items: center; gap: 7px; padding: 8px 15px; border-radius: 10px;
+      border: 1px solid var(--cyber-border); background: rgba(15, 27, 48, 0.95); color: var(--cyber-cyan);
+      font-family: inherit; font-size: 0.88rem; font-weight: 700; cursor: pointer;
     }
-
-    .detail-back-btn:hover {
-      background: var(--cyber-cyan);
-      color: #06101f;
-    }
-
-    .detail-brand {
-      font-family: 'Outfit', sans-serif;
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: #cbd5e1;
-    }
-
+    .detail-back-btn:hover { background: var(--cyber-cyan); color: #06101f; }
+    .detail-brand { font-family: 'Outfit', sans-serif; font-size: 0.92rem; font-weight: 700; color: #cbd5e1; }
     .detail-brand span { color: var(--cyber-cyan); }
 
-    .detail-container {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 28px 5% 60px;
-    }
+    .detail-container { max-width: 920px; margin: 0 auto; padding: 28px 5% 60px; }
+    .detail-hero-box { background: rgba(15, 27, 48, 0.85); border: 1px solid var(--cyber-border); border-radius: 20px; padding: 26px; margin-bottom: 20px; }
+    .detail-hero-box h1 { font-size: clamp(1.45rem, 3.5vw, 2.15rem); color: #ffffff; margin: 8px 0 12px; line-height: 1.25; }
+    .detail-short-note { color: #94a3b8; font-size: 0.94rem; }
 
-    .detail-hero-box {
-      background: rgba(15, 27, 48, 0.85);
-      border: 1px solid var(--cyber-border);
-      border-radius: 20px;
-      padding: 26px;
-      margin-bottom: 20px;
-    }
+    .detail-facts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .detail-fact-card { background: rgba(15, 27, 48, 0.88); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 14px; padding: 15px; }
+    .detail-fact-card small { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.6px; color: #94a3b8; margin-bottom: 4px; font-weight: 700; }
+    .detail-fact-card strong { font-size: 0.96rem; color: #f8fafc; line-height: 1.35; display: block; }
+    .detail-fact-card.highlight-date strong { color: #fcd34d; }
 
-    .detail-hero-box h1 {
-      font-size: clamp(1.45rem, 3.5vw, 2.15rem);
-      color: #ffffff;
-      margin: 8px 0 12px;
-      line-height: 1.25;
-    }
+    .detail-block { background: rgba(15, 27, 48, 0.85); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 18px; padding: 22px; margin-bottom: 18px; }
+    .detail-block h2 { font-size: 1.12rem; color: var(--cyber-cyan); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .detail-doc-list { display: flex; flex-wrap: wrap; gap: 9px; list-style: none; }
+    .detail-doc-list li { padding: 7px 13px; border-radius: 10px; background: rgba(6, 13, 25, 0.85); border: 1px solid rgba(74, 222, 128, 0.3); color: #e2e8f0; font-size: 0.86rem; font-weight: 500; }
+    .detail-full-text { color: #cbd5e1; font-size: 0.94rem; line-height: 1.7; white-space: pre-line; }
 
-    .detail-short-note {
-      color: #94a3b8;
-      font-size: 0.94rem;
-    }
-
-    .detail-facts-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-
-    .detail-fact-card {
-      background: rgba(15, 27, 48, 0.88);
-      border: 1px solid rgba(148, 163, 184, 0.2);
-      border-radius: 14px;
-      padding: 15px;
-    }
-
-    .detail-fact-card small {
-      display: block;
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: #94a3b8;
-      margin-bottom: 4px;
-      font-weight: 700;
-    }
-
-    .detail-fact-card strong {
-      font-size: 0.96rem;
-      color: #f8fafc;
-      line-height: 1.35;
-      display: block;
-    }
-
-    .detail-fact-card.highlight-date strong {
-      color: #fcd34d;
-    }
-
-    .detail-block {
-      background: rgba(15, 27, 48, 0.85);
-      border: 1px solid rgba(148, 163, 184, 0.2);
-      border-radius: 18px;
-      padding: 22px;
-      margin-bottom: 18px;
-    }
-
-    .detail-block h2 {
-      font-size: 1.12rem;
-      color: var(--cyber-cyan);
-      margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .detail-doc-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      list-style: none;
-    }
-
-    .detail-doc-list li {
-      padding: 7px 13px;
-      border-radius: 10px;
-      background: rgba(6, 13, 25, 0.85);
-      border: 1px solid rgba(74, 222, 128, 0.3);
-      color: #e2e8f0;
-      font-size: 0.86rem;
-      font-weight: 500;
-    }
-
-    .detail-full-text {
-      color: #cbd5e1;
-      font-size: 0.94rem;
-      line-height: 1.7;
-      white-space: pre-line;
-    }
-
-    .detail-actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 22px;
-    }
-
+    .detail-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
     .detail-apply-btn {
-      flex: 1;
-      min-width: 220px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 14px 22px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #22c55e, #16a34a);
-      color: #ffffff;
-      font-weight: 800;
-      font-size: 0.96rem;
-      text-decoration: none;
-      box-shadow: 0 8px 24px rgba(34, 197, 94, 0.32);
+      flex: 1; min-width: 220px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 22px; border-radius: 12px; background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #ffffff; font-weight: 800; font-size: 0.96rem; text-decoration: none; box-shadow: 0 8px 24px rgba(34, 197, 94, 0.32);
     }
-
     .detail-sec-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      padding: 14px 20px;
-      border-radius: 12px;
-      border: 1px solid var(--cyber-border);
-      background: rgba(15, 27, 48, 0.95);
-      color: var(--cyber-cyan);
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.9rem;
-      text-decoration: none;
-      cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 14px 20px; border-radius: 12px;
+      border: 1px solid var(--cyber-border); background: rgba(15, 27, 48, 0.95); color: var(--cyber-cyan);
+      font-family: inherit; font-weight: 700; font-size: 0.9rem; text-decoration: none; cursor: pointer;
     }
 
     /* Reviews */
-    .reviews-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .review-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      border-radius: 18px;
-      padding: 22px;
-      box-shadow: var(--shadow-card);
-    }
-
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .review-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 18px; padding: 22px; box-shadow: var(--shadow-card); }
     .stars { color: var(--gold); font-size: 0.92rem; margin-bottom: 10px; letter-spacing: 2px; }
     .review-text { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 14px; }
     .reviewer { font-weight: 700; font-size: 0.92rem; color: var(--navy-dark); }
@@ -1486,255 +1112,74 @@
 
     /* FAQ */
     .faq-list { display: grid; gap: 12px; max-width: 840px; }
-
-    .faq-item {
-      background: #ffffff;
-      border: 1px solid var(--border-light);
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 4px 14px rgba(27, 54, 93, 0.04);
-    }
-
-    .faq-q {
-      width: 100%;
-      background: none;
-      border: none;
-      color: var(--navy-dark);
-      padding: 16px 20px;
-      text-align: left;
-      font-family: inherit;
-      font-size: 0.95rem;
-      font-weight: 600;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      cursor: pointer;
-    }
-
+    .faq-item { background: #ffffff; border: 1px solid var(--border-light); border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(27, 54, 93, 0.04); }
+    .faq-q { width: 100%; background: none; border: none; color: var(--navy-dark); padding: 16px 20px; text-align: left; font-family: inherit; font-size: 0.95rem; font-weight: 600; display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; }
     .faq-q .faq-plus { color: var(--gold); font-size: 1.25rem; transition: transform 0.25s; flex-shrink: 0; }
     .faq-item.open .faq-plus { transform: rotate(45deg); }
-
-    .faq-a {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.28s ease;
-      padding: 0 20px;
-      color: var(--text-muted);
-      font-size: 0.89rem;
-    }
-
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.28s ease; padding: 0 20px; color: var(--text-muted); font-size: 0.89rem; }
     .faq-item.open .faq-a { max-height: 220px; padding-bottom: 16px; }
 
-    /* Booking + Map + Professional Manager Card */
-    .booking-wrapper {
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 26px;
-      align-items: start;
-    }
-
-    .contact-card, .form-card {
-      background: #ffffff;
-      border: 1px solid var(--border-light);
-      border-radius: 20px;
-      padding: 26px;
-      box-shadow: var(--shadow-card);
-    }
-
-    .manager-badge-card {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 14px 16px;
-      margin-bottom: 18px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #f8f5ef 0%, #eef3f9 100%);
-      border: 1px solid var(--border-light);
-    }
-
-    .manager-avatar {
-      width: 46px;
-      height: 46px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--navy), var(--navy-dark));
-      color: #fcd34d;
-      font-family: 'Outfit', sans-serif;
-      font-weight: 800;
-      font-size: 1.05rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      letter-spacing: 0.5px;
-    }
-
-    .manager-info .manager-role {
-      display: inline-block;
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: var(--gold);
-      margin-bottom: 2px;
-    }
-
-    .manager-info h4 {
-      font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif;
-      font-size: 1.05rem;
-      color: var(--navy-dark);
-      line-height: 1.2;
-    }
-
-    .manager-info p {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
+    /* Booking + Map + Manager Card */
+    .booking-wrapper { display: grid; grid-template-columns: 1fr 1.15fr; gap: 26px; align-items: start; }
+    .contact-card, .form-card { background: #ffffff; border: 1px solid var(--border-light); border-radius: 20px; padding: 26px; box-shadow: var(--shadow-card); }
+    .manager-badge-card { display: flex; align-items: center; gap: 14px; padding: 14px 16px; margin-bottom: 18px; border-radius: 14px; background: linear-gradient(135deg, #f8f5ef 0%, #eef3f9 100%); border: 1px solid var(--border-light); }
+    .manager-avatar { width: 46px; height: 46px; border-radius: 12px; background: linear-gradient(135deg, var(--navy), var(--navy-dark)); color: #fcd34d; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.05rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .manager-info .manager-role { display: inline-block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: var(--gold); margin-bottom: 2px; }
+    .manager-info h4 { font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif; font-size: 1.05rem; color: var(--navy-dark); line-height: 1.2; }
+    .manager-info p { font-size: 0.78rem; color: var(--text-muted); margin-top: 2px; }
 
     .contact-item { margin-bottom: 15px; }
     .contact-item h4 { color: var(--navy); font-size: 0.88rem; margin-bottom: 3px; }
     .contact-item p, .contact-item a { color: var(--text-muted); font-size: 0.91rem; text-decoration: none; }
-
-    .map-box {
-      margin-top: 14px;
-      border-radius: 14px;
-      overflow: hidden;
-      border: 1px solid var(--border-light);
-      height: 195px;
-    }
-
-    .map-box iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .quick-call-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-top: 14px;
-    }
+    .map-box { margin-top: 14px; border-radius: 14px; overflow: hidden; border: 1px solid var(--border-light); height: 195px; }
+    .map-box iframe { width: 100%; height: 100%; border: 0; }
+    .quick-call-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
 
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 0.84rem; font-weight: 600; color: var(--navy); margin-bottom: 5px; }
-
-    .form-group input,
-    .form-group select {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 11px;
-      border: 1px solid #d5cebf;
-      background: #fcfbf8;
-      color: var(--text-main);
-      font-family: inherit;
-      font-size: 0.93rem;
-      outline: none;
-    }
-
-    .form-group input:focus,
-    .form-group select:focus {
-      border-color: var(--navy);
-      background: #ffffff;
-    }
+    .form-group input, .form-group select { width: 100%; padding: 12px 14px; border-radius: 11px; border: 1px solid #d5cebf; background: #fcfbf8; color: var(--text-main); font-family: inherit; font-size: 0.93rem; outline: none; }
+    .form-group input:focus, .form-group select:focus { border-color: var(--navy); background: #ffffff; }
 
     /* Floating WhatsApp Button */
     .wa-float {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: linear-gradient(135deg, #22c55e, #16a34a);
-      color: #fff;
-      padding: 12px 18px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      text-decoration: none;
-      box-shadow: 0 8px 24px rgba(22, 163, 74, 0.35);
-      z-index: 999;
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      transition: transform 0.2s;
+      position: fixed; bottom: 20px; right: 20px; background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #fff; padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+      text-decoration: none; box-shadow: 0 8px 24px rgba(22, 163, 74, 0.35); z-index: 999;
+      display: flex; align-items: center; gap: 7px; transition: transform 0.2s;
     }
-
     .wa-float:hover { transform: translateY(-3px); }
 
-    footer {
-      border-top: 1px solid var(--border-light);
-      background: #ffffff;
-      text-align: center;
-      padding: 24px 5% 80px;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-    }
-
-    footer .footer-mgr {
-      margin-top: 6px;
-      font-size: 0.82rem;
-      color: var(--navy);
-      font-weight: 600;
-    }
+    footer { border-top: 1px solid var(--border-light); background: #ffffff; text-align: center; padding: 24px 5% 80px; color: var(--text-muted); font-size: 0.85rem; }
+    footer .footer-mgr { margin-top: 6px; font-size: 0.82rem; color: var(--navy); font-weight: 600; }
 
     /* ==================== MOBILE OPTIMIZATION ==================== */
     @media (max-width: 960px) {
       .menu-btn { display: block; }
       .nav-links {
-        position: absolute;
-        top: 64px;
-        left: 0;
-        width: 100%;
-        background: #ffffff;
-        flex-direction: column;
-        padding: 20px 0;
-        gap: 16px;
-        display: none;
-        border-bottom: 1px solid var(--border-light);
-        box-shadow: 0 12px 24px rgba(27, 54, 93, 0.08);
+        position: absolute; top: 64px; left: 0; width: 100%; background: #ffffff; flex-direction: column;
+        padding: 20px 0; gap: 16px; display: none; border-bottom: 1px solid var(--border-light); box-shadow: 0 12px 24px rgba(27, 54, 93, 0.08);
       }
       .nav-links.active { display: flex; }
-      .booking-wrapper { grid-template-columns: 1fr; }
+      .booking-wrapper, .tools-grid { grid-template-columns: 1fr; }
       .reviews-grid { grid-template-columns: 1fr; }
-
-      /* Mobile Exam Slide Page = 2 cols x 2 rows = 4 cards front, 4 on slide */
-      .exam-slide-page {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-      }
-
-      .detail-facts-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
+      .exam-slide-page { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .detail-facts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     @media (max-width: 768px) {
       section { padding: 50px 4%; }
       .cyber-inner { padding: 48px 4%; }
-
       .hero { min-height: auto; padding-top: 22px; padding-bottom: 32px; }
       .hero-card { padding: 22px 18px; border-radius: 18px; }
       .hero p { font-size: 0.9rem; margin-bottom: 18px; }
-
-      .hero-btns .btn-primary,
-      .hero-btns .btn-secondary {
-        flex: 1;
-        padding: 11px 12px;
-        font-size: 0.84rem;
-      }
-
+      .hero-btns .btn-primary, .hero-btns .btn-secondary { flex: 1; padding: 11px 12px; font-size: 0.84rem; }
       .hero-highlights { gap: 14px; margin-top: 18px; padding-top: 14px; justify-content: space-between; }
       .hero-hl-item strong { font-size: 0.96rem; }
       .hero-hl-item span { font-size: 0.7rem; }
-
       .section-sub { font-size: 0.86rem; margin-bottom: 20px; }
 
       /* 2-COLUMN CARDS (LEFT & RIGHT) ON MOBILE FOR FACILITIES & SHIFTS */
-      .grid-cards {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-      }
-
+      .grid-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
       .tilt-card { padding: 14px 11px; border-radius: 14px; }
       .card-icon { font-size: 1.45rem; margin-bottom: 6px; }
       .tilt-card h3 { font-size: 0.92rem; margin-bottom: 4px; }
@@ -1742,7 +1187,6 @@
 
       .shift-timing-bar { grid-template-columns: 1fr; gap: 8px; }
       .timing-pill { padding: 10px 12px; font-size: 0.79rem; }
-
       .plan-badge { font-size: 0.61rem; padding: 2px 7px; }
       .plan-time { font-size: 0.71rem; line-height: 1.3; }
       .plan-price { font-size: 1.38rem; margin: 4px 0 6px; }
@@ -1767,7 +1211,8 @@
       .exam-toolbar { padding: 12px; }
       .exam-filter-btn { padding: 7px 10px; font-size: 0.74rem; }
       .exam-card { padding: 12px 10px; border-radius: 13px; gap: 9px; }
-      .exam-cat-badge { font-size: 0.6rem; padding: 2px 7px; margin-bottom: 6px; }
+      .exam-cat-badge { font-size: 0.59rem; padding: 2px 6px; }
+      .deadline-badge { font-size: 0.59rem; padding: 2px 6px; }
       .exam-card h3 { font-size: 0.86rem; margin-bottom: 6px; }
       .exam-info-rows { gap: 5px; }
       .exam-info-line { font-size: 0.71rem; line-height: 1.32; }
@@ -1777,6 +1222,14 @@
       .cyber-bottom-cta { padding: 16px; }
       .cyber-wa-btn { width: 100%; text-align: center; }
 
+      /* Mobile Tools */
+      .tool-card { padding: 20px 15px; border-radius: 18px; }
+      .custom-time-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .custom-time-row .btn-secondary { grid-column: 1 / -1; padding: 9px; }
+      .resizer-controls-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .resizer-controls-grid .mini-field:last-child { grid-column: 1 / -1; }
+      .stamp-fields.open { grid-template-columns: 1fr; }
+
       /* Mobile Detail Page */
       .detail-hero-box { padding: 18px 16px; }
       .detail-block { padding: 16px; }
@@ -1785,14 +1238,7 @@
       .detail-actions .detail-sec-btn { flex: 1; }
 
       /* Swipeable Reviews on Mobile */
-      .reviews-grid {
-        display: flex;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        gap: 12px;
-        padding-bottom: 6px;
-      }
-
+      .reviews-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 6px; }
       .review-card { min-width: 82%; scroll-snap-align: start; padding: 18px; }
       .contact-card, .form-card { padding: 20px 16px; }
 
@@ -1815,6 +1261,7 @@
         <li><a href="#shifts" data-en="Shifts & Fees" data-hi="शिफ्ट और फीस">Shifts & Fees</a></li>
         <li><a href="#gallery" class="gallery-nav-link" data-en="Campus Tour" data-hi="फोटो टूर">Campus Tour</a></li>
         <li><a href="#cyber" data-en="Forms & Yojna" data-hi="फॉर्म व योजना">Forms & Yojna</a></li>
+        <li><a href="#tools" data-en="Tools" data-hi="टूल्स">Tools</a></li>
         <li><a href="#faq" data-en="FAQ" data-hi="सवाल-जवाब">FAQ</a></li>
         <li><a href="#book" class="nav-cta" data-en="Book Seat" data-hi="सीट बुक करें">Book Seat</a></li>
       </ul>
@@ -1828,16 +1275,16 @@
     <div class="ticker-track">
       <span>📚 Vidyapeeth Digital Library • Admission Open (Free Campus Visit)</span>
       <span>💻 REAL CYBER CAFE • Govt Exam Forms, Sarkari Yojna, Admit Cards & OTR @ ₹100/Form</span>
-      <span>❄️ AC Study Cabins • Fiber Wi-Fi • Backlit Maps • CCTV & Separate Washrooms</span>
+      <span>⏱️ Free Study Timer, Stopwatch & Photo/Signature Resizer Available Below</span>
       <span>📞 Call / WhatsApp: 7355407462</span>
       <span>📚 Vidyapeeth Digital Library • Admission Open (Free Campus Visit)</span>
       <span>💻 REAL CYBER CAFE • Govt Exam Forms, Sarkari Yojna, Admit Cards & OTR @ ₹100/Form</span>
-      <span>❄️ AC Study Cabins • Fiber Wi-Fi • Backlit Maps • CCTV & Separate Washrooms</span>
+      <span>⏱️ Free Study Timer, Stopwatch & Photo/Signature Resizer Available Below</span>
       <span>📞 Call / WhatsApp: 7355407462</span>
     </div>
   </div>
 
-  <!-- Hero Section (Left Card + Right Campus Gallery on Laptop; Only Hero Card on Mobile) -->
+  <!-- Hero Section -->
   <section class="hero" id="heroSection">
     <div class="hero-card">
       <span class="hero-loc" data-en="📍 Trimurtipuram, Jhunsi, Prayagraj" data-hi="📍 त्रिमूर्तिपुरम, झूंसी, प्रयागराज">📍 Trimurtipuram, Jhunsi, Prayagraj</span>
@@ -1869,11 +1316,10 @@
       </div>
     </div>
 
-    <!-- Desktop Right-Side Gallery Slot (Auto-populated on Laptop/Desktop only) -->
     <div class="hero-gallery-slot" id="desktopGallerySlot"></div>
   </section>
 
-  <!-- Facilities Section (2-Col on Mobile) -->
+  <!-- Facilities Section -->
   <section id="facilities">
     <span class="section-tag" data-en="Why Choose Us" data-hi="हमारी सुविधाएं">Why Choose Us</span>
     <h2 class="section-title" data-en="Designed for Deep Focus" data-hi="बिना रुकावट लंबी पढ़ाई के लिए">Designed for Deep Focus</h2>
@@ -1915,12 +1361,12 @@
     </div>
   </section>
 
-  <!-- Shifts & Fees Section (2-Col on Mobile) -->
+  <!-- Shifts & Fees Section -->
   <section id="shifts">
     <span class="section-tag" data-en="Affordable Plans" data-hi="किफायती फीस प्लान">Affordable Plans</span>
     <h2 class="section-title" data-en="Shifts & Fee Structure" data-hi="शिफ्ट टाइमिंग और मासिक फीस">Shifts & Fee Structure</h2>
-    <p class="section-sub" data-en="Pick a single shift or save more with combo plans. Tap any plan below to send a quick booking inquiry on WhatsApp." data-hi="अपनी सुविधा के अनुसार सिंगल या कॉम्बो शिफ्ट चुनें। नीचे किसी भी प्लान पर टैप करके सीधे व्हाट्सएप पर बुकिंग करें।">
-      Pick a single shift or save more with combo plans. Tap any plan below to send a quick booking inquiry on WhatsApp.
+    <p class="section-sub" data-en="Pick a single shift or save more with combo plans." data-hi="अपनी सुविधा के अनुसार सिंगल या कॉम्बो शिफ्ट चुनें।">
+      Pick a single shift or save more with combo plans.
     </p>
 
     <div class="shift-timing-bar">
@@ -2031,7 +1477,7 @@
     </div>
   </section>
 
-  <!-- ==================== VIRTUAL CAMPUS TOUR SLIDER (MOBILE BELOW, LAPTOP HERO RIGHT) ==================== -->
+  <!-- Virtual Campus Tour Slider (Mobile Below, Laptop Hero Right) -->
   <section id="gallery">
     <span class="section-tag" data-en="Virtual Campus Tour" data-hi="लाइब्रेरी वर्चुअल टूर">Virtual Campus Tour</span>
     <h2 class="section-title" data-en="Inside Vidyapeeth Digital Library" data-hi="विद्यापीठ डिजिटल लाइब्रेरी की झलक">Inside Vidyapeeth Digital Library</h2>
@@ -2072,14 +1518,14 @@
     </div>
   </section>
 
-  <!-- ==================== REAL CYBER CAFE PORTAL (GOVT EXAMS + GOVT YOJNA SLIDER + DETAIL PAGE) ==================== -->
+  <!-- ==================== REAL CYBER CAFE PORTAL ==================== -->
   <div class="cyber-section-wrap" id="cyber">
     <div class="cyber-inner">
       <div class="cyber-header">
         <div>
           <span class="cyber-live-tag"><span class="live-pulse"></span> <span data-en="REAL CYBER CAFE • Exams & Govt Yojna Portal" data-hi="REAL CYBER CAFE • एग्जाम व सरकारी योजना पोर्टल">REAL CYBER CAFE • Exams & Govt Yojna Portal</span></span>
           <h2 class="cyber-title" data-en="Govt Exams, Schemes & Online Form Desk" data-hi="सरकारी परीक्षाएं, योजनाएं और ऑनलाइन फॉर्म डेस्क">Govt Exams, <span>Schemes & Form Desk</span></h2>
-          <p class="cyber-sub" data-en="We provide fast, error-free online form filling for government exams, scholarships, and sarkari schemes. Visit our desk or send your documents on WhatsApp to get your form submitted hassle-free." data-hi="हम सरकारी परीक्षाओं, स्कॉलरशिप और सरकारी योजनाओं के ऑनलाइन फॉर्म तेज़ी से और बिना किसी गलती के भरते हैं। हमारे डेस्क पर आएं या सीधे व्हाट्सएप पर डॉक्यूमेंट भेजकर बिना किसी झंझट के अपना फॉर्म भरवाएं।">
+          <p class="cyber-sub" data-en="We provide fast, error-free online form filling for government exams, scholarships, and sarkari schemes. Visit our desk or send your documents on WhatsApp to get your form submitted hassle-free." data-hi="हम सरकारी परीक्षाओं, स्कॉलरशिप और सरकारी योजनाओं के लिए तेज़ और बिना गलती ऑनलाइन फॉर्म भरने की सुविधा देते हैं। अपना फॉर्म आसानी से सबमिट करवाने के लिए हमारे डेस्क पर आएं या व्हाट्सएप पर डॉक्यूमेंट भेजें।">
             We provide fast, error-free online form filling for government exams, scholarships, and sarkari schemes. Visit our desk or send your documents on WhatsApp to get your form submitted hassle-free.
           </p>
         </div>
@@ -2100,7 +1546,10 @@
 
       <!-- Search + Category Filters -->
       <div class="exam-toolbar">
-        <input type="text" id="examSearchInput" class="exam-search" placeholder="🔍 Search exam or yojna (SSC, UP Police, PM Kisan, Ayushman, Scholarship...)" />
+        <input type="text" id="examSearchInput" class="exam-search"
+               data-en-placeholder="🔍 Search exam or yojna (SSC, UP Police, PM Kisan, Ayushman, Scholarship...)"
+               data-hi-placeholder="🔍 एग्जाम या योजना खोजें (SSC, UP Police, PM Kisan, आयुष्मान, स्कॉलरशिप...)"
+               placeholder="🔍 Search exam or yojna (SSC, UP Police, PM Kisan, Ayushman, Scholarship...)" />
         <div class="exam-filters" id="examFilters">
           <button type="button" class="exam-filter-btn active" data-cat="all" data-en="All Updates" data-hi="सभी">All Updates</button>
           <button type="button" class="exam-filter-btn" data-cat="Form" data-en="Govt Forms" data-hi="सरकारी फॉर्म">Govt Forms</button>
@@ -2111,9 +1560,11 @@
         </div>
       </div>
 
-      <!-- Slide Controls Bar -->
+      <!-- Clean Slide Controls Bar (No duplicate "tap card" wording) -->
       <div class="exam-slider-bar" id="examSliderBar">
-        <div class="exam-slide-hint">
+        <div class="exam-slide-hint" id="examSlideSwipeLabel" data-en="← Swipe or use arrows for more →" data-hi="← और देखने के लिए स्लाइड करें →">
+          ← Swipe or use arrows for more →
+        </div>
         <div class="exam-nav-controls">
           <button type="button" class="exam-nav-btn" id="examPrevBtn" aria-label="Previous slide">‹ Prev</button>
           <span class="exam-page-pill" id="examPagePill">Slide 1 / 2</span>
@@ -2121,22 +1572,18 @@
         </div>
       </div>
 
-      <!-- Horizontal Paged Slider (Desktop: 6 front + 6 slide = 12; Mobile: 4 front + 4 slide = 8) -->
       <div class="exam-slider-viewport" id="examSliderViewport">
         <div class="exam-slider-track" id="examSliderTrack"></div>
       </div>
 
-      <!-- Slide Dots -->
       <div class="exam-dots-row" id="examDotsRow"></div>
 
-      <!-- View More Button -->
       <div class="exam-view-more-wrap" id="examViewMoreWrap">
         <button type="button" class="view-more-btn" id="examViewMoreBtn">
           <span id="examViewMoreText" data-en="View More Exams & Yojnas ↓" data-hi="और एग्जाम और योजनाएं देखें ↓">View More Exams & Yojnas ↓</span>
         </button>
       </div>
 
-      <!-- Custom Form WhatsApp CTA -->
       <div class="cyber-bottom-cta">
         <p data-en="💻 Need any other govt exam form, sarkari yojna registration, correction, or printout? Message REAL CYBER CAFE directly on WhatsApp." data-hi="💻 कोई और सरकारी फॉर्म, योजना रजिस्ट्रेशन, करेक्शन या प्रिंटआउट करवाना है? सीधे REAL CYBER CAFE को व्हाट्सएप करें।">
           💻 Need any other govt exam form, sarkari yojna registration, correction, or printout? Message REAL CYBER CAFE directly on WhatsApp.
@@ -2145,6 +1592,176 @@
       </div>
     </div>
   </div>
+
+  <!-- ==================== FREE STUDENT TOOLS (FOCUS TIMER/STOPWATCH + PHOTO/SIGN RESIZER) ==================== -->
+  <section id="tools">
+    <span class="section-tag" data-en="Free Student Utilities" data-hi="मुफ़्त छात्र टूल्स">Free Student Utilities</span>
+    <h2 class="section-title" data-en="Study Timer & Form Resizer Tools" data-hi="स्टडी टाइमर और फोटो/साइन रिसाइज़र">Study Timer & Form Resizer Tools</h2>
+    <p class="section-sub" data-en="Built right in for library aspirants—set your own custom focus timer, track laps on the stopwatch, or resize exam photos and signatures in seconds." data-hi="छात्रों की रोज़ाना मदद के लिए—अपनी मर्ज़ी से फोकस टाइमर व स्टॉपवॉच चलाएं या फॉर्म के लिए फोटो व सिग्नेचर तुरंत रिसाइज़ करें।">
+      Built right in for library aspirants—set your own custom focus timer, track laps on the stopwatch, or resize exam photos and signatures in seconds.
+    </p>
+
+    <div class="tools-grid">
+      <!-- 1. FOCUS STUDY TIMER + STOPWATCH -->
+      <div class="tool-card">
+        <div class="tool-head">
+          <h3 data-en="⏱️ Study Clock" data-hi="⏱️ स्टडी क्लॉक">⏱️ Study Clock</h3>
+          <span class="tool-head-badge" data-en="Custom Duration" data-hi="कस्टम समय">Custom Duration</span>
+        </div>
+
+        <div class="tool-tabs">
+          <button type="button" class="tool-tab-btn active" id="tabTimerBtn" data-en="Focus Timer" data-hi="फोकस टाइमर">Focus Timer</button>
+          <button type="button" class="tool-tab-btn" id="tabStopwatchBtn" data-en="Stopwatch" data-hi="स्टॉपवॉच">Stopwatch</button>
+        </div>
+
+        <!-- Timer Panel -->
+        <div id="timerPanel">
+          <div class="timer-face">
+            <div class="timer-digits" id="timerDisplay">50:00</div>
+            <div class="timer-sub-status" id="timerStatusText" data-en="Ready to focus" data-hi="पढ़ाई के लिए तैयार">Ready to focus</div>
+            <div class="timer-progress-track">
+              <div class="timer-progress-bar" id="timerProgressFill"></div>
+            </div>
+          </div>
+
+          <div class="preset-chips" id="timerPresets">
+            <button type="button" class="preset-chip" data-mins="15">15m</button>
+            <button type="button" class="preset-chip" data-mins="25">25m</button>
+            <button type="button" class="preset-chip" data-mins="45">45m</button>
+            <button type="button" class="preset-chip active" data-mins="50">50m</button>
+            <button type="button" class="preset-chip" data-mins="60">60m</button>
+            <button type="button" class="preset-chip" data-mins="90">90m</button>
+            <button type="button" class="preset-chip" data-mins="120">2h</button>
+          </div>
+
+          <div class="custom-time-row">
+            <div class="mini-field">
+              <label for="customHours" data-en="Hours" data-hi="घंटे">Hours</label>
+              <input type="number" id="customHours" min="0" max="12" value="0" />
+            </div>
+            <div class="mini-field">
+              <label for="customMinutes" data-en="Minutes" data-hi="मिनट">Minutes</label>
+              <input type="number" id="customMinutes" min="0" max="59" value="50" />
+            </div>
+            <div class="mini-field">
+              <label for="customSeconds" data-en="Seconds" data-hi="सेकंड">Seconds</label>
+              <input type="number" id="customSeconds" min="0" max="59" value="0" />
+            </div>
+            <button type="button" class="btn-secondary" id="setCustomTimeBtn" data-en="Set" data-hi="सेट करें">Set</button>
+          </div>
+
+          <div class="tool-btn-row">
+            <button type="button" class="btn-primary" id="timerStartBtn" data-en="▶ Start" data-hi="▶ शुरू करें">▶ Start</button>
+            <button type="button" class="btn-secondary" id="timerResetBtn" data-en="↺ Reset" data-hi="↺ रीसेट">↺ Reset</button>
+            <button type="button" class="btn-mute" id="timerMuteBtn" aria-label="Toggle bell sound">🔔</button>
+          </div>
+
+          <div class="session-stats-strip">
+            <span>✅ <span data-en="Today's Sessions:" data-hi="आज के सेशन:">Today's Sessions:</span> <strong id="todaySessionsCount">0</strong></span>
+            <span>🕒 <span data-en="Focused:" data-hi="कुल पढ़ाई:">Focused:</span> <strong id="todayFocusMins">0m</strong></span>
+          </div>
+        </div>
+
+        <!-- Stopwatch Panel -->
+        <div id="stopwatchPanel" style="display:none;">
+          <div class="timer-face">
+            <div class="timer-digits" id="swDisplay">00:00.00</div>
+            <div class="timer-sub-status" id="swStatusText" data-en="Track mock tests & study hours" data-hi="मॉक टेस्ट और पढ़ाई का समय मापें">Track mock tests & study hours</div>
+          </div>
+
+          <div class="tool-btn-row">
+            <button type="button" class="btn-primary" id="swStartBtn" data-en="▶ Start" data-hi="▶ शुरू करें">▶ Start</button>
+            <button type="button" class="btn-secondary" id="swLapBtn" disabled data-en="🏁 Lap" data-hi="🏁 लैप">🏁 Lap</button>
+            <button type="button" class="btn-secondary" id="swResetBtn" data-en="↺ Reset" data-hi="↺ रीसेट">↺ Reset</button>
+          </div>
+
+          <div class="sw-lap-list" id="swLapList"></div>
+        </div>
+      </div>
+
+      <!-- 2. PHOTO & SIGNATURE RESIZER TOOL -->
+      <div class="tool-card">
+        <div class="tool-head">
+          <h3 data-en="🖼️ Photo & Signature Resizer" data-hi="🖼️ फोटो और सिग्नेचर रिसाइज़र">🖼️ Photo & Signature Resizer</h3>
+          <span class="tool-head-badge" data-en="Free Tool" data-hi="मुफ़्त टूल">Free Tool</span>
+        </div>
+
+        <div class="mini-field" style="margin-bottom:12px;">
+          <label for="resizerPreset" data-en="Select Exam Preset" data-hi="फॉर्म प्रीसेट चुनें">Select Exam Preset</label>
+          <select id="resizerPreset">
+            <option value="ssc_photo">SSC / Railway / State Photo (350×450 px, Max 50 KB)</option>
+            <option value="signature">Exam Signature (280×120 px, Max 20 KB)</option>
+            <option value="upsc_photo">UPSC / Defence Photo (550×550 px, Max 200 KB)</option>
+            <option value="custom">Custom Size (Apne hisaab se set karein)</option>
+          </select>
+        </div>
+
+        <label class="resizer-dropzone" id="resizerDropZone" for="resizerFileInput">
+          <input type="file" id="resizerFileInput" accept="image/jpeg,image/png,image/webp" />
+          <strong id="resizerDropTitle" data-en="📤 Choose Photo or Signature (JPG / PNG / WebP)" data-hi="📤 फोटो या सिग्नेचर चुनें (JPG / PNG / WebP)">📤 Choose Photo or Signature (JPG / PNG / WebP)</strong>
+          <small data-en="Processed safely on your own device" data-hi="फोटो आपके फोन में ही सुरक्षित रूप से तैयार होती है">Processed safely on your own device</small>
+        </label>
+
+        <div class="resizer-controls-grid">
+          <div class="mini-field">
+            <label for="resizerWidth" data-en="Width (px)" data-hi="चौड़ाई (px)">Width (px)</label>
+            <input type="number" id="resizerWidth" min="50" max="2000" value="350" />
+          </div>
+          <div class="mini-field">
+            <label for="resizerHeight" data-en="Height (px)" data-hi="ऊंचाई (px)">Height (px)</label>
+            <input type="number" id="resizerHeight" min="30" max="2000" value="450" />
+          </div>
+          <div class="mini-field">
+            <label for="resizerMaxKb" data-en="Max Size (KB)" data-hi="अधिकतम KB">Max Size (KB)</label>
+            <input type="number" id="resizerMaxKb" min="5" max="2000" value="50" />
+          </div>
+        </div>
+
+        <div class="mini-field" style="margin-bottom:10px;">
+          <label for="resizerFitMode" data-en="Resize Style" data-hi="रिसाइज़ तरीका">Resize Style</label>
+          <select id="resizerFitMode">
+            <option value="cover">Crop & Fill Frame (Best for Passport Photo)</option>
+            <option value="contain">Fit Full Image on White BG (Best for Signature)</option>
+          </select>
+        </div>
+
+        <label class="stamp-toggle-row">
+          <input type="checkbox" id="resizerAddStamp" />
+          <span data-en="Add Name & Date strip on photo (SSC / UPSC / Police)" data-hi="फोटो पर नाम और तारीख की पट्टी जोड़ें (SSC / UPSC / Police)">Add Name & Date strip on photo (SSC / UPSC / Police)</span>
+        </label>
+
+        <div class="stamp-fields" id="stampFieldsWrap">
+          <div class="mini-field">
+            <label for="stampNameInput" data-en="Candidate Name" data-hi="आपका नाम">Candidate Name</label>
+            <input type="text" id="stampNameInput" placeholder="e.g. AMIT YADAV" />
+          </div>
+          <div class="mini-field">
+            <label for="stampDateInput" data-en="Photo Date" data-hi="फोटो की तारीख">Photo Date</label>
+            <input type="text" id="stampDateInput" placeholder="e.g. 27/12/2026" />
+          </div>
+        </div>
+
+        <div class="tool-btn-row">
+          <button type="button" class="btn-primary" id="resizerRunBtn" data-en="⚡ Resize & Compress" data-hi="⚡ रिसाइज़ और कंप्रेस करें">⚡ Resize & Compress</button>
+          <button type="button" class="btn-secondary" id="resizerResetBtn" data-en="Clear" data-hi="साफ करें">Clear</button>
+        </div>
+
+        <div class="resizer-status" id="resizerStatus"></div>
+
+        <div class="resizer-result-box" id="resizerResultBox">
+          <img id="resizerPreviewImg" class="resizer-preview-img" alt="Resized preview" />
+          <div class="resizer-result-meta">
+            <p id="resizerMetaText">Ready to download</p>
+            <a id="resizerDownloadBtn" class="btn-primary" download="vidyapeeth-resized.jpg" style="width:100%; padding:10px 14px; font-size:0.86rem;" data-en="⬇ Download JPG" data-hi="⬇ JPG डाउनलोड करें">⬇ Download JPG</a>
+          </div>
+        </div>
+
+        <p class="resizer-privacy-note" data-en="🔒 Note: All resizing happens locally in your browser—your photos are never uploaded to any server." data-hi="🔒 नोट: फोटो आपके ब्राउज़र में ही तैयार होती है, किसी सर्वर पर अपलोड नहीं होती।">
+          🔒 Note: All resizing happens locally in your browser—your photos are never uploaded to any server.
+        </p>
+      </div>
+    </div>
+  </section>
 
   <!-- Student Reviews -->
   <section id="reviews">
@@ -2232,7 +1849,7 @@
     </div>
   </section>
 
-  <!-- Booking Form, Contact, Manager Profile & Interactive Google Map -->
+  <!-- Booking Form, Contact, Manager Profile & Map -->
   <section id="book">
     <span class="section-tag" data-en="Admission Open" data-hi="एडमिशन खुला है">Admission Open</span>
     <h2 class="section-title" data-en="Book Your Seat or Visit Us" data-hi="सीट बुक करें या हमसे मिलें">Book Your Seat or Visit Us</h2>
@@ -2289,15 +1906,15 @@
         <form id="bookingForm">
           <div class="form-group">
             <label for="studentName" data-en="Full Name" data-hi="आपका पूरा नाम">Full Name</label>
-            <input type="text" id="studentName" placeholder="Enter your name" required />
+            <input type="text" id="studentName" data-en-placeholder="Enter your name" data-hi-placeholder="अपना नाम लिखें" placeholder="Enter your name" required />
           </div>
           <div class="form-group">
             <label for="studentPhone" data-en="Mobile Number" data-hi="मोबाइल नंबर">Mobile Number</label>
-            <input type="tel" id="studentPhone" placeholder="10-digit mobile number" required />
+            <input type="tel" id="studentPhone" data-en-placeholder="10-digit mobile number" data-hi-placeholder="10 अंकों का मोबाइल नंबर" placeholder="10-digit mobile number" required />
           </div>
           <div class="form-group">
             <label for="examPrep" data-en="Preparing For" data-hi="किस परीक्षा की तैयारी कर रहे हैं?">Preparing For</label>
-            <input type="text" id="examPrep" placeholder="e.g., SSC, UP Police, UPSC, NDA" />
+            <input type="text" id="examPrep" data-en-placeholder="e.g., SSC, UP Police, UPSC, NDA" data-hi-placeholder="जैसे: SSC, UP Police, UPSC, NDA" placeholder="e.g., SSC, UP Police, UPSC, NDA" />
           </div>
           <div class="form-group">
             <label for="shiftSelect" data-en="Select Shift / Fee Plan" data-hi="शिफ्ट / फीस प्लान चुनें">Select Shift / Fee Plan</label>
@@ -2316,7 +1933,7 @@
     </div>
   </section>
 
-  <!-- ==================== DEDICATED FULL-SCREEN EXAM / YOJNA DETAIL PAGE ==================== -->
+  <!-- Dedicated Full-Screen Exam / Yojna Detail Page -->
   <div class="detail-page" id="examDetailPage" aria-hidden="true">
     <div class="detail-topbar">
       <button type="button" class="detail-back-btn" id="detailBackBtn">← <span data-en="Back to Portal" data-hi="वापस पोर्टल पर जाएं">Back to Portal</span></button>
@@ -2351,15 +1968,14 @@
     // =========================================================================
     // 1. CONFIG & GOOGLE SHEET AUTO-SYNC FOR REAL CYBER CAFE (EXAMS + YOJNA)
     // =========================================================================
+    const BASE_PAGE_TITLE = document.title;
     const WHATSAPP_NUMBER = "917355407462";
     const AUTO_SLIDE_MS = 4000;
 
-    // Apni published Google Sheet CSV link yahan paste karo:
-    // Sheet Columns (Row 1):
-    // Name | Category | Eligibility | Last Date | Documents | Start Date | Age Limit | Fees | Full Details | Official Link
+    // Apni published Google Sheet CSV link yahan quotes ke andar paste karo:
+    // Sheet Columns: Name | Category | Eligibility | Last Date | Documents | Start Date | Age Limit | Fees | Full Details | Official Link
     const CYBER_EXAMS_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSF8ZpKkbd5916eKRIdPiTjeVBJDR9V10RBDcpES60fTG4oJLQc8GRXeyl4Uaxi9pQ-nzPDipwV5XE0/pub?gid=0&single=true&output=csv";
 
-    // 16 Rich Default Items (Exams + Sarkari Yojna) so Slide + View More works immediately on both Mobile & Laptop
     const DEFAULT_CYBER_ITEMS = [
       {
         name: "SSC CGL 2026-27 Online Form",
@@ -2649,7 +2265,7 @@
     let autoTimer = null;
 
     // =========================================================================
-    // 3. RESPONSIVE GALLERY PLACEMENT (LAPTOP -> HERO RIGHT, MOBILE -> GALLERY SECTION)
+    // 3. RESPONSIVE GALLERY PLACEMENT
     // =========================================================================
     const sliderShell = document.getElementById('sliderShell');
     const desktopGallerySlot = document.getElementById('desktopGallerySlot');
@@ -2663,7 +2279,6 @@
         mobileGallerySlot.appendChild(sliderShell);
       }
     }
-
     syncGalleryPlacement();
 
     document.querySelectorAll('.gallery-nav-link').forEach(link => {
@@ -2678,13 +2293,75 @@
     });
 
     // =========================================================================
-    // 4. REAL CYBER CAFE EXAMS & YOJNA SLIDER + VIEW MORE + FULL DETAIL PAGE
+    // 4. AUTO DEADLINE COUNTDOWN PARSER + REAL CYBER CAFE PORTAL
     // =========================================================================
+    function parseDeadlineDate(raw) {
+      if (!raw) return null;
+      const s = String(raw).trim();
+      const lower = s.toLowerCase();
+      if (
+        lower === 'na' || lower === 'n/a' || lower === 'tba' ||
+        lower.includes('all year') || lower.includes('check ') ||
+        lower.includes('ongoing') || lower.includes('rolling') ||
+        lower.includes('exam day') || lower.includes('running') || lower.includes('open')
+      ) {
+        return null;
+      }
+
+      let y, m, d, match;
+      // YYYY-MM-DD or YYYY/MM/DD
+      match = s.match(/^(\d{4})[-\/](\d{1,2})[-\/](\d{1,2})$/);
+      if (match) {
+        y = parseInt(match[1], 10); m = parseInt(match[2], 10) - 1; d = parseInt(match[3], 10);
+        const dt = new Date(y, m, d);
+        return (dt.getFullYear() === y && dt.getMonth() === m && dt.getDate() === d) ? dt : null;
+      }
+      // DD-MM-YYYY or DD/MM/YYYY
+      match = s.match(/^(\d{1,2})[-\/](\d{1,2})[-\/](\d{4})$/);
+      if (match) {
+        d = parseInt(match[1], 10); m = parseInt(match[2], 10) - 1; y = parseInt(match[3], 10);
+        const dt = new Date(y, m, d);
+        return (dt.getFullYear() === y && dt.getMonth() === m && dt.getDate() === d) ? dt : null;
+      }
+      const months = { jan:0, feb:1, mar:2, apr:3, may:4, jun:5, jul:6, aug:7, sep:8, oct:9, nov:10, dec:11 };
+      // DD Mon YYYY
+      match = s.match(/^(\d{1,2})\s+([a-zA-Z]{3,9})\.?,?\s+(\d{4})$/);
+      if (match) {
+        d = parseInt(match[1], 10);
+        const mk = match[2].slice(0, 3).toLowerCase();
+        y = parseInt(match[3], 10);
+        if (months[mk] !== undefined) return new Date(y, months[mk], d);
+      }
+      // Mon DD, YYYY
+      match = s.match(/^([a-zA-Z]{3,9})\.?\s+(\d{1,2}),?\s+(\d{4})$/);
+      if (match) {
+        const mk = match[1].slice(0, 3).toLowerCase();
+        d = parseInt(match[2], 10);
+        y = parseInt(match[3], 10);
+        if (months[mk] !== undefined) return new Date(y, months[mk], d);
+      }
+      return null;
+    }
+
+    function getDeadlineBadgeInfo(rawDate, isHi) {
+      const target = parseDeadlineDate(rawDate);
+      if (!target) return null;
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const diffDays = Math.round((target - today) / (1000 * 60 * 60 * 24));
+      if (diffDays < 0) return null;
+      if (diffDays === 0) return { text: isHi ? '🔥 आज अंतिम दिन' : '🔥 Last Day Today', cls: 'urgent' };
+      if (diffDays === 1) return { text: isHi ? '🔥 1 दिन बाकी' : '🔥 1 Day Left', cls: 'urgent' };
+      if (diffDays <= 7) return { text: isHi ? `🔥 ${diffDays} दिन बाकी` : `🔥 ${diffDays} Days Left`, cls: 'urgent' };
+      if (diffDays <= 30) return { text: isHi ? `⏳ ${diffDays} दिन बाकी` : `⏳ ${diffDays} Days Left`, cls: 'soon' };
+      return { text: isHi ? `⏳ ${diffDays} दिन बाकी` : `⏳ ${diffDays} Days Left`, cls: 'normal' };
+    }
+
     let examItems = DEFAULT_CYBER_ITEMS.map((item, i) => ({ ...item, id: i }));
     let activeExamCategory = "all";
     let examSearchQuery = "";
     let examCurrentSlide = 0;
-    let examExpandedCount = 0; // 0 = initial batch (8 mobile / 12 laptop), +1 per View More click
+    let examExpandedCount = 0;
     let lastIsDesktopExam = window.innerWidth >= 961;
     let activeDetailItem = null;
 
@@ -2704,11 +2381,7 @@
     const detailBackBtn = document.getElementById('detailBackBtn');
 
     function getExamLayout() {
-      // Laptop: 12 initial (6 front + 6 slide), Mobile: 8 initial (4 front + 4 slide)
-      if (window.innerWidth >= 961) {
-        return { perSlide: 6, batchSize: 12 };
-      }
-      return { perSlide: 4, batchSize: 8 };
+      return window.innerWidth >= 961 ? { perSlide: 6, batchSize: 12 } : { perSlide: 4, batchSize: 8 };
     }
 
     function escapeHtml(str) {
@@ -2726,12 +2399,8 @@
       for (let i = 0; i < line.length; i++) {
         const ch = line[i];
         if (ch === '"') {
-          if (inQuotes && line[i + 1] === '"') {
-            current += '"';
-            i++;
-          } else {
-            inQuotes = !inQuotes;
-          }
+          if (inQuotes && line[i + 1] === '"') { current += '"'; i++; }
+          else { inQuotes = !inQuotes; }
         } else if (ch === ',' && !inQuotes) {
           result.push(current.trim());
           current = "";
@@ -2772,25 +2441,19 @@
     function updateExamSlidePosition(totalSlides) {
       if (examCurrentSlide >= totalSlides) examCurrentSlide = Math.max(0, totalSlides - 1);
       if (examCurrentSlide < 0) examCurrentSlide = 0;
-
       examSliderTrack.style.transform = `translateX(-${examCurrentSlide * 100}%)`;
       examPagePill.textContent = currentLang === 'hi'
         ? `स्लाइड ${examCurrentSlide + 1} / ${totalSlides}`
         : `Slide ${examCurrentSlide + 1} / ${totalSlides}`;
-
       examPrevBtn.disabled = examCurrentSlide === 0;
       examNextBtn.disabled = examCurrentSlide >= totalSlides - 1;
-
-      document.querySelectorAll('.exam-dot').forEach((d, idx) => {
-        d.classList.toggle('active', idx === examCurrentSlide);
-      });
+      document.querySelectorAll('.exam-dot').forEach((d, idx) => d.classList.toggle('active', idx === examCurrentSlide));
     }
 
     function renderExamPortal(autoSlideToIndex = null) {
       const filtered = getFilteredExams();
       const { perSlide, batchSize } = getExamLayout();
-      const visibleLimit = batchSize * (examExpandedCount + 1);
-      const visibleItems = filtered.slice(0, visibleLimit);
+      const visibleItems = filtered.slice(0, batchSize * (examExpandedCount + 1));
 
       if (!visibleItems.length) {
         examSliderBar.style.display = 'none';
@@ -2807,11 +2470,11 @@
 
       examSliderBar.style.display = 'flex';
       const totalSlides = Math.ceil(visibleItems.length / perSlide);
-
-      const lblElig = currentLang === 'hi' ? 'पात्रता:' : 'Eligibility:';
-      const lblDate = currentLang === 'hi' ? 'अंतिम तिथि:' : 'Last Date:';
-      const lblDocs = currentLang === 'hi' ? 'डॉक्यूमेंट्स:' : 'Documents:';
-      const lblMore = currentLang === 'hi' ? 'पूरी जानकारी देखें' : 'View Full Details';
+      const isHi = currentLang === 'hi';
+      const lblElig = isHi ? 'पात्रता:' : 'Eligibility:';
+      const lblDate = isHi ? 'अंतिम तिथि:' : 'Last Date:';
+      const lblDocs = isHi ? 'डॉक्यूमेंट्स:' : 'Documents:';
+      const lblMore = isHi ? 'पूरी जानकारी देखें' : 'View Full Details';
 
       let slidesHtml = '';
       for (let s = 0; s < totalSlides; s++) {
@@ -2819,10 +2482,18 @@
         const cardsHtml = chunk.map(item => {
           const catLower = (item.category || '').toLowerCase();
           const isYojna = catLower.includes('yojna') || catLower.includes('yojana') || catLower.includes('scheme');
+          const countdown = getDeadlineBadgeInfo(item.lastDate, isHi);
+          const countdownHtml = countdown
+            ? `<span class="deadline-badge ${countdown.cls}">${escapeHtml(countdown.text)}</span>`
+            : '';
+
           return `
             <article class="exam-card ${isYojna ? 'is-yojna' : ''}" data-item-id="${item.id}" tabindex="0" role="button">
               <div>
-                <span class="exam-cat-badge">${escapeHtml(item.category || 'Form')}</span>
+                <div class="exam-card-top-row">
+                  <span class="exam-cat-badge">${escapeHtml(item.category || 'Form')}</span>
+                  ${countdownHtml}
+                </div>
                 <h3>${escapeHtml(item.name)}</h3>
                 <div class="exam-info-rows">
                   <div class="exam-info-line"><strong>🎓 ${lblElig}</strong> ${escapeHtml(item.eligibility)}</div>
@@ -2841,8 +2512,6 @@
       }
 
       examSliderTrack.innerHTML = slidesHtml;
-
-      // Bind Click / Enter on every card -> Open Full Detail Page
       examSliderTrack.querySelectorAll('.exam-card').forEach(card => {
         const id = parseInt(card.getAttribute('data-item-id'), 10);
         const openHandler = () => {
@@ -2851,14 +2520,10 @@
         };
         card.addEventListener('click', openHandler);
         card.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            openHandler();
-          }
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openHandler(); }
         });
       });
 
-      // Build Dots
       examDotsRow.innerHTML = '';
       if (totalSlides > 1) {
         for (let i = 0; i < totalSlides; i++) {
@@ -2866,84 +2531,55 @@
           dot.type = 'button';
           dot.className = 'exam-dot';
           dot.setAttribute('aria-label', `Slide ${i + 1}`);
-          dot.addEventListener('click', () => {
-            examCurrentSlide = i;
-            updateExamSlidePosition(totalSlides);
-          });
+          dot.addEventListener('click', () => { examCurrentSlide = i; updateExamSlidePosition(totalSlides); });
           examDotsRow.appendChild(dot);
         }
       }
 
-      // View More Button visibility
       const remaining = filtered.length - visibleItems.length;
       if (remaining > 0) {
         examViewMoreWrap.style.display = 'flex';
-        examViewMoreText.textContent = currentLang === 'hi'
-          ? `और देखें (+${remaining} अपडेट्स) ↓`
-          : `View More (+${remaining} Updates) ↓`;
+        examViewMoreText.textContent = isHi ? `और देखें (+${remaining} अपडेट्स) ↓` : `View More (+${remaining} Updates) ↓`;
       } else {
         examViewMoreWrap.style.display = 'none';
       }
 
-      if (autoSlideToIndex !== null) {
-        examCurrentSlide = Math.min(autoSlideToIndex, totalSlides - 1);
-      }
+      if (autoSlideToIndex !== null) examCurrentSlide = Math.min(autoSlideToIndex, totalSlides - 1);
       updateExamSlidePosition(totalSlides);
     }
 
-    // Prev / Next Arrows for Exam Slider
     examPrevBtn.addEventListener('click', () => {
-      const totalSlides = examSliderTrack.children.length;
-      if (examCurrentSlide > 0) {
-        examCurrentSlide--;
-        updateExamSlidePosition(totalSlides);
-      }
+      if (examCurrentSlide > 0) { examCurrentSlide--; updateExamSlidePosition(examSliderTrack.children.length); }
     });
-
     examNextBtn.addEventListener('click', () => {
-      const totalSlides = examSliderTrack.children.length;
-      if (examCurrentSlide < totalSlides - 1) {
-        examCurrentSlide++;
-        updateExamSlidePosition(totalSlides);
-      }
+      const total = examSliderTrack.children.length;
+      if (examCurrentSlide < total - 1) { examCurrentSlide++; updateExamSlidePosition(total); }
     });
 
-    // Mobile Touch Swipe for Exam Slider
-    let examTouchX = 0;
-    let examTouchY = 0;
+    let examTouchX = 0, examTouchY = 0;
     examSliderViewport.addEventListener('touchstart', (e) => {
       examTouchX = e.changedTouches[0].clientX;
       examTouchY = e.changedTouches[0].clientY;
     }, { passive: true });
-
     examSliderViewport.addEventListener('touchend', (e) => {
       const dx = e.changedTouches[0].clientX - examTouchX;
       const dy = e.changedTouches[0].clientY - examTouchY;
-      const totalSlides = examSliderTrack.children.length;
-      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) && totalSlides > 1) {
-        if (dx < 0 && examCurrentSlide < totalSlides - 1) {
-          examCurrentSlide++;
-          updateExamSlidePosition(totalSlides);
-        } else if (dx > 0 && examCurrentSlide > 0) {
-          examCurrentSlide--;
-          updateExamSlidePosition(totalSlides);
-        }
+      const total = examSliderTrack.children.length;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) && total > 1) {
+        if (dx < 0 && examCurrentSlide < total - 1) { examCurrentSlide++; updateExamSlidePosition(total); }
+        else if (dx > 0 && examCurrentSlide > 0) { examCurrentSlide--; updateExamSlidePosition(total); }
       }
     }, { passive: true });
 
-    // View More Button Click -> Loads next batch (+8 on Mobile, +12 on Laptop) & slides to new items
     examViewMoreBtn.addEventListener('click', () => {
       const prevSlides = examSliderTrack.children.length;
       examExpandedCount++;
       renderExamPortal(prevSlides);
     });
 
-    // Search & Category Filter Listeners
     examSearchInput.addEventListener('input', (e) => {
       examSearchQuery = e.target.value.trim();
-      examCurrentSlide = 0;
-      examExpandedCount = 0;
-      renderExamPortal();
+      examCurrentSlide = 0; examExpandedCount = 0; renderExamPortal();
     });
 
     document.querySelectorAll('.exam-filter-btn').forEach(btn => {
@@ -2951,21 +2587,20 @@
         document.querySelectorAll('.exam-filter-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         activeExamCategory = btn.getAttribute('data-cat');
-        examCurrentSlide = 0;
-        examExpandedCount = 0;
-        renderExamPortal();
+        examCurrentSlide = 0; examExpandedCount = 0; renderExamPortal();
       });
     });
 
-    // =========================================================================
-    // FULL-SCREEN DETAIL PAGE (OPENS WHEN ANY CARD IS CLICKED)
-    // =========================================================================
+    // Detail Page
     function renderDetailContent(item) {
       const isHi = currentLang === 'hi';
+      const countdown = getDeadlineBadgeInfo(item.lastDate, isHi);
+      const countdownPill = countdown
+        ? ` <span class="deadline-badge ${countdown.cls}" style="margin-left:6px; vertical-align:middle;">${escapeHtml(countdown.text)}</span>`
+        : '';
+
       const docsArray = (item.documents || 'Aadhaar Card, Passport Photo, Signature')
-        .split(/[,;\n]+/)
-        .map(d => d.trim())
-        .filter(Boolean);
+        .split(/[,;\n]+/).map(d => d.trim()).filter(Boolean);
 
       const waApplyMsg = encodeURIComponent(
         `Hello REAL CYBER CAFE! Mujhe "${item.name}" ke liye online form / registration karwana hai (₹100/form). Please process bata dijiye.`
@@ -2980,7 +2615,7 @@
 
       detailContent.innerHTML = `
         <div class="detail-hero-box">
-          <span class="exam-cat-badge">${escapeHtml(item.category || 'Form')}</span>
+          <span class="exam-cat-badge">${escapeHtml(item.category || 'Form')}</span>${countdownPill}
           <h1>${escapeHtml(item.name)}</h1>
           <p class="detail-short-note">${
             isHi
@@ -3018,9 +2653,7 @@
 
         <div class="detail-block">
           <h2>📄 ${isHi ? 'आवश्यक दस्तावेज़ (Required Documents)' : 'Required Documents'}</h2>
-          <ul class="detail-doc-list">
-            ${docsArray.map(doc => `<li>✔ ${escapeHtml(doc)}</li>`).join('')}
-          </ul>
+          <ul class="detail-doc-list">${docsArray.map(doc => `<li>✔ ${escapeHtml(doc)}</li>`).join('')}</ul>
         </div>
 
         <div class="detail-block">
@@ -3047,9 +2680,7 @@
       examDetailPage.setAttribute('aria-hidden', 'false');
       examDetailPage.scrollTop = 0;
       document.body.classList.add('detail-open');
-      if (pushHistory) {
-        history.pushState({ detailId: item.id }, '', `#update-${item.id}`);
-      }
+      if (pushHistory) history.pushState({ detailId: item.id }, '', `#update-${item.id}`);
     }
 
     function closeExamDetailPage(fromPopState = false) {
@@ -3058,9 +2689,7 @@
       examDetailPage.setAttribute('aria-hidden', 'true');
       document.body.classList.remove('detail-open');
       activeDetailItem = null;
-      if (!fromPopState && window.location.hash.startsWith('#update-')) {
-        history.back();
-      }
+      if (!fromPopState && window.location.hash.startsWith('#update-')) history.back();
     }
 
     detailBackBtn.addEventListener('click', () => closeExamDetailPage(false));
@@ -3073,14 +2702,10 @@
         closeExamDetailPage(true);
       }
     });
-
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && examDetailPage.classList.contains('open')) {
-        closeExamDetailPage(false);
-      }
+      if (e.key === 'Escape' && examDetailPage.classList.contains('open')) closeExamDetailPage(false);
     });
 
-    // Header-Aware Google Sheet CSV Loader (Supports both old 5-column & new 10-column sheets)
     async function loadExamsFromGoogleSheet() {
       if (!CYBER_EXAMS_SHEET_CSV_URL) return;
       try {
@@ -3096,16 +2721,16 @@
           return idx !== -1 ? idx : fallbackIdx;
         };
 
-        const idxName = findCol(['exam name', 'name', 'title', 'yojna'], 0);
-        const idxCat  = findCol(['category', 'type'], 1);
-        const idxElig = findCol(['eligib', 'qualif', 'patrata'], -1);
-        const idxDate = findCol(['last date', 'deadline', 'date'], 2);
-        const idxDocs = findCol(['document', 'doc'], -1);
+        const idxName  = findCol(['exam name', 'name', 'title', 'yojna'], 0);
+        const idxCat   = findCol(['category', 'type'], 1);
+        const idxElig  = findCol(['eligib', 'qualif', 'patrata'], -1);
+        const idxDate  = findCol(['last date', 'deadline', 'date'], 2);
+        const idxDocs  = findCol(['document', 'doc'], -1);
         const idxStart = findCol(['start'], -1);
-        const idxAge  = findCol(['age'], -1);
-        const idxFees = findCol(['fee', 'charge'], -1);
-        const idxFull = findCol(['full detail', 'detail', 'description', 'benefit'], 3);
-        const idxLink = findCol(['link', 'url', 'website'], -1);
+        const idxAge   = findCol(['age'], -1);
+        const idxFees  = findCol(['fee', 'charge'], -1);
+        const idxFull  = findCol(['full detail', 'detail', 'description', 'benefit'], 3);
+        const idxLink  = findCol(['link', 'url', 'website'], -1);
 
         const loaded = [];
         allLines.slice(1).forEach(line => {
@@ -3131,8 +2756,7 @@
 
         if (loaded.length > 0) {
           examItems = loaded;
-          examCurrentSlide = 0;
-          examExpandedCount = 0;
+          examCurrentSlide = 0; examExpandedCount = 0;
           renderExamPortal();
           checkInitialHashOpen();
         }
@@ -3154,7 +2778,558 @@
     loadExamsFromGoogleSheet();
 
     // =========================================================================
-    // 5. AUTO-PLAY + SWIPEABLE CAMPUS SLIDER
+    // 5. STUDENT TOOLS: CUSTOM FOCUS TIMER + STOPWATCH
+    // =========================================================================
+    const tabTimerBtn = document.getElementById('tabTimerBtn');
+    const tabStopwatchBtn = document.getElementById('tabStopwatchBtn');
+    const timerPanel = document.getElementById('timerPanel');
+    const stopwatchPanel = document.getElementById('stopwatchPanel');
+
+    tabTimerBtn.addEventListener('click', () => {
+      tabTimerBtn.classList.add('active');
+      tabStopwatchBtn.classList.remove('active');
+      timerPanel.style.display = 'block';
+      stopwatchPanel.style.display = 'none';
+    });
+
+    tabStopwatchBtn.addEventListener('click', () => {
+      tabStopwatchBtn.classList.add('active');
+      tabTimerBtn.classList.remove('active');
+      stopwatchPanel.style.display = 'block';
+      timerPanel.style.display = 'none';
+    });
+
+    // Focus Timer State
+    const timerDisplay = document.getElementById('timerDisplay');
+    const timerStatusText = document.getElementById('timerStatusText');
+    const timerProgressFill = document.getElementById('timerProgressFill');
+    const timerStartBtn = document.getElementById('timerStartBtn');
+    const timerResetBtn = document.getElementById('timerResetBtn');
+    const timerMuteBtn = document.getElementById('timerMuteBtn');
+    const customHours = document.getElementById('customHours');
+    const customMinutes = document.getElementById('customMinutes');
+    const customSeconds = document.getElementById('customSeconds');
+    const setCustomTimeBtn = document.getElementById('setCustomTimeBtn');
+    const todaySessionsCountEl = document.getElementById('todaySessionsCount');
+    const todayFocusMinsEl = document.getElementById('todayFocusMins');
+
+    let timerTotalMs = 50 * 60 * 1000;
+    let timerRemainingMs = timerTotalMs;
+    let timerRunning = false;
+    let timerEndTime = 0;
+    let timerInterval = null;
+    let timerMuted = false;
+    let audioCtx = null;
+
+    function getTodayKey() {
+      const d = new Date();
+      return `vp_focus_${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+
+    function loadFocusStats() {
+      try {
+        const raw = localStorage.getItem(getTodayKey());
+        const data = raw ? JSON.parse(raw) : { sessions: 0, seconds: 0 };
+        todaySessionsCountEl.textContent = data.sessions || 0;
+        const mins = Math.round((data.seconds || 0) / 60);
+        todayFocusMinsEl.textContent = mins >= 60
+          ? `${Math.floor(mins / 60)}h ${mins % 60}m`
+          : `${mins}m`;
+      } catch (e) {}
+    }
+
+    function recordFocusSession(durationSec) {
+      try {
+        const raw = localStorage.getItem(getTodayKey());
+        const data = raw ? JSON.parse(raw) : { sessions: 0, seconds: 0 };
+        data.sessions += 1;
+        data.seconds += Math.max(1, Math.round(durationSec));
+        localStorage.setItem(getTodayKey(), JSON.stringify(data));
+      } catch (e) {}
+      loadFocusStats();
+    }
+
+    function playFinishBell() {
+      if (timerMuted) return;
+      try {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        if (!audioCtx) audioCtx = new Ctx();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        [523.25, 659.25, 783.99].forEach((freq, i) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now + i * 0.22);
+          gain.gain.setValueAtTime(0.001, now + i * 0.22);
+          gain.gain.exponentialRampToValueAtTime(0.18, now + i * 0.22 + 0.04);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.22 + 0.55);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now + i * 0.22);
+          osc.stop(now + i * 0.22 + 0.6);
+        });
+      } catch (e) {}
+    }
+
+    function formatTimerMs(ms) {
+      const totalSec = Math.max(0, Math.ceil(ms / 1000));
+      const hrs = Math.floor(totalSec / 3600);
+      const mins = Math.floor((totalSec % 3600) / 60);
+      const secs = totalSec % 60;
+      const p = n => String(n).padStart(2, '0');
+      return hrs > 0 ? `${p(hrs)}:${p(mins)}:${p(secs)}` : `${p(mins)}:${p(secs)}`;
+    }
+
+    function updateTimerUI() {
+      const txt = formatTimerMs(timerRemainingMs);
+      timerDisplay.textContent = txt;
+      const pct = timerTotalMs > 0 ? Math.max(0, Math.min(100, (timerRemainingMs / timerTotalMs) * 100)) : 0;
+      timerProgressFill.style.width = pct + '%';
+      if (timerRunning) {
+        document.title = `(${txt}) Vidyapeeth Library`;
+      } else {
+        document.title = BASE_PAGE_TITLE;
+      }
+    }
+
+    function updateToolDynamicLabels() {
+      const isHi = currentLang === 'hi';
+      if (timerRunning) {
+        timerStartBtn.textContent = isHi ? '⏸ रोकें' : '⏸ Pause';
+        timerStatusText.textContent = isHi ? 'फोकस सेशन चल रहा है...' : 'Focus session running...';
+        timerStatusText.classList.remove('done');
+      } else if (timerRemainingMs === 0) {
+        timerStartBtn.textContent = isHi ? '▶ शुरू करें' : '▶ Start';
+        timerStatusText.textContent = isHi ? '🎉 सेशन पूरा हुआ! छोटा ब्रेक लें।' : '🎉 Session complete! Take a short break.';
+        timerStatusText.classList.add('done');
+      } else if (timerRemainingMs < timerTotalMs) {
+        timerStartBtn.textContent = isHi ? '▶ जारी रखें' : '▶ Resume';
+        timerStatusText.textContent = isHi ? 'रोका गया' : 'Paused';
+        timerStatusText.classList.remove('done');
+      } else {
+        timerStartBtn.textContent = isHi ? '▶ शुरू करें' : '▶ Start';
+        timerStatusText.textContent = isHi ? 'पढ़ाई के लिए तैयार' : 'Ready to focus';
+        timerStatusText.classList.remove('done');
+      }
+
+      if (swRunning) {
+        swStartBtn.textContent = isHi ? '⏸ रोकें' : '⏸ Pause';
+        swStatusText.textContent = isHi ? 'स्टॉपवॉच चल रही है...' : 'Stopwatch running...';
+      } else if (swAccumulated > 0) {
+        swStartBtn.textContent = isHi ? '▶ जारी रखें' : '▶ Resume';
+        swStatusText.textContent = isHi ? 'रोका गया' : 'Paused';
+      } else {
+        swStartBtn.textContent = isHi ? '▶ शुरू करें' : '▶ Start';
+        swStatusText.textContent = isHi ? 'मॉक टेस्ट और पढ़ाई का समय मापें' : 'Track mock tests & study hours';
+      }
+    }
+
+    function stopTimerLoop() {
+      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+      timerRunning = false;
+    }
+
+    function setTimerDuration(hrs, mins, secs) {
+      stopTimerLoop();
+      const totalSec = Math.max(1, (hrs * 3600) + (mins * 60) + secs);
+      timerTotalMs = totalSec * 1000;
+      timerRemainingMs = timerTotalMs;
+      customHours.value = Math.floor(totalSec / 3600);
+      customMinutes.value = Math.floor((totalSec % 3600) / 60);
+      customSeconds.value = totalSec % 60;
+      updateTimerUI();
+      updateToolDynamicLabels();
+    }
+
+    document.querySelectorAll('.preset-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.preset-chip').forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        const m = parseInt(chip.getAttribute('data-mins'), 10);
+        setTimerDuration(Math.floor(m / 60), m % 60, 0);
+      });
+    });
+
+    setCustomTimeBtn.addEventListener('click', () => {
+      const h = Math.max(0, Math.min(12, parseInt(customHours.value, 10) || 0));
+      const m = Math.max(0, Math.min(59, parseInt(customMinutes.value, 10) || 0));
+      const s = Math.max(0, Math.min(59, parseInt(customSeconds.value, 10) || 0));
+      if (h === 0 && m === 0 && s === 0) {
+        setTimerDuration(0, 25, 0);
+      } else {
+        document.querySelectorAll('.preset-chip').forEach(c => c.classList.remove('active'));
+        setTimerDuration(h, m, s);
+      }
+    });
+
+    timerStartBtn.addEventListener('click', () => {
+      if (timerRunning) {
+        timerRemainingMs = Math.max(0, timerEndTime - Date.now());
+        stopTimerLoop();
+        updateTimerUI();
+        updateToolDynamicLabels();
+        return;
+      }
+      if (timerRemainingMs <= 0) timerRemainingMs = timerTotalMs;
+      try {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx && !audioCtx) audioCtx = new Ctx();
+        if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+      } catch (e) {}
+
+      timerRunning = true;
+      timerEndTime = Date.now() + timerRemainingMs;
+      updateToolDynamicLabels();
+      updateTimerUI();
+
+      timerInterval = setInterval(() => {
+        timerRemainingMs = timerEndTime - Date.now();
+        if (timerRemainingMs <= 0) {
+          timerRemainingMs = 0;
+          stopTimerLoop();
+          recordFocusSession(timerTotalMs / 1000);
+          playFinishBell();
+          updateTimerUI();
+          updateToolDynamicLabels();
+        } else {
+          updateTimerUI();
+        }
+      }, 250);
+    });
+
+    timerResetBtn.addEventListener('click', () => {
+      stopTimerLoop();
+      timerRemainingMs = timerTotalMs;
+      updateTimerUI();
+      updateToolDynamicLabels();
+    });
+
+    timerMuteBtn.addEventListener('click', () => {
+      timerMuted = !timerMuted;
+      timerMuteBtn.textContent = timerMuted ? '🔇' : '🔔';
+    });
+
+    loadFocusStats();
+    updateTimerUI();
+
+    // Stopwatch State
+    const swDisplay = document.getElementById('swDisplay');
+    const swStatusText = document.getElementById('swStatusText');
+    const swStartBtn = document.getElementById('swStartBtn');
+    const swLapBtn = document.getElementById('swLapBtn');
+    const swResetBtn = document.getElementById('swResetBtn');
+    const swLapList = document.getElementById('swLapList');
+
+    let swRunning = false;
+    let swStartTime = 0;
+    let swAccumulated = 0;
+    let swInterval = null;
+    let swLaps = [];
+
+    function formatSwMs(ms) {
+      const totalCs = Math.floor(ms / 10);
+      const cs = totalCs % 100;
+      const totalSec = Math.floor(totalCs / 100);
+      const secs = totalSec % 60;
+      const totalMin = Math.floor(totalSec / 60);
+      const mins = totalMin % 60;
+      const hrs = Math.floor(totalMin / 60);
+      const p = n => String(n).padStart(2, '0');
+      return hrs > 0
+        ? `${p(hrs)}:${p(mins)}:${p(secs)}.${p(cs)}`
+        : `${p(mins)}:${p(secs)}.${p(cs)}`;
+    }
+
+    function getCurrentSwMs() {
+      return swRunning ? swAccumulated + (Date.now() - swStartTime) : swAccumulated;
+    }
+
+    swStartBtn.addEventListener('click', () => {
+      if (swRunning) {
+        swAccumulated += Date.now() - swStartTime;
+        swRunning = false;
+        clearInterval(swInterval);
+        swInterval = null;
+        swLapBtn.disabled = true;
+      } else {
+        swStartTime = Date.now();
+        swRunning = true;
+        swLapBtn.disabled = false;
+        swInterval = setInterval(() => {
+          swDisplay.textContent = formatSwMs(getCurrentSwMs());
+        }, 40);
+      }
+      updateToolDynamicLabels();
+    });
+
+    swLapBtn.addEventListener('click', () => {
+      if (!swRunning) return;
+      const total = getCurrentSwMs();
+      const prevTotal = swLaps.length ? swLaps[0].total : 0;
+      swLaps.unshift({ num: swLaps.length + 1, split: total - prevTotal, total });
+      swLapList.innerHTML = swLaps.map(lap => `
+        <div class="sw-lap-item">
+          <strong>Lap #${lap.num}</strong>
+          <span>+${formatSwMs(lap.split)}</span>
+          <strong>${formatSwMs(lap.total)}</strong>
+        </div>
+      `).join('');
+    });
+
+    swResetBtn.addEventListener('click', () => {
+      swRunning = false;
+      clearInterval(swInterval);
+      swInterval = null;
+      swAccumulated = 0;
+      swLaps = [];
+      swDisplay.textContent = '00:00.00';
+      swLapList.innerHTML = '';
+      swLapBtn.disabled = true;
+      updateToolDynamicLabels();
+    });
+
+    // =========================================================================
+    // 6. PHOTO & SIGNATURE RESIZER (100% BROWSER-SIDE CANVAS)
+    // =========================================================================
+    const resizerPreset = document.getElementById('resizerPreset');
+    const resizerFileInput = document.getElementById('resizerFileInput');
+    const resizerDropZone = document.getElementById('resizerDropZone');
+    const resizerDropTitle = document.getElementById('resizerDropTitle');
+    const resizerWidth = document.getElementById('resizerWidth');
+    const resizerHeight = document.getElementById('resizerHeight');
+    const resizerMaxKb = document.getElementById('resizerMaxKb');
+    const resizerFitMode = document.getElementById('resizerFitMode');
+    const resizerAddStamp = document.getElementById('resizerAddStamp');
+    const stampFieldsWrap = document.getElementById('stampFieldsWrap');
+    const stampNameInput = document.getElementById('stampNameInput');
+    const stampDateInput = document.getElementById('stampDateInput');
+    const resizerRunBtn = document.getElementById('resizerRunBtn');
+    const resizerResetBtn = document.getElementById('resizerResetBtn');
+    const resizerStatus = document.getElementById('resizerStatus');
+    const resizerResultBox = document.getElementById('resizerResultBox');
+    const resizerPreviewImg = document.getElementById('resizerPreviewImg');
+    const resizerMetaText = document.getElementById('resizerMetaText');
+    const resizerDownloadBtn = document.getElementById('resizerDownloadBtn');
+
+    let loadedImage = null;
+    let loadedFileName = 'photo';
+    let lastOutputBlobUrl = null;
+
+    // Default today's date in DD/MM/YYYY for photo stamp
+    (function fillDefaultStampDate() {
+      const now = new Date();
+      stampDateInput.value = `${String(now.getDate()).padStart(2, '0')}/${String(now.getMonth() + 1).padStart(2, '0')}/${now.getFullYear()}`;
+    })();
+
+    const RESIZER_PRESETS = {
+      ssc_photo:  { w: 350, h: 450, kb: 50,  fit: 'cover' },
+      signature:  { w: 280, h: 120, kb: 20,  fit: 'contain' },
+      upsc_photo: { w: 550, h: 550, kb: 200, fit: 'cover' }
+    };
+
+    resizerPreset.addEventListener('change', () => {
+      const cfg = RESIZER_PRESETS[resizerPreset.value];
+      if (cfg) {
+        resizerWidth.value = cfg.w;
+        resizerHeight.value = cfg.h;
+        resizerMaxKb.value = cfg.kb;
+        resizerFitMode.value = cfg.fit;
+        if (resizerPreset.value === 'signature') {
+          resizerAddStamp.checked = false;
+          stampFieldsWrap.classList.remove('open');
+        }
+      }
+      if (loadedImage) runImageResize();
+    });
+
+    resizerAddStamp.addEventListener('change', () => {
+      stampFieldsWrap.classList.toggle('open', resizerAddStamp.checked);
+    });
+
+    function setResizerMsg(msg, type = '') {
+      resizerStatus.textContent = msg;
+      resizerStatus.className = 'resizer-status' + (type ? ' ' + type : '');
+    }
+
+    resizerFileInput.addEventListener('change', () => {
+      const file = resizerFileInput.files[0];
+      if (!file) return;
+      loadedFileName = (file.name || 'image').replace(/\.[^.]+$/, '');
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          loadedImage = img;
+          resizerDropZone.classList.add('has-file');
+          const origKb = (file.size / 1024).toFixed(1);
+          resizerDropTitle.textContent = `✅ ${file.name} (${origKb} KB)`;
+          runImageResize();
+        };
+        img.onerror = () => setResizerMsg(currentLang === 'hi' ? 'फोटो लोड नहीं हो सकी।' : 'Could not read image file.', 'error');
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    function canvasToJpegBlob(canvas, quality) {
+      return new Promise(resolve => canvas.toBlob(blob => resolve(blob), 'image/jpeg', quality));
+    }
+
+    async function runImageResize() {
+      const isHi = currentLang === 'hi';
+      if (!loadedImage) {
+        setResizerMsg(isHi ? 'पहले कोई फोटो या सिग्नेचर चुनें।' : 'Please choose a photo or signature first.', 'error');
+        return;
+      }
+
+      const targetW = Math.max(50, Math.min(2000, parseInt(resizerWidth.value, 10) || 350));
+      const targetH = Math.max(30, Math.min(2000, parseInt(resizerHeight.value, 10) || 450));
+      const maxBytes = Math.max(5, Math.min(2000, parseInt(resizerMaxKb.value, 10) || 50)) * 1024;
+      const fitMode = resizerFitMode.value;
+      const addStamp = resizerAddStamp.checked && (stampNameInput.value.trim() || stampDateInput.value.trim());
+
+      setResizerMsg(isHi ? 'प्रोसेस हो रहा है...' : 'Compressing image...');
+
+      const drawToCanvas = (w, h) => {
+        const canvas = document.createElement('canvas');
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, w, h);
+
+        const stripH = addStamp ? Math.max(32, Math.round(h * 0.16)) : 0;
+        const drawH = h - stripH;
+
+        const imgRatio = loadedImage.width / loadedImage.height;
+        const boxRatio = w / drawH;
+
+        if (fitMode === 'cover') {
+          let sx = 0, sy = 0, sw = loadedImage.width, sh = loadedImage.height;
+          if (imgRatio > boxRatio) {
+            sw = loadedImage.height * boxRatio;
+            sx = (loadedImage.width - sw) / 2;
+          } else {
+            sh = loadedImage.width / boxRatio;
+            sy = (loadedImage.height - sh) / 2;
+          }
+          ctx.drawImage(loadedImage, sx, sy, sw, sh, 0, 0, w, drawH);
+        } else {
+          let dw = w, dh = drawH, dx = 0, dy = 0;
+          if (imgRatio > boxRatio) {
+            dh = w / imgRatio;
+            dy = (drawH - dh) / 2;
+          } else {
+            dw = drawH * imgRatio;
+            dx = (w - dw) / 2;
+          }
+          ctx.drawImage(loadedImage, 0, 0, loadedImage.width, loadedImage.height, dx, dy, dw, dh);
+        }
+
+        if (addStamp) {
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, drawH, w, stripH);
+          ctx.strokeStyle = '#cbd5e1';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(0, drawH);
+          ctx.lineTo(w, drawH);
+          ctx.stroke();
+
+          ctx.fillStyle = '#0f172a';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          const nameTxt = stampNameInput.value.trim().toUpperCase();
+          const dateTxt = stampDateInput.value.trim();
+
+          if (nameTxt && dateTxt) {
+            const fSize = Math.max(10, Math.round(stripH * 0.3));
+            ctx.font = `700 ${fSize}px Arial, sans-serif`;
+            ctx.fillText(nameTxt, w / 2, drawH + stripH * 0.34, w - 12);
+            ctx.font = `600 ${Math.max(9, fSize - 2)}px Arial, sans-serif`;
+            ctx.fillText(`DOP: ${dateTxt}`, w / 2, drawH + stripH * 0.72, w - 12);
+          } else {
+            const single = nameTxt || `DOP: ${dateTxt}`;
+            const fSize = Math.max(11, Math.round(stripH * 0.36));
+            ctx.font = `700 ${fSize}px Arial, sans-serif`;
+            ctx.fillText(single, w / 2, drawH + stripH * 0.52, w - 12);
+          }
+        }
+        return canvas;
+      };
+
+      let curW = targetW;
+      let curH = targetH;
+      let bestBlob = null;
+
+      for (let attempt = 0; attempt < 4; attempt++) {
+        const canvas = drawToCanvas(curW, curH);
+        let low = 0.12, high = 0.95;
+        bestBlob = await canvasToJpegBlob(canvas, high);
+        if (bestBlob && bestBlob.size > maxBytes) {
+          let fitBlob = null;
+          for (let i = 0; i < 7; i++) {
+            const mid = (low + high) / 2;
+            const testBlob = await canvasToJpegBlob(canvas, mid);
+            if (testBlob && testBlob.size <= maxBytes) {
+              fitBlob = testBlob;
+              low = mid;
+            } else {
+              high = mid;
+            }
+          }
+          if (fitBlob) {
+            bestBlob = fitBlob;
+            break;
+          }
+          bestBlob = await canvasToJpegBlob(canvas, 0.12);
+          if (bestBlob && bestBlob.size <= maxBytes) break;
+          curW = Math.max(50, Math.round(curW * 0.85));
+          curH = Math.max(30, Math.round(curH * 0.85));
+        } else {
+          break;
+        }
+      }
+
+      if (!bestBlob) {
+        setResizerMsg(isHi ? 'रिसाइज़ करने में समस्या आई।' : 'Failed to compress image.', 'error');
+        return;
+      }
+
+      if (lastOutputBlobUrl) URL.revokeObjectURL(lastOutputBlobUrl);
+      lastOutputBlobUrl = URL.createObjectURL(bestBlob);
+
+      const outKb = (bestBlob.size / 1024).toFixed(1);
+      resizerPreviewImg.src = lastOutputBlobUrl;
+      resizerMetaText.textContent = `${curW}×${curH} px • ${outKb} KB (JPG)`;
+      resizerDownloadBtn.href = lastOutputBlobUrl;
+      resizerDownloadBtn.download = `${loadedFileName}-${curW}x${curH}.jpg`;
+      resizerResultBox.classList.add('show');
+
+      if (bestBlob.size <= maxBytes) {
+        setResizerMsg(isHi ? `✅ तैयार! फाइल साइज़: ${outKb} KB` : `✅ Ready! Final size: ${outKb} KB`, 'ok');
+      } else {
+        setResizerMsg(isHi ? `लगभग तैयार (${outKb} KB) — थोड़ा कम डायमेंशन चुनकर फिर से आज़माएं।` : `Closest size reached (${outKb} KB). Try smaller dimensions for exact KB.`, '');
+      }
+    }
+
+    resizerRunBtn.addEventListener('click', runImageResize);
+    resizerResetBtn.addEventListener('click', () => {
+      loadedImage = null;
+      resizerFileInput.value = '';
+      if (lastOutputBlobUrl) { URL.revokeObjectURL(lastOutputBlobUrl); lastOutputBlobUrl = null; }
+      resizerDropZone.classList.remove('has-file');
+      resizerDropTitle.textContent = currentLang === 'hi'
+        ? '📤 फोटो या सिग्नेचर चुनें (JPG / PNG / WebP)'
+        : '📤 Choose Photo or Signature (JPG / PNG / WebP)';
+      resizerResultBox.classList.remove('show');
+      setResizerMsg('');
+    });
+
+    // =========================================================================
+    // 7. AUTO-PLAY + SWIPEABLE CAMPUS SLIDER
     // =========================================================================
     const sliderStage = document.getElementById('sliderStage');
     const sliderTrack = document.getElementById('sliderTrack');
@@ -3179,18 +3354,13 @@
     }
 
     function stopAutoSlide() {
-      if (autoTimer) {
-        clearInterval(autoTimer);
-        autoTimer = null;
-      }
+      if (autoTimer) { clearInterval(autoTimer); autoTimer = null; }
       resetProgressBar(false);
     }
 
     function startAutoSlide() {
       stopAutoSlide();
-      if (!autoPlayEnabled || isHovered || isTouching || lightbox.classList.contains('open') || document.hidden) {
-        return;
-      }
+      if (!autoPlayEnabled || isHovered || isTouching || lightbox.classList.contains('open') || document.hidden) return;
       resetProgressBar(true);
       autoTimer = setInterval(() => {
         goToSlide(currentSlide + 1, false);
@@ -3199,17 +3369,14 @@
     }
 
     function updateAutoplayLabel() {
-      if (autoPlayEnabled) {
-        autoplayToggle.textContent = currentLang === 'hi' ? '⏸ ऑटो' : '⏸ Auto';
-      } else {
-        autoplayToggle.textContent = currentLang === 'hi' ? '▶ चलाएं' : '▶ Play';
-      }
+      autoplayToggle.textContent = autoPlayEnabled
+        ? (currentLang === 'hi' ? '⏸ ऑटो' : '⏸ Auto')
+        : (currentLang === 'hi' ? '▶ चलाएं' : '▶ Play');
     }
 
     function buildSlider() {
       sliderTrack.innerHTML = '';
       sliderDots.innerHTML = '';
-
       CAMPUS_SLIDES.forEach((s, idx) => {
         const slideEl = document.createElement('div');
         slideEl.className = 'slide-card';
@@ -3240,7 +3407,6 @@
         dot.addEventListener('click', () => goToSlide(idx, true));
         sliderDots.appendChild(dot);
       });
-
       updateSlideUI();
       updateAutoplayLabel();
       startAutoSlide();
@@ -3249,15 +3415,11 @@
     function updateSlideUI() {
       sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
       slideCounter.textContent = `${currentSlide + 1} / ${CAMPUS_SLIDES.length}`;
-
       const active = CAMPUS_SLIDES[currentSlide];
       slideCat.textContent = currentLang === 'hi' ? active.catHi : active.catEn;
       slideTitle.textContent = currentLang === 'hi' ? active.titleHi : active.titleEn;
       slideDesc.textContent = currentLang === 'hi' ? active.descHi : active.descEn;
-
-      document.querySelectorAll('.slider-dot').forEach((d, i) => {
-        d.classList.toggle('active', i === currentSlide);
-      });
+      document.querySelectorAll('.slider-dot').forEach((d, i) => d.classList.toggle('active', i === currentSlide));
     }
 
     function goToSlide(index, resetTimer = true) {
@@ -3267,76 +3429,49 @@
       if (resetTimer) startAutoSlide();
     }
 
-    document.getElementById('prevSlide').addEventListener('click', (e) => {
-      e.stopPropagation();
-      goToSlide(currentSlide - 1, true);
-    });
-
-    document.getElementById('nextSlide').addEventListener('click', (e) => {
-      e.stopPropagation();
-      goToSlide(currentSlide + 1, true);
-    });
-
+    document.getElementById('prevSlide').addEventListener('click', (e) => { e.stopPropagation(); goToSlide(currentSlide - 1, true); });
+    document.getElementById('nextSlide').addEventListener('click', (e) => { e.stopPropagation(); goToSlide(currentSlide + 1, true); });
     autoplayToggle.addEventListener('click', (e) => {
       e.stopPropagation();
       autoPlayEnabled = !autoPlayEnabled;
       updateAutoplayLabel();
-      if (autoPlayEnabled) startAutoSlide();
-      else stopAutoSlide();
+      if (autoPlayEnabled) startAutoSlide(); else stopAutoSlide();
     });
 
     sliderShell.addEventListener('mouseenter', () => { isHovered = true; stopAutoSlide(); });
     sliderShell.addEventListener('mouseleave', () => { isHovered = false; startAutoSlide(); });
 
-    let touchStartX = 0;
-    let touchStartY = 0;
+    let touchStartX = 0, touchStartY = 0;
     sliderStage.addEventListener('touchstart', (e) => {
-      isTouching = true;
-      stopAutoSlide();
+      isTouching = true; stopAutoSlide();
       touchStartX = e.changedTouches[0].clientX;
       touchStartY = e.changedTouches[0].clientY;
     }, { passive: true });
-
     sliderStage.addEventListener('touchend', (e) => {
       isTouching = false;
       const dx = e.changedTouches[0].clientX - touchStartX;
       const dy = e.changedTouches[0].clientY - touchStartY;
       if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
-        if (dx < 0) goToSlide(currentSlide + 1, true);
-        else goToSlide(currentSlide - 1, true);
-      } else {
-        startAutoSlide();
-      }
+        if (dx < 0) goToSlide(currentSlide + 1, true); else goToSlide(currentSlide - 1, true);
+      } else { startAutoSlide(); }
     }, { passive: true });
 
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) stopAutoSlide();
-      else startAutoSlide();
-    });
-
-    function closeLightbox() {
-      lightbox.classList.remove('open');
-      startAutoSlide();
-    }
-
+    document.addEventListener('visibilitychange', () => { if (document.hidden) stopAutoSlide(); else startAutoSlide(); });
+    function closeLightbox() { lightbox.classList.remove('open'); startAutoSlide(); }
     document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
-    lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox) closeLightbox();
-    });
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
 
     buildSlider();
 
     // =========================================================================
-    // 6. NAVIGATION, LANGUAGE TOGGLE, FAQ, RESIZE & WHATSAPP BOOKING
+    // 8. NAVIGATION, LANGUAGE TOGGLE, FAQ, RESIZE & WHATSAPP BOOKING
     // =========================================================================
     const menuBtn = document.getElementById('menuBtn');
     const navLinks = document.getElementById('navLinks');
     const shiftSelect = document.getElementById('shiftSelect');
 
     menuBtn.addEventListener('click', () => navLinks.classList.toggle('active'));
-    document.querySelectorAll('.nav-links a').forEach(link => {
-      link.addEventListener('click', () => navLinks.classList.remove('active'));
-    });
+    document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('active')));
 
     const langToggle = document.getElementById('langToggle');
     langToggle.addEventListener('click', () => {
@@ -3345,9 +3480,13 @@
       document.querySelectorAll('[data-en][data-hi]').forEach(el => {
         el.textContent = el.getAttribute('data-' + currentLang);
       });
+      document.querySelectorAll('[data-en-placeholder][data-hi-placeholder]').forEach(el => {
+        el.placeholder = el.getAttribute('data-' + currentLang + '-placeholder');
+      });
       updateSlideUI();
       updateAutoplayLabel();
       renderExamPortal();
+      updateToolDynamicLabels();
       if (activeDetailItem) renderDetailContent(activeDetailItem);
     });
 
@@ -3413,7 +3552,7 @@
     });
 
     // =========================================================================
-    // 7. CALM STUDY-VIBE 3D BACKGROUND (Clean, Soft & Non-Distracting)
+    // 9. CALM STUDY-VIBE 3D BACKGROUND
     // =========================================================================
     try {
       const isMobile = window.innerWidth < 768;
@@ -3437,54 +3576,21 @@
 
       function createCalmBook(coverHex) {
         const group = new THREE.Group();
-        const coverMat = new THREE.MeshStandardMaterial({
-          color: coverHex,
-          roughness: 0.65,
-          metalness: 0.08,
-          transparent: true,
-          opacity: isMobile ? 0.34 : 0.46
-        });
-        const pageMat = new THREE.MeshStandardMaterial({
-          color: 0xfaf5e8,
-          roughness: 0.9,
-          transparent: true,
-          opacity: isMobile ? 0.4 : 0.55
-        });
-
-        const pages = new THREE.Mesh(new THREE.BoxGeometry(1.3, 1.75, 0.24), pageMat);
-        group.add(pages);
-
+        const coverMat = new THREE.MeshStandardMaterial({ color: coverHex, roughness: 0.65, metalness: 0.08, transparent: true, opacity: isMobile ? 0.34 : 0.46 });
+        const pageMat = new THREE.MeshStandardMaterial({ color: 0xfaf5e8, roughness: 0.9, transparent: true, opacity: isMobile ? 0.4 : 0.55 });
+        group.add(new THREE.Mesh(new THREE.BoxGeometry(1.3, 1.75, 0.24), pageMat));
         const front = new THREE.Mesh(new THREE.BoxGeometry(1.36, 1.82, 0.04), coverMat);
-        front.position.z = 0.14;
-        group.add(front);
-
+        front.position.z = 0.14; group.add(front);
         const back = new THREE.Mesh(new THREE.BoxGeometry(1.36, 1.82, 0.04), coverMat);
-        back.position.z = -0.14;
-        group.add(back);
-
+        back.position.z = -0.14; group.add(back);
         const spine = new THREE.Mesh(new THREE.BoxGeometry(0.06, 1.82, 0.32), coverMat);
-        spine.position.x = -0.66;
-        group.add(spine);
-
+        spine.position.x = -0.66; group.add(spine);
         return group;
       }
 
       const studyPositions = isMobile
-        ? [
-            [-6.5,  6.5, -6],
-            [ 6.8,  4.2, -7],
-            [-6.2, -5.8, -6],
-            [ 6.4, -6.5, -7]
-          ]
-        : [
-            [-11.5,  5.5, -5],
-            [ 10.5,  5.2, -4],
-            [ 12.2, -1.8, -6],
-            [-10.8, -4.5, -5],
-            [  8.8, -6.2, -6],
-            [ -7.2,  7.0, -7]
-          ];
-
+        ? [[-6.5, 6.5, -6], [6.8, 4.2, -7], [-6.2, -5.8, -6], [6.4, -6.5, -7]]
+        : [[-11.5, 5.5, -5], [10.5, 5.2, -4], [12.2, -1.8, -6], [-10.8, -4.5, -5], [8.8, -6.2, -6], [-7.2, 7.0, -7]];
       const studyPalette = [0x1b365d, 0x8b5e34, 0xd97706, 0x334155];
       const books = [];
 
@@ -3494,33 +3600,20 @@
         b.rotation.set(0.35 + i * 0.2, 0.5 + i * 0.4, 0.15);
         const s = isMobile ? 0.72 : 0.92;
         b.scale.set(s, s, s);
-        b.userData = {
-          baseY: pos[1],
-          phase: i * 1.3,
-          rotSpeed: 0.0022 + (i % 3) * 0.0007
-        };
-        scene.add(b);
-        books.push(b);
+        b.userData = { baseY: pos[1], phase: i * 1.3, rotSpeed: 0.0022 + (i % 3) * 0.0007 };
+        scene.add(b); books.push(b);
       });
 
       const pCount = isMobile ? 45 : 110;
       const pArray = new Float32Array(pCount * 3);
       for (let i = 0; i < pCount * 3; i += 3) {
-        pArray[i]     = (Math.random() - 0.5) * 34;
+        pArray[i] = (Math.random() - 0.5) * 34;
         pArray[i + 1] = (Math.random() - 0.5) * 24;
         pArray[i + 2] = (Math.random() - 0.5) * 14 - 4;
       }
       const pGeo = new THREE.BufferGeometry();
       pGeo.setAttribute('position', new THREE.BufferAttribute(pArray, 3));
-      const dust = new THREE.Points(
-        pGeo,
-        new THREE.PointsMaterial({
-          size: 0.14,
-          color: 0xd97706,
-          transparent: true,
-          opacity: 0.28
-        })
-      );
+      const dust = new THREE.Points(pGeo, new THREE.PointsMaterial({ size: 0.14, color: 0xd97706, transparent: true, opacity: 0.28 }));
       scene.add(dust);
 
       let mouseX = 0, mouseY = 0, scrollY = 0;
@@ -3536,14 +3629,11 @@
       function animate() {
         requestAnimationFrame(animate);
         const t = clock.getElapsedTime();
-
         books.forEach(b => {
           b.rotation.y += b.userData.rotSpeed;
           b.position.y = b.userData.baseY + Math.sin(t * 0.7 + b.userData.phase) * 0.35;
         });
-
         dust.rotation.y = t * 0.012;
-
         camera.position.x += (mouseX * 1.1 - camera.position.x) * 0.03;
         camera.position.y += (-mouseY * 0.8 - scrollY * 0.002 - camera.position.y) * 0.03;
         camera.lookAt(0, -scrollY * 0.002, 0);
