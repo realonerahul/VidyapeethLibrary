@@ -1,4 +1,4 @@
-const CACHE_NAME = "vidyapeeth-v1";
+const CACHE_NAME = "vidyapeeth-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -6,8 +6,6 @@ const APP_SHELL = [
   "./js/config.js",
   "./js/utils.js",
   "./js/slider.js",
-  "./js/seat-map.js",
-  "./js/cyber-portal.js",
   "./js/tracker.js",
   "./js/resizer.js",
   "./js/pass-gen.js",
@@ -38,15 +36,6 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
 
-  // Always network-first for live Google Sheet CSV sync
-  if (url.hostname.includes("docs.google.com")) {
-    event.respondWith(
-      fetch(req).catch(() => caches.match(req))
-    );
-    return;
-  }
-
-  // Same-origin static assets: stale-while-revalidate
   if (url.origin === self.location.origin) {
     event.respondWith(
       caches.match(req).then((cached) => {

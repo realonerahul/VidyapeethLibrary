@@ -1,63 +1,13 @@
 // =========================================================================
-// App Bootstrap: Navigation, Live IST Shift Status, FAQ, Validation,
-// UPI Hook, Language Persistence & PWA Service Worker Registration
+// App Bootstrap: Navigation, FAQ, Booking Validation, Partner Portal Link,
+// Optional UPI Hook, Language Persistence & Service Worker
 // =========================================================================
 (function () {
   // 1. Dynamic copyright year
   const yr = document.getElementById("copyrightYear");
   if (yr) yr.textContent = String(new Date().getFullYear());
 
-  // 2. Live IST Shift Status
-  function formatMinsLeft(mins) {
-    const h = Math.floor(mins / 60);
-    const m = mins % 60;
-    if (h > 0 && m > 0) return `${h}h ${m}m`;
-    if (h > 0) return `${h}h`;
-    return `${m}m`;
-  }
-
-  function updateLiveShifts() {
-    const istMin = VP.getIstMinutes();
-    const shifts = window.VP_CONFIG.shifts;
-    const hi = VP.isHi();
-
-    let activeShift = null;
-    shifts.forEach((s) => {
-      const isNow = istMin >= s.startMin && istMin < s.endMin;
-      if (isNow) activeShift = s;
-      const pill = document.querySelector(`[data-shift-key="${s.key}"]`);
-      const badge = document.querySelector(`[data-shift-badge="${s.key}"]`);
-      if (pill) pill.classList.toggle("is-now", isNow);
-      if (badge) {
-        if (isNow) {
-          badge.textContent = hi ? `चालू • ${formatMinsLeft(s.endMin - istMin)} बाकी` : `Running • ${formatMinsLeft(s.endMin - istMin)} left`;
-        } else if (istMin < s.startMin) {
-          badge.textContent = hi ? "आगामी" : "Upcoming";
-        } else {
-          badge.textContent = hi ? "समाप्त" : "Ended";
-        }
-      }
-    });
-
-    const dot = document.getElementById("liveStatusDot");
-    const statusText = document.getElementById("liveStatusText");
-    if (dot && statusText) {
-      if (activeShift) {
-        dot.classList.remove("closed");
-        const left = formatMinsLeft(activeShift.endMin - istMin);
-        statusText.textContent = hi
-          ? `अभी खुला है • ${activeShift.labelHi} (${left} बाकी)`
-          : `Open now • ${activeShift.labelEn} (${left} left)`;
-      } else {
-        dot.classList.add("closed");
-        statusText.textContent = hi
-          ? "अभी बंद है • सुबह 07:30 बजे खुलता है"
-          : "Closed now • Opens at 07:30 AM IST";
-      }
-    }
-  }
-
-  // 3. Mobile navigation drawer
+  // 2. Mobile navigation drawer
   const menuBtn = document.getElementById("menuBtn");
   const navLinks = document.getElementById("navLinks");
   if (menuBtn && navLinks) {
@@ -77,7 +27,7 @@
     });
   }
 
-  // 4. Plan selection -> scroll to booking
+  // 3. Plan selection -> scroll to booking
   const shiftSelect = document.getElementById("shiftSelect");
   document.querySelectorAll(".select-plan-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -88,6 +38,33 @@
       setTimeout(() => document.getElementById("studentName")?.focus(), 420);
     });
   });
+
+  // 4. Separate Partner Portal (Exam Updates + REAL CYBER CAFE) Link
+  const partnerPortalBtn = document.getElementById("partnerPortalBtn");
+  const partnerWaBtn = document.getElementById("partnerWaBtn");
+  if (partnerPortalBtn) {
+    const portalUrl = (window.VP_CONFIG.cyberPortalUrl || "").trim();
+    if (portalUrl) {
+      partnerPortalBtn.href = portalUrl;
+      partnerPortalBtn.target = "_blank";
+      partnerPortalBtn.rel = "noopener";
+    } else {
+      partnerPortalBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        VP.showToast(
+          VP.isHi()
+            ? "अलग एग्जाम व फॉर्म पोर्टल वेबसाइट जल्द आ रही है — तब तक व्हाट्सएप पर संपर्क करें।"
+            : "Dedicated Exam & Form Portal website is launching soon — message on WhatsApp meanwhile."
+        );
+      });
+    }
+  }
+  if (partnerWaBtn) {
+    const num = window.VP_CONFIG.cyberWhatsappNumber || window.VP_CONFIG.whatsappNumber;
+    partnerWaBtn.href = `https://wa.me/${num}?text=${encodeURIComponent(
+      "Hello REAL CYBER CAFE! Mujhe online exam form / yojna registration ke bare mein jankari chahiye."
+    )}`;
+  }
 
   // 5. FAQ Accordion
   document.querySelectorAll(".faq-q").forEach((btn) => {
@@ -124,11 +101,10 @@
       if (!ok) return;
 
       const exam = document.getElementById("examPrep").value.trim() || "Not specified";
-      const seat = document.getElementById("preferredSeat").value.trim() || "Any available";
       const plan = shiftSelect.value;
 
       VP.openWhatsApp(
-        `Hello Vidyapeeth Digital Library!\nName: ${name}\nPhone: ${phone}\nPreparing For: ${exam}\nPreferred Seat: ${seat}\nSelected Plan: ${plan}\nPlease confirm admission details and seat availability.`
+        `Hello Vidyapeeth Digital Library!\nName: ${name}\nPhone: ${phone}\nPreparing For: ${exam}\nSelected Plan: ${plan}\nPlease confirm admission details and seat availability.`
       );
     });
   }
@@ -157,14 +133,11 @@
       VP.setLang(VP.isHi() ? "en" : "hi");
     });
   }
-  VP.onLangChange(updateLiveShifts);
 
   const savedLang = VP.readStorage("vp_lang", "en");
   VP.setLang(savedLang === "hi" ? "hi" : "en");
-  updateLiveShifts();
-  setInterval(updateLiveShifts, 60000);
 
-  // 9. Register PWA Service Worker (for offline Study Tools)
+  // 9. Register PWA Service Worker
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js").catch(() => {});
   }

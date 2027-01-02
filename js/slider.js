@@ -62,8 +62,15 @@
       : (VP.isHi() ? "चलाएं" : "Play");
   }
 
-  function updateUI() {
-    track.style.transform = `translateX(-${current * 100}%)`;
+  function updateUI(instant = false) {
+    if (instant) {
+      track.style.transition = "none";
+      track.style.transform = `translateX(-${current * 100}%)`;
+      void track.offsetWidth;
+      track.style.transition = "";
+    } else {
+      track.style.transform = `translateX(-${current * 100}%)`;
+    }
     counter.textContent = `${current + 1} / ${slides.length}`;
     const s = slides[current];
     catEl.textContent = VP.isHi() ? s.catHi : s.catEn;
@@ -74,8 +81,11 @@
   }
 
   function goTo(idx, resetTimer = true) {
+    const prev = current;
     current = (idx + slides.length) % slides.length;
-    updateUI();
+    // Avoid sweeping backward across 6 slides when wrapping from last->first or first->last
+    const isWrap = Math.abs(current - prev) > 1 && !(prev === 0 && current === 0);
+    updateUI(isWrap);
     if (resetTimer) startAuto();
   }
 
@@ -89,7 +99,7 @@
 
   function openLightbox(idx) {
     current = idx;
-    updateUI();
+    updateUI(true);
     showLightboxSlide(idx);
     lightbox.classList.add("open");
     document.body.classList.add("modal-open");
@@ -157,7 +167,7 @@
       thumbs.appendChild(thumb);
     });
 
-    updateUI();
+    updateUI(true);
     updateAutoBtn();
     startAuto();
   }
@@ -207,6 +217,6 @@
     if (document.hidden) stopAuto(); else startAuto();
   });
 
-  VP.onLangChange(() => { updateUI(); updateAutoBtn(); });
+  VP.onLangChange(() => { updateUI(true); updateAutoBtn(); });
   build();
 })();

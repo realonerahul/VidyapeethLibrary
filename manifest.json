@@ -1,7 +1,7 @@
 {
   "name": "Vidyapeeth Digital Library",
   "short_name": "Vidyapeeth",
-  "description": "AC self-study library in Trimurtipuram, Jhunsi, Prayagraj with Study Tracker, Focus Timer, Photo/PDF Resizer & REAL CYBER CAFE exam form desk.",
+  "description": "Air-conditioned self-study library in Trimurtipuram, Jhunsi, Prayagraj with offline Study Planner, Custom Timer, and Photo/PDF Resizer.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

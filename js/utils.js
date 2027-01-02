@@ -1,5 +1,5 @@
 // =========================================================================
-// Shared Utilities & Reactive State Helpers
+// Shared Utilities & Bilingual i18n Helpers
 // =========================================================================
 window.VP = {
   lang: "en",
@@ -18,8 +18,8 @@ window.VP = {
     this.writeStorage("vp_lang", this.lang);
     document.documentElement.lang = this.lang;
     document.title = this.isHi()
-      ? "विद्यापीठ डिजिटल लाइब्रेरी | AC सेल्फ-स्टडी ज़ोन व REAL CYBER CAFE, झूंसी प्रयागराज"
-      : "Vidyapeeth Digital Library | AC Self-Study Zone & REAL CYBER CAFE, Jhunsi Prayagraj";
+      ? "विद्यापीठ डिजिटल लाइब्रेरी | AC सेल्फ-स्टडी लाइब्रेरी, झूंसी प्रयागराज"
+      : "Vidyapeeth Digital Library | AC Self-Study Library, Jhunsi Prayagraj";
 
     document.querySelectorAll("[data-en][data-hi]").forEach((el) => {
       const val = el.getAttribute("data-" + this.lang);
@@ -62,21 +62,13 @@ window.VP = {
     try {
       localStorage.setItem(key, typeof val === "string" ? val : JSON.stringify(val));
     } catch {
-      // Ignore quota errors in private browsing
+      // Ignore storage quota / private mode errors
     }
   },
 
   getTodayIso() {
     const d = new Date();
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-  },
-
-  getIstMinutes() {
-    // Convert current UTC time to IST (UTC+05:30) reliably regardless of viewer timezone
-    const now = new Date();
-    const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
-    const ist = new Date(utcMs + 330 * 60000);
-    return ist.getHours() * 60 + ist.getMinutes();
   },
 
   toastTimer: null,
@@ -86,46 +78,12 @@ window.VP = {
     el.textContent = msg;
     el.classList.add("show");
     clearTimeout(this.toastTimer);
-    this.toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    this.toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
   },
 
-  openWhatsApp(text) {
-    const num = window.VP_CONFIG.whatsappNumber;
+  openWhatsApp(text, numberOverride) {
+    const num = numberOverride || window.VP_CONFIG.whatsappNumber;
     window.open(`https://wa.me/${num}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
-  },
-
-  parseCsvMatrix(text) {
-    const rows = [];
-    let row = [];
-    let field = "";
-    let inQuotes = false;
-    const cleanText = String(text || "").replace(/^\uFEFF/, "");
-
-    for (let i = 0; i < cleanText.length; i++) {
-      const ch = cleanText[i];
-      const next = cleanText[i + 1];
-
-      if (ch === '"') {
-        if (inQuotes && next === '"') { field += '"'; i++; }
-        else { inQuotes = !inQuotes; }
-      } else if (ch === "," && !inQuotes) {
-        row.push(field.trim());
-        field = "";
-      } else if ((ch === "\r" || ch === "\n") && !inQuotes) {
-        if (ch === "\r" && next === "\n") i++;
-        row.push(field.trim());
-        if (row.some((c) => c !== "")) rows.push(row);
-        row = [];
-        field = "";
-      } else {
-        field += ch;
-      }
-    }
-    if (field !== "" || row.length > 0) {
-      row.push(field.trim());
-      if (row.some((c) => c !== "")) rows.push(row);
-    }
-    return rows;
   },
 
   svg(id, cls = "icon icon-sm") {
